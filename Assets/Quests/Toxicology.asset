@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77d92a792964b904484d9bdd96a21356, type: 3}
+  m_Name: Toxicology
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Quest.QuestSO
+  QuestID: toxicology
+  Description: Test for unusual chemical inside the body.
+  State: 0
+  SubQuests:
+  - {fileID: 11400000, guid: a97d582c24ad5624f9422f4fbdc3eede, type: 2}
+  - {fileID: 11400000, guid: 60626f577180aa94da61d9d4628de605, type: 2}
+  - {fileID: 11400000, guid: d91cb374e22f8b14787a73b2ba88cd54, type: 2}
+  AutoCompleteFromClues: 0
+  RequiredClueIDs: []

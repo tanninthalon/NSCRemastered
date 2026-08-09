@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9c3fda84658d4f1d88ced1c3ca0c14d7, type: 3}
+  m_Name: LungsComment
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.UI.Report.ReportAutoFillDefinitionSO
+  AutoFillID: lungs_comment
+  DisplayName: Lungs Comment
+  RequiredClueIDs:
+  - lung_basic_examination
+  - lung_gross_examination
+  - lung_histology_examination
+  MainReportUpdates: []
+  OrganReportUpdates:
+  - TargetOrgan: {fileID: 0}
+    OrganID: lungs
+    ExaminedOrgan: 
+    Updates:
+    - FieldToUpdate: 7
+      StringValue: 'Nonspecific terminal pulmonary edema '
+      SpriteValue: {fileID: 0}

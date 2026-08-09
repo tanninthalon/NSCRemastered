@@ -1,0 +1,260 @@
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.Serialization;
+using NSC.UI.Report;
+
+namespace NSC.Quest
+{
+    public class QuestManager : MonoBehaviour
+    {
+        public static QuestManager Instance { get; private set; }
+
+        [Header("Quests")]
+        [Tooltip("Template quest assets for the current case. Runtime copies are created from these on Awake.")]
+        [FormerlySerializedAs("_quests")]
+        [SerializeField] private List<QuestSO> _questTemplates = new List<QuestSO>();
+
+        public static event Action<string> OnQuestCompleteRequested;
+
+        public static void RequestQuestComplete(string questID)
+        {
+            OnQuestCompleteRequested?.Invoke(questID);
+        }
+
+        public event Action OnQuestsUpdated;
+
+        public IReadOnlyList<QuestSO> Quests => _runtimeQuests;
+
+        private readonly Dictionary<string, QuestSO> _cache = new Dictionary<string, QuestSO>();
+        private readonly Dictionary<QuestSO, QuestSO> _parentByQuest = new Dictionary<QuestSO, QuestSO>();
+        private readonly List<QuestSO> _runtimeQuests = new List<QuestSO>();
+
+        private void Awake()
+        {
+            if (Instance != null && Instance != this)
+            {
+                Destroy(gameObject);
+                return;
+            }
+
+            Instance = this;
+            DontDestroyOnLoad(gameObject);
+            CreateRuntimeQuestCopies();
+            BuildCache();
+        }
+
+        private void OnEnable()
+        {
+            OnQuestCompleteRequested += HandleCompleteRequested;
+
+            if (ReportManager.Instance != null)
+                ReportManager.Instance.OnReportUpdated += HandleReportUpdated;
+        }
+
+        private void OnDisable()
+        {
+            OnQuestCompleteRequested -= HandleCompleteRequested;
+
+            if (ReportManager.Instance != null)
+                ReportManager.Instance.OnReportUpdated -= HandleReportUpdated;
+        }
+
+        private void OnDestroy()
+        {
+            ReleaseRuntimeQuestCopies();
+        }
+
+        private void BuildCache()
+        {
+            _cache.Clear();
+            _parentByQuest.Clear();
+
+            foreach (QuestSO quest in _runtimeQuests)
+                RegisterRecursive(quest, null);
+        }
+
+        private void CreateRuntimeQuestCopies()
+        {
+            ReleaseRuntimeQuestCopies();
+            _runtimeQuests.Clear();
+
+            foreach (QuestSO template in _questTemplates)
+            {
+                QuestSO runtimeQuest = CloneQuestTree(template);
+                if (runtimeQuest != null)
+                    _runtimeQuests.Add(runtimeQuest);
+            }
+        }
+
+        private QuestSO CloneQuestTree(QuestSO source)
+        {
+            if (source == null)
+                return null;
+
+            QuestSO copy = ScriptableObject.CreateInstance<QuestSO>();
+            copy.name = $"{source.name} (Runtime)";
+            copy.QuestID = source.QuestID;
+            copy.Description = source.Description;
+            copy.State = source.State;
+            copy.AutoCompleteFromClues = source.AutoCompleteFromClues;
+            copy.RequiredClueIDs = new List<string>(source.RequiredClueIDs);
+            copy.SubQuests = new List<QuestSO>();
+
+            foreach (QuestSO subQuest in source.SubQuests)
+            {
+                QuestSO clonedSubQuest = CloneQuestTree(subQuest);
+                if (clonedSubQuest != null)
+                    copy.SubQuests.Add(clonedSubQuest);
+            }
+
+            return copy;
+        }
+
+        private void ReleaseRuntimeQuestCopies()
+        {
+            foreach (QuestSO quest in _runtimeQuests)
+                DestroyQuestTree(quest);
+        }
+
+        private void DestroyQuestTree(QuestSO quest)
+        {
+            if (quest == null)
+                return;
+
+            foreach (QuestSO subQuest in quest.SubQuests)
+                DestroyQuestTree(subQuest);
+
+            Destroy(quest);
+        }
+
+        private void RegisterRecursive(QuestSO quest, QuestSO parent)
+        {
+            if (quest == null)
+                return;
+
+            _parentByQuest[quest] = parent;
+
+            if (!string.IsNullOrEmpty(quest.QuestID))
+            {
+                if (_cache.ContainsKey(quest.QuestID))
+                    Debug.LogWarning($"[QuestManager] Duplicate QuestID: '{quest.QuestID}'. Ignoring duplicate.");
+                else
+                    _cache[quest.QuestID] = quest;
+            }
+
+            foreach (QuestSO sub in quest.SubQuests)
+                RegisterRecursive(sub, quest);
+        }
+
+        private void HandleCompleteRequested(string questID)
+        {
+            if (string.IsNullOrEmpty(questID))
+                return;
+
+            if (!_cache.TryGetValue(questID, out QuestSO quest))
+            {
+                Debug.LogWarning($"[QuestManager] No quest found with ID: '{questID}'");
+                return;
+            }
+
+            if (quest.State == QuestState.Done)
+                return;
+
+            CompleteQuestAndParentsIfNeeded(quest);
+            OnQuestsUpdated?.Invoke();
+        }
+
+        private void HandleReportUpdated()
+        {
+            bool anyQuestCompleted = false;
+
+            foreach (QuestSO quest in _runtimeQuests)
+            {
+                if (TryAutoCompleteQuestTree(quest))
+                    anyQuestCompleted = true;
+            }
+
+            if (anyQuestCompleted)
+                OnQuestsUpdated?.Invoke();
+        }
+
+        private bool TryAutoCompleteQuestTree(QuestSO quest)
+        {
+            if (quest == null)
+                return false;
+
+            bool anyQuestCompleted = false;
+
+            for (int i = 0; i < quest.SubQuests.Count; i++)
+            {
+                if (TryAutoCompleteQuestTree(quest.SubQuests[i]))
+                    anyQuestCompleted = true;
+            }
+
+            if (quest.State != QuestState.Done && ShouldAutoCompleteFromClues(quest))
+            {
+                CompleteQuestAndParentsIfNeeded(quest);
+                anyQuestCompleted = true;
+            }
+
+            return anyQuestCompleted;
+        }
+
+        private bool ShouldAutoCompleteFromClues(QuestSO quest)
+        {
+            if (quest == null || !quest.AutoCompleteFromClues || ReportManager.Instance == null)
+                return false;
+
+            if (quest.RequiredClueIDs == null || quest.RequiredClueIDs.Count == 0)
+                return false;
+
+            for (int i = 0; i < quest.RequiredClueIDs.Count; i++)
+            {
+                string clueID = quest.RequiredClueIDs[i];
+                if (string.IsNullOrWhiteSpace(clueID))
+                    continue;
+
+                if (!ReportManager.Instance.HasCollectedClue(clueID))
+                    return false;
+            }
+
+            return true;
+        }
+
+        private void CompleteQuestAndParentsIfNeeded(QuestSO quest)
+        {
+            if (quest == null || quest.State == QuestState.Done)
+                return;
+
+            quest.State = QuestState.Done;
+            Debug.Log($"[QuestManager] Quest completed: '{quest.QuestID}'");
+
+            QuestSO current = quest;
+            while (_parentByQuest.TryGetValue(current, out QuestSO parent) && parent != null)
+            {
+                if (parent.State == QuestState.Done || !AreAllSubQuestsDone(parent))
+                    break;
+
+                parent.State = QuestState.Done;
+                Debug.Log($"[QuestManager] Parent quest auto-completed: '{parent.QuestID}'");
+                current = parent;
+            }
+        }
+
+        private static bool AreAllSubQuestsDone(QuestSO quest)
+        {
+            if (quest == null || quest.SubQuests == null || quest.SubQuests.Count == 0)
+                return false;
+
+            for (int i = 0; i < quest.SubQuests.Count; i++)
+            {
+                QuestSO subQuest = quest.SubQuests[i];
+                if (subQuest == null || subQuest.State != QuestState.Done)
+                    return false;
+            }
+
+            return true;
+        }
+    }
+}

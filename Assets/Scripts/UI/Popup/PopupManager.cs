@@ -246,6 +246,45 @@ namespace NSC.UI.Popup
             return ShowTextPopup(_defaultTextPopupPrefab, bodyText, PopupPlacement.Cursor, anchoredOffset, closeExistingInPlacement, duration);
         }
 
+        public TextPopupController ShowMeasuredDataPopup(
+            string bodyText,
+            PopupPlacement placement,
+            Vector2 anchoredOffset,
+            Action onConfirm)
+        {
+            if (_defaultTextPopupPrefab == null)
+            {
+                Debug.LogWarning("[PopupManager] ShowMeasuredDataPopup was called, but Default Text Popup Prefab is not assigned.");
+                return null;
+            }
+
+            return CreateAndShowPopup(
+                _defaultTextPopupPrefab,
+                instance => instance.ConfigureAsMeasuredData(bodyText, onConfirm),
+                placement,
+                anchoredOffset,
+                closeExistingInPlacement: true);
+        }
+
+        public TextPopupController ShowMeasuredDataPopupAt(
+            string bodyText,
+            Vector2 anchoredPosition,
+            Action onConfirm)
+        {
+            if (_defaultTextPopupPrefab == null)
+            {
+                Debug.LogWarning("[PopupManager] ShowMeasuredDataPopupAt was called, but Default Text Popup Prefab is not assigned.");
+                return null;
+            }
+
+            return CreateAndShowPopup(
+                _defaultTextPopupPrefab,
+                instance => instance.ConfigureAsMeasuredData(bodyText, onConfirm),
+                PopupPlacement.Custom,
+                anchoredPosition,
+                closeExistingInPlacement: true);
+        }
+
         public TextPopupController ShowItemEquippedPopup(
             string itemName,
             PopupPlacement placement = PopupPlacement.BottomCenter,

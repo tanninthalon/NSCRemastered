@@ -1,6 +1,8 @@
+using System;
 using System.Collections;
 using TMPro;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 namespace NSC.UI.Popup
 {
@@ -32,6 +34,27 @@ namespace NSC.UI.Popup
         private Vector3 _shownScale;
         private bool _hasShownScale;
 
+        private bool _isDataPopup;
+        private Action _onConfirm;
+        private InputAction _pointerPressAction;
+        private int _shownFrameCount = -1;
+
+        /// <summary>
+        /// Shows persistent measured data that stays on screen until the player clicks it
+        /// (commits) or clicks anywhere else (dismisses without committing).
+        /// </summary>
+        public void ConfigureAsMeasuredData(string body, Action onConfirm)
+        {
+            _isDataPopup = true;
+            _onConfirm = onConfirm;
+
+            if (_bodyText != null)
+                _bodyText.text = body ?? string.Empty;
+
+            if (IsVisible)
+                RestartAnimation();
+        }
+
         public void Configure(string body, float duration = -1f, bool restartIfVisible = true)
         {
             if (_bodyText != null)
@@ -43,11 +66,90 @@ namespace NSC.UI.Popup
                 RestartAnimation();
         }
 
+        protected override void Awake()
+        {
+            base.Awake();
+            _pointerPressAction = new InputAction(type: InputActionType.Button, binding: "<Pointer>/press");
+        }
+
+        private void OnEnable()
+        {
+            _pointerPressAction?.Enable();
+        }
+
+        private void OnDisable()
+        {
+            _pointerPressAction?.Disable();
+        }
+
+        private void OnDestroy()
+        {
+            if (_pointerPressAction != null)
+            {
+                _pointerPressAction.Dispose();
+                _pointerPressAction = null;
+            }
+        }
+
+        private void Update()
+        {
+            if (!_isDataPopup || _pointerPressAction == null)
+                return;
+
+            if (Time.frameCount == _shownFrameCount)
+                return;
+
+            if (!_pointerPressAction.WasPerformedThisFrame())
+                return;
+
+            if (IsPointerOverDataPopup())
+                ConfirmData();
+            else
+                DismissData();
+        }
+
+        private void ConfirmData()
+        {
+            _isDataPopup = false;
+            Action confirm = _onConfirm;
+            _onConfirm = null;
+
+            RequestClose();
+            confirm?.Invoke();
+        }
+
+        private void DismissData()
+        {
+            _isDataPopup = false;
+            _onConfirm = null;
+
+            RequestClose();
+        }
+
+        private bool IsPointerOverDataPopup()
+        {
+            if (_animatedRoot == null)
+                return false;
+
+            if (Pointer.current == null)
+                return false;
+
+            Vector2 screenPosition = Pointer.current.position.ReadValue();
+
+            Canvas canvas = GetComponentInParent<Canvas>();
+            UnityEngine.Camera eventCamera = canvas != null && canvas.renderMode != RenderMode.ScreenSpaceOverlay
+                ? canvas.worldCamera
+                : null;
+
+            return RectTransformUtility.RectangleContainsScreenPoint(_animatedRoot, screenPosition, eventCamera);
+        }
+
         protected override void OnPopupShown()
         {
             if (_animatedRoot == null)
                 _animatedRoot = transform as RectTransform;
 
+            _shownFrameCount = Time.frameCount;
             if (_animatedRoot != null && !_hasShownPosition)
             {
                 _shownPosition = _animatedRoot.anchoredPosition;
@@ -85,6 +187,9 @@ namespace NSC.UI.Popup
                 _routine = null;
             }
 
+            _isDataPopup = false;
+            _onConfirm = null;
+
             if (_animatedRoot != null && _hasShownPosition)
                 _animatedRoot.anchoredPosition = _shownPosition;
 
@@ -111,6 +216,9 @@ namespace NSC.UI.Popup
                 hiddenScale,
                 shownScale,
                 _showDuration);
+
+            if (_isDataPopup)
+                yield break;
 
             if (_holdDuration > 0f)
                 yield return new WaitForSecondsRealtime(_holdDuration);

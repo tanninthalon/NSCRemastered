@@ -271,9 +271,9 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 130
+    Actions: 512
     StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
     ItemToGive: {fileID: 0}
     ItemIDToConsume: 
     QuestIDToComplete: 
@@ -291,34 +291,11 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-  - RequiredTool: 4
-    RequiredItem: {fileID: 0}
-    RequiredItemID: 
-    ConsumeRequiredItemOnUse: 0
-    Actions: 258
-    StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
-    ItemToGive: {fileID: 0}
-    ItemIDToConsume: 
-    QuestIDToComplete: 
-    InvestigationPointCategory: 2
-    InvestigationPointChange: 2
-    InvestigationPointChanges:
-    - Category: 1
-      ScoreChange: 1
-    DialogueText: 
-    TextPopupBody: 'The Report has been updated.
-
-'
-    TextPopupDuration: 2
-    PopupAnchorPlacement: 0
-    PopupAnchoredOffset: {x: -900, y: 390}
-    UseExactPopupPosition: 0
-    ExactAnchoredPosition: {x: 0, y: 0}
-    ObjectsToEnable: []
-    ObjectsToDisable: []
-    OneShot: 1
-    OneShotSharedKey: firsttemp
+    ConfirmCueText: The Report has been updated.
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: firsttemp
 --- !u!1 &251739260706016902
 GameObject:
   m_ObjectHideFlags: 0
@@ -499,9 +476,9 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 130
+    Actions: 512
     StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
     ItemToGive: {fileID: 0}
     ItemIDToConsume: 
     QuestIDToComplete: 
@@ -519,32 +496,11 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-  - RequiredTool: 4
-    RequiredItem: {fileID: 0}
-    RequiredItemID: 
-    ConsumeRequiredItemOnUse: 0
-    Actions: 386
-    StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
-    ItemToGive: {fileID: 0}
-    ItemIDToConsume: 
-    QuestIDToComplete: 
-    InvestigationPointCategory: 2
-    InvestigationPointChange: 2
-    InvestigationPointChanges:
-    - Category: 1
-      ScoreChange: 1
-    DialogueText: 
-    TextPopupBody: The Report has been updated.
-    TextPopupDuration: 2
-    PopupAnchorPlacement: 0
-    PopupAnchoredOffset: {x: -9800, y: 390}
-    UseExactPopupPosition: 0
-    ExactAnchoredPosition: {x: 0, y: 0}
-    ObjectsToEnable: []
-    ObjectsToDisable: []
-    OneShot: 1
-    OneShotSharedKey: firsttemp
+    ConfirmCueText: The Report has been updated.
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: firsttemp
 --- !u!1 &335239964984901813
 GameObject:
   m_ObjectHideFlags: 0
@@ -725,9 +681,9 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 130
+    Actions: 512
     StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
     ItemToGive: {fileID: 0}
     ItemIDToConsume: 
     QuestIDToComplete: 
@@ -745,34 +701,11 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-  - RequiredTool: 4
-    RequiredItem: {fileID: 0}
-    RequiredItemID: 
-    ConsumeRequiredItemOnUse: 0
-    Actions: 258
-    StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
-    ItemToGive: {fileID: 0}
-    ItemIDToConsume: 
-    QuestIDToComplete: 
-    InvestigationPointCategory: 2
-    InvestigationPointChange: 2
-    InvestigationPointChanges:
-    - Category: 1
-      ScoreChange: 1
-    DialogueText: 
-    TextPopupBody: 'The Report has been updated.
-
-'
-    TextPopupDuration: 2
-    PopupAnchorPlacement: 0
-    PopupAnchoredOffset: {x: -900, y: 390}
-    UseExactPopupPosition: 0
-    ExactAnchoredPosition: {x: 0, y: 0}
-    ObjectsToEnable: []
-    ObjectsToDisable: []
-    OneShot: 1
-    OneShotSharedKey: firsttemp
+    ConfirmCueText: The Report has been updated.
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: firsttemp
 --- !u!1 &354772082736028033
 GameObject:
   m_ObjectHideFlags: 0
@@ -964,9 +897,9 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 130
+    Actions: 512
     StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
     ItemToGive: {fileID: 0}
     ItemIDToConsume: 
     QuestIDToComplete: 
@@ -984,32 +917,11 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-  - RequiredTool: 4
-    RequiredItem: {fileID: 0}
-    RequiredItemID: 
-    ConsumeRequiredItemOnUse: 0
-    Actions: 256
-    StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
-    ItemToGive: {fileID: 0}
-    ItemIDToConsume: 
-    QuestIDToComplete: 
-    InvestigationPointCategory: 2
-    InvestigationPointChange: -2
-    InvestigationPointChanges:
-    - Category: 1
-      ScoreChange: 1
-    DialogueText: 
-    TextPopupBody: "32.1\u2103"
-    TextPopupDuration: 3
-    PopupAnchorPlacement: 4
-    PopupAnchoredOffset: {x: 40, y: 40}
-    UseExactPopupPosition: 0
-    ExactAnchoredPosition: {x: 0, y: 0}
-    ObjectsToEnable: []
-    ObjectsToDisable: []
-    OneShot: 1
-    OneShotSharedKey: firsttemp
+    ConfirmCueText: The Report has been updated.
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: firsttemp
 --- !u!1 &775927960698963958
 GameObject:
   m_ObjectHideFlags: 0
@@ -1220,9 +1132,9 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 130
+    Actions: 512
     StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
     ItemToGive: {fileID: 0}
     ItemIDToConsume: 
     QuestIDToComplete: 
@@ -1243,35 +1155,11 @@ MonoBehaviour:
     - {fileID: 6062230466836874634}
     OneShot: 0
     OneShotSharedKey: 
-  - RequiredTool: 4
-    RequiredItem: {fileID: 0}
-    RequiredItemID: 
-    ConsumeRequiredItemOnUse: 0
-    Actions: 256
-    StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
-    ItemToGive: {fileID: 0}
-    ItemIDToConsume: 
-    QuestIDToComplete: 
-    InvestigationPointCategory: 2
-    InvestigationPointChange: 2
-    InvestigationPointChanges:
-    - Category: 1
-      ScoreChange: 1
-    DialogueText: 
-    TextPopupBody: "31.2\u2103"
-    TextPopupDuration: 3
-    PopupAnchorPlacement: 4
-    PopupAnchoredOffset: {x: 40, y: 40}
-    UseExactPopupPosition: 0
-    ExactAnchoredPosition: {x: 0, y: 0}
-    ObjectsToEnable:
-    - {fileID: 2278292473378350621}
-    ObjectsToDisable:
-    - {fileID: 775927960698963958}
-    - {fileID: 6062230466836874634}
-    OneShot: 1
-    OneShotSharedKey: firsttemp
+    ConfirmCueText: The Report has been updated.
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: firsttemp
 --- !u!114 &8535258889184369603
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1469,9 +1357,9 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 130
+    Actions: 512
     StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
     ItemToGive: {fileID: 0}
     ItemIDToConsume: 
     QuestIDToComplete: 
@@ -1489,34 +1377,11 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-  - RequiredTool: 4
-    RequiredItem: {fileID: 0}
-    RequiredItemID: 
-    ConsumeRequiredItemOnUse: 0
-    Actions: 258
-    StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
-    ItemToGive: {fileID: 0}
-    ItemIDToConsume: 
-    QuestIDToComplete: 
-    InvestigationPointCategory: 2
-    InvestigationPointChange: 2
-    InvestigationPointChanges:
-    - Category: 1
-      ScoreChange: 1
-    DialogueText: 
-    TextPopupBody: 'The Report has been updated.
-
-'
-    TextPopupDuration: 2
-    PopupAnchorPlacement: 0
-    PopupAnchoredOffset: {x: -900, y: 390}
-    UseExactPopupPosition: 0
-    ExactAnchoredPosition: {x: 0, y: 0}
-    ObjectsToEnable: []
-    ObjectsToDisable: []
-    OneShot: 1
-    OneShotSharedKey: firsttemp
+    ConfirmCueText: The Report has been updated.
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: firsttemp
 --- !u!1 &900549212145439795
 GameObject:
   m_ObjectHideFlags: 0
@@ -1706,7 +1571,7 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 386
+    Actions: 512
     StateVariant: {fileID: 0}
     ClueToCollect: {fileID: 11400000, guid: ce66cf8ca57c7884cb25aca555a7eefd, type: 2}
     ItemToGive: {fileID: 0}
@@ -1720,16 +1585,21 @@ MonoBehaviour:
     - Category: 2
       ScoreChange: 1
     DialogueText: 
-    TextPopupBody: The Report has been updated.
+    TextPopupBody: 5.7 x 3.2 cm
     TextPopupDuration: 2
-    PopupAnchorPlacement: 0
-    PopupAnchoredOffset: {x: -900, y: 390}
+    PopupAnchorPlacement: 4
+    PopupAnchoredOffset: {x: 40, y: 40}
     UseExactPopupPosition: 0
     ExactAnchoredPosition: {x: 0, y: 0}
     ObjectsToEnable: []
     ObjectsToDisable: []
-    OneShot: 1
+    OneShot: 0
     OneShotSharedKey: lacech
+    ConfirmCueText: The Report has been updated.
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: lacech
 --- !u!1 &996020059656064635
 GameObject:
   m_ObjectHideFlags: 0
@@ -2155,9 +2025,9 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 130
+    Actions: 512
     StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
     ItemToGive: {fileID: 0}
     ItemIDToConsume: 
     QuestIDToComplete: 
@@ -2175,34 +2045,11 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-  - RequiredTool: 4
-    RequiredItem: {fileID: 0}
-    RequiredItemID: 
-    ConsumeRequiredItemOnUse: 0
-    Actions: 258
-    StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
-    ItemToGive: {fileID: 0}
-    ItemIDToConsume: 
-    QuestIDToComplete: 
-    InvestigationPointCategory: 2
-    InvestigationPointChange: 2
-    InvestigationPointChanges:
-    - Category: 1
-      ScoreChange: 1
-    DialogueText: 
-    TextPopupBody: 'The Report has been updated.
-
-'
-    TextPopupDuration: 2
-    PopupAnchorPlacement: 0
-    PopupAnchoredOffset: {x: -900, y: 390}
-    UseExactPopupPosition: 0
-    ExactAnchoredPosition: {x: 0, y: 0}
-    ObjectsToEnable: []
-    ObjectsToDisable: []
-    OneShot: 1
-    OneShotSharedKey: firsttemp
+    ConfirmCueText: The Report has been updated.
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: firsttemp
 --- !u!1 &1666633586427149033
 GameObject:
   m_ObjectHideFlags: 0
@@ -2988,9 +2835,9 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 130
+    Actions: 512
     StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
     ItemToGive: {fileID: 0}
     ItemIDToConsume: 
     QuestIDToComplete: 
@@ -3012,34 +2859,11 @@ MonoBehaviour:
     - {fileID: 9133320278299043917}
     OneShot: 0
     OneShotSharedKey: 
-  - RequiredTool: 4
-    RequiredItem: {fileID: 0}
-    RequiredItemID: 
-    ConsumeRequiredItemOnUse: 0
-    Actions: 256
-    StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
-    ItemToGive: {fileID: 0}
-    ItemIDToConsume: 
-    QuestIDToComplete: 
-    InvestigationPointCategory: 2
-    InvestigationPointChange: 2
-    InvestigationPointChanges: []
-    DialogueText: 
-    TextPopupBody: "31.2\u2103"
-    TextPopupDuration: 3
-    PopupAnchorPlacement: 4
-    PopupAnchoredOffset: {x: 40, y: 40}
-    UseExactPopupPosition: 0
-    ExactAnchoredPosition: {x: 0, y: 0}
-    ObjectsToEnable:
-    - {fileID: 775927960698963958}
-    - {fileID: 6062230466836874634}
-    ObjectsToDisable:
-    - {fileID: 1774823682202728929}
-    - {fileID: 9133320278299043917}
-    OneShot: 1
-    OneShotSharedKey: firsttemp
+    ConfirmCueText: The Report has been updated.
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: firsttemp
 --- !u!114 &4699037329822743322
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3237,9 +3061,9 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 130
+    Actions: 512
     StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
     ItemToGive: {fileID: 0}
     ItemIDToConsume: 
     QuestIDToComplete: 
@@ -3257,34 +3081,11 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-  - RequiredTool: 4
-    RequiredItem: {fileID: 0}
-    RequiredItemID: 
-    ConsumeRequiredItemOnUse: 0
-    Actions: 258
-    StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
-    ItemToGive: {fileID: 0}
-    ItemIDToConsume: 
-    QuestIDToComplete: 
-    InvestigationPointCategory: 2
-    InvestigationPointChange: 2
-    InvestigationPointChanges:
-    - Category: 1
-      ScoreChange: 1
-    DialogueText: 
-    TextPopupBody: 'The Report has been updated.
-
-'
-    TextPopupDuration: 2
-    PopupAnchorPlacement: 0
-    PopupAnchoredOffset: {x: -900, y: 390}
-    UseExactPopupPosition: 0
-    ExactAnchoredPosition: {x: 0, y: 0}
-    ObjectsToEnable: []
-    ObjectsToDisable: []
-    OneShot: 1
-    OneShotSharedKey: firsttemp
+    ConfirmCueText: The Report has been updated.
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: firsttemp
 --- !u!1 &2278292473378350621
 GameObject:
   m_ObjectHideFlags: 0
@@ -3465,9 +3266,9 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 130
+    Actions: 512
     StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
     ItemToGive: {fileID: 0}
     ItemIDToConsume: 
     QuestIDToComplete: 
@@ -3485,32 +3286,11 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-  - RequiredTool: 4
-    RequiredItem: {fileID: 0}
-    RequiredItemID: 
-    ConsumeRequiredItemOnUse: 0
-    Actions: 256
-    StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
-    ItemToGive: {fileID: 0}
-    ItemIDToConsume: 
-    QuestIDToComplete: 
-    InvestigationPointCategory: 2
-    InvestigationPointChange: 2
-    InvestigationPointChanges:
-    - Category: 1
-      ScoreChange: 1
-    DialogueText: 
-    TextPopupBody: "32.1\u2103"
-    TextPopupDuration: 3
-    PopupAnchorPlacement: 4
-    PopupAnchoredOffset: {x: 40, y: 40}
-    UseExactPopupPosition: 0
-    ExactAnchoredPosition: {x: 0, y: 0}
-    ObjectsToEnable: []
-    ObjectsToDisable: []
-    OneShot: 1
-    OneShotSharedKey: firsttemp
+    ConfirmCueText: The Report has been updated.
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: firsttemp
   - RequiredTool: 0
     RequiredItem: {fileID: 0}
     RequiredItemID: 
@@ -3719,9 +3499,9 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 130
+    Actions: 512
     StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
     ItemToGive: {fileID: 0}
     ItemIDToConsume: 
     QuestIDToComplete: 
@@ -3739,34 +3519,11 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-  - RequiredTool: 4
-    RequiredItem: {fileID: 0}
-    RequiredItemID: 
-    ConsumeRequiredItemOnUse: 0
-    Actions: 258
-    StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
-    ItemToGive: {fileID: 0}
-    ItemIDToConsume: 
-    QuestIDToComplete: 
-    InvestigationPointCategory: 2
-    InvestigationPointChange: 2
-    InvestigationPointChanges:
-    - Category: 1
-      ScoreChange: 1
-    DialogueText: 
-    TextPopupBody: 'The Report has been updated.
-
-'
-    TextPopupDuration: 2
-    PopupAnchorPlacement: 0
-    PopupAnchoredOffset: {x: -900, y: 390}
-    UseExactPopupPosition: 0
-    ExactAnchoredPosition: {x: 0, y: 0}
-    ObjectsToEnable: []
-    ObjectsToDisable: []
-    OneShot: 1
-    OneShotSharedKey: firsttemp
+    ConfirmCueText: The Report has been updated.
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: firsttemp
 --- !u!1 &2399030260623224609
 GameObject:
   m_ObjectHideFlags: 0
@@ -3956,7 +3713,7 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 386
+    Actions: 512
     StateVariant: {fileID: 0}
     ClueToCollect: {fileID: 11400000, guid: ce66cf8ca57c7884cb25aca555a7eefd, type: 2}
     ItemToGive: {fileID: 0}
@@ -3970,16 +3727,21 @@ MonoBehaviour:
     - Category: 2
       ScoreChange: 1
     DialogueText: 
-    TextPopupBody: The Report has been updated.
+    TextPopupBody: 5.7 x 3.2 cm
     TextPopupDuration: 2
-    PopupAnchorPlacement: 0
-    PopupAnchoredOffset: {x: -900, y: 390}
+    PopupAnchorPlacement: 4
+    PopupAnchoredOffset: {x: 40, y: 40}
     UseExactPopupPosition: 0
     ExactAnchoredPosition: {x: 0, y: 0}
     ObjectsToEnable: []
     ObjectsToDisable: []
-    OneShot: 1
+    OneShot: 0
     OneShotSharedKey: lacech
+    ConfirmCueText: The Report has been updated.
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: lacech
 --- !u!1 &2558563462853537293
 GameObject:
   m_ObjectHideFlags: 0
@@ -4169,7 +3931,7 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 386
+    Actions: 512
     StateVariant: {fileID: 0}
     ClueToCollect: {fileID: 11400000, guid: dffa4243634296c4fb8c9e7c4122db8e, type: 2}
     ItemToGive: {fileID: 0}
@@ -4183,16 +3945,21 @@ MonoBehaviour:
     - Category: 2
       ScoreChange: 1
     DialogueText: 
-    TextPopupBody: The Report has been updated.
+    TextPopupBody: 2.4 x 0.3 cm
     TextPopupDuration: 2
-    PopupAnchorPlacement: 0
-    PopupAnchoredOffset: {x: -900, y: 390}
+    PopupAnchorPlacement: 4
+    PopupAnchoredOffset: {x: 40, y: 40}
     UseExactPopupPosition: 0
     ExactAnchoredPosition: {x: 0, y: 0}
     ObjectsToEnable: []
     ObjectsToDisable: []
-    OneShot: 1
+    OneShot: 0
     OneShotSharedKey: lace
+    ConfirmCueText: The Report has been updated.
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: lace
 --- !u!1 &2663980855529433901
 GameObject:
   m_ObjectHideFlags: 0
@@ -4464,9 +4231,9 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 130
+    Actions: 512
     StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
     ItemToGive: {fileID: 0}
     ItemIDToConsume: 
     QuestIDToComplete: 
@@ -4484,34 +4251,11 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-  - RequiredTool: 4
-    RequiredItem: {fileID: 0}
-    RequiredItemID: 
-    ConsumeRequiredItemOnUse: 0
-    Actions: 258
-    StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
-    ItemToGive: {fileID: 0}
-    ItemIDToConsume: 
-    QuestIDToComplete: 
-    InvestigationPointCategory: 2
-    InvestigationPointChange: 2
-    InvestigationPointChanges:
-    - Category: 1
-      ScoreChange: 1
-    DialogueText: 
-    TextPopupBody: 'The Report has been updated.
-
-'
-    TextPopupDuration: 2
-    PopupAnchorPlacement: 0
-    PopupAnchoredOffset: {x: -900, y: 390}
-    UseExactPopupPosition: 0
-    ExactAnchoredPosition: {x: 0, y: 0}
-    ObjectsToEnable: []
-    ObjectsToDisable: []
-    OneShot: 1
-    OneShotSharedKey: firsttemp
+    ConfirmCueText: The Report has been updated.
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: firsttemp
 --- !u!1 &2857926014011862552
 GameObject:
   m_ObjectHideFlags: 0
@@ -4691,9 +4435,9 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 130
+    Actions: 512
     StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
     ItemToGive: {fileID: 0}
     ItemIDToConsume: 
     QuestIDToComplete: 
@@ -4711,34 +4455,11 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-  - RequiredTool: 4
-    RequiredItem: {fileID: 0}
-    RequiredItemID: 
-    ConsumeRequiredItemOnUse: 0
-    Actions: 258
-    StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
-    ItemToGive: {fileID: 0}
-    ItemIDToConsume: 
-    QuestIDToComplete: 
-    InvestigationPointCategory: 2
-    InvestigationPointChange: 2
-    InvestigationPointChanges:
-    - Category: 1
-      ScoreChange: 1
-    DialogueText: 
-    TextPopupBody: 'The Report has been updated.
-
-'
-    TextPopupDuration: 2
-    PopupAnchorPlacement: 0
-    PopupAnchoredOffset: {x: -900, y: 390}
-    UseExactPopupPosition: 0
-    ExactAnchoredPosition: {x: 0, y: 0}
-    ObjectsToEnable: []
-    ObjectsToDisable: []
-    OneShot: 1
-    OneShotSharedKey: firsttemp
+    ConfirmCueText: The Report has been updated.
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: firsttemp
 --- !u!1 &3174942590053193483
 GameObject:
   m_ObjectHideFlags: 0
@@ -4900,9 +4621,9 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 130
+    Actions: 512
     StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
     ItemToGive: {fileID: 0}
     ItemIDToConsume: 
     QuestIDToComplete: 
@@ -4920,6 +4641,11 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
+    ConfirmCueText: The Report has been updated.
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: firsttemp
   - RequiredTool: 3
     RequiredItem: {fileID: 0}
     RequiredItemID: 
@@ -5123,9 +4849,9 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 130
+    Actions: 512
     StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
     ItemToGive: {fileID: 0}
     ItemIDToConsume: 
     QuestIDToComplete: 
@@ -5143,34 +4869,11 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-  - RequiredTool: 4
-    RequiredItem: {fileID: 0}
-    RequiredItemID: 
-    ConsumeRequiredItemOnUse: 0
-    Actions: 258
-    StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
-    ItemToGive: {fileID: 0}
-    ItemIDToConsume: 
-    QuestIDToComplete: 
-    InvestigationPointCategory: 2
-    InvestigationPointChange: 2
-    InvestigationPointChanges:
-    - Category: 1
-      ScoreChange: 1
-    DialogueText: 
-    TextPopupBody: 'The Report has been updated.
-
-'
-    TextPopupDuration: 2
-    PopupAnchorPlacement: 0
-    PopupAnchoredOffset: {x: -900, y: 390}
-    UseExactPopupPosition: 0
-    ExactAnchoredPosition: {x: 0, y: 0}
-    ObjectsToEnable: []
-    ObjectsToDisable: []
-    OneShot: 1
-    OneShotSharedKey: firsttemp
+    ConfirmCueText: The Report has been updated.
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: firsttemp
 --- !u!1 &4534397645431951554
 GameObject:
   m_ObjectHideFlags: 0
@@ -5350,9 +5053,9 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 130
+    Actions: 512
     StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
     ItemToGive: {fileID: 0}
     ItemIDToConsume: 
     QuestIDToComplete: 
@@ -5370,34 +5073,11 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-  - RequiredTool: 4
-    RequiredItem: {fileID: 0}
-    RequiredItemID: 
-    ConsumeRequiredItemOnUse: 0
-    Actions: 258
-    StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
-    ItemToGive: {fileID: 0}
-    ItemIDToConsume: 
-    QuestIDToComplete: 
-    InvestigationPointCategory: 2
-    InvestigationPointChange: 2
-    InvestigationPointChanges:
-    - Category: 1
-      ScoreChange: 1
-    DialogueText: 
-    TextPopupBody: 'The Report has been updated.
-
-'
-    TextPopupDuration: 2
-    PopupAnchorPlacement: 0
-    PopupAnchoredOffset: {x: -900, y: 390}
-    UseExactPopupPosition: 0
-    ExactAnchoredPosition: {x: 0, y: 0}
-    ObjectsToEnable: []
-    ObjectsToDisable: []
-    OneShot: 1
-    OneShotSharedKey: firsttemp
+    ConfirmCueText: The Report has been updated.
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: firsttemp
 --- !u!1 &4664136586669497179
 GameObject:
   m_ObjectHideFlags: 0
@@ -5577,9 +5257,9 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 130
+    Actions: 512
     StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
     ItemToGive: {fileID: 0}
     ItemIDToConsume: 
     QuestIDToComplete: 
@@ -5597,34 +5277,11 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-  - RequiredTool: 4
-    RequiredItem: {fileID: 0}
-    RequiredItemID: 
-    ConsumeRequiredItemOnUse: 0
-    Actions: 258
-    StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
-    ItemToGive: {fileID: 0}
-    ItemIDToConsume: 
-    QuestIDToComplete: 
-    InvestigationPointCategory: 2
-    InvestigationPointChange: 2
-    InvestigationPointChanges:
-    - Category: 1
-      ScoreChange: 1
-    DialogueText: 
-    TextPopupBody: 'The Report has been updated.
-
-'
-    TextPopupDuration: 2
-    PopupAnchorPlacement: 0
-    PopupAnchoredOffset: {x: -900, y: 390}
-    UseExactPopupPosition: 0
-    ExactAnchoredPosition: {x: 0, y: 0}
-    ObjectsToEnable: []
-    ObjectsToDisable: []
-    OneShot: 1
-    OneShotSharedKey: firsttemp
+    ConfirmCueText: The Report has been updated.
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: firsttemp
 --- !u!1 &4736575874288931616
 GameObject:
   m_ObjectHideFlags: 0
@@ -6253,9 +5910,9 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 130
+    Actions: 512
     StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
     ItemToGive: {fileID: 0}
     ItemIDToConsume: 
     QuestIDToComplete: 
@@ -6273,34 +5930,11 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-  - RequiredTool: 4
-    RequiredItem: {fileID: 0}
-    RequiredItemID: 
-    ConsumeRequiredItemOnUse: 0
-    Actions: 258
-    StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
-    ItemToGive: {fileID: 0}
-    ItemIDToConsume: 
-    QuestIDToComplete: 
-    InvestigationPointCategory: 2
-    InvestigationPointChange: 2
-    InvestigationPointChanges:
-    - Category: 1
-      ScoreChange: 1
-    DialogueText: 
-    TextPopupBody: 'The Report has been updated.
-
-'
-    TextPopupDuration: 2
-    PopupAnchorPlacement: 0
-    PopupAnchoredOffset: {x: -900, y: 390}
-    UseExactPopupPosition: 0
-    ExactAnchoredPosition: {x: 0, y: 0}
-    ObjectsToEnable: []
-    ObjectsToDisable: []
-    OneShot: 1
-    OneShotSharedKey: firsttemp
+    ConfirmCueText: The Report has been updated.
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: firsttemp
 --- !u!1 &5421333498872828000
 GameObject:
   m_ObjectHideFlags: 0
@@ -6764,9 +6398,9 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 130
+    Actions: 512
     StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
     ItemToGive: {fileID: 0}
     ItemIDToConsume: 
     QuestIDToComplete: 
@@ -6787,35 +6421,11 @@ MonoBehaviour:
     - {fileID: 6062230466836874634}
     OneShot: 0
     OneShotSharedKey: 
-  - RequiredTool: 4
-    RequiredItem: {fileID: 0}
-    RequiredItemID: 
-    ConsumeRequiredItemOnUse: 0
-    Actions: 386
-    StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
-    ItemToGive: {fileID: 0}
-    ItemIDToConsume: 
-    QuestIDToComplete: 
-    InvestigationPointCategory: 2
-    InvestigationPointChange: 2
-    InvestigationPointChanges:
-    - Category: 1
-      ScoreChange: 1
-    DialogueText: 
-    TextPopupBody: The Report has been updated.
-    TextPopupDuration: 3
-    PopupAnchorPlacement: 4
-    PopupAnchoredOffset: {x: 40, y: 40}
-    UseExactPopupPosition: 0
-    ExactAnchoredPosition: {x: 0, y: 0}
-    ObjectsToEnable:
-    - {fileID: 2278292473378350621}
-    ObjectsToDisable:
-    - {fileID: 775927960698963958}
-    - {fileID: 6062230466836874634}
-    OneShot: 1
-    OneShotSharedKey: firsttemp
+    ConfirmCueText: The Report has been updated.
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: firsttemp
 --- !u!114 &8263143759487272914
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7104,9 +6714,9 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 130
+    Actions: 512
     StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
     ItemToGive: {fileID: 0}
     ItemIDToConsume: 
     QuestIDToComplete: 
@@ -7124,34 +6734,11 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-  - RequiredTool: 4
-    RequiredItem: {fileID: 0}
-    RequiredItemID: 
-    ConsumeRequiredItemOnUse: 0
-    Actions: 258
-    StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
-    ItemToGive: {fileID: 0}
-    ItemIDToConsume: 
-    QuestIDToComplete: 
-    InvestigationPointCategory: 2
-    InvestigationPointChange: 2
-    InvestigationPointChanges:
-    - Category: 1
-      ScoreChange: 1
-    DialogueText: 
-    TextPopupBody: 'The Report has been updated.
-
-'
-    TextPopupDuration: 2
-    PopupAnchorPlacement: 0
-    PopupAnchoredOffset: {x: -900, y: 390}
-    UseExactPopupPosition: 0
-    ExactAnchoredPosition: {x: 0, y: 0}
-    ObjectsToEnable: []
-    ObjectsToDisable: []
-    OneShot: 1
-    OneShotSharedKey: firsttemp
+    ConfirmCueText: The Report has been updated.
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: firsttemp
 --- !u!1 &6355973583164924741
 GameObject:
   m_ObjectHideFlags: 0
@@ -7341,7 +6928,7 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 386
+    Actions: 512
     StateVariant: {fileID: 0}
     ClueToCollect: {fileID: 11400000, guid: ce66cf8ca57c7884cb25aca555a7eefd, type: 2}
     ItemToGive: {fileID: 0}
@@ -7355,16 +6942,21 @@ MonoBehaviour:
     - Category: 2
       ScoreChange: 1
     DialogueText: 
-    TextPopupBody: The Report has been updated.
+    TextPopupBody: 5.7 x 3.2 cm
     TextPopupDuration: 2
-    PopupAnchorPlacement: 0
-    PopupAnchoredOffset: {x: -900, y: 390}
+    PopupAnchorPlacement: 4
+    PopupAnchoredOffset: {x: 40, y: 40}
     UseExactPopupPosition: 0
     ExactAnchoredPosition: {x: 0, y: 0}
     ObjectsToEnable: []
     ObjectsToDisable: []
-    OneShot: 1
+    OneShot: 0
     OneShotSharedKey: lacech
+    ConfirmCueText: The Report has been updated.
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: lacech
 --- !u!1 &6390560042116987523
 GameObject:
   m_ObjectHideFlags: 0
@@ -7813,9 +7405,9 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 130
+    Actions: 512
     StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
     ItemToGive: {fileID: 0}
     ItemIDToConsume: 
     QuestIDToComplete: 
@@ -7837,38 +7429,11 @@ MonoBehaviour:
     - {fileID: 6454175499698079801}
     OneShot: 0
     OneShotSharedKey: 
-  - RequiredTool: 4
-    RequiredItem: {fileID: 0}
-    RequiredItemID: 
-    ConsumeRequiredItemOnUse: 0
-    Actions: 258
-    StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
-    ItemToGive: {fileID: 0}
-    ItemIDToConsume: 
-    QuestIDToComplete: 
-    InvestigationPointCategory: 2
-    InvestigationPointChange: 2
-    InvestigationPointChanges:
-    - Category: 1
-      ScoreChange: 1
-    DialogueText: 
-    TextPopupBody: 'The Report has been updated.
-
-'
-    TextPopupDuration: 2
-    PopupAnchorPlacement: 0
-    PopupAnchoredOffset: {x: -900, y: 390}
-    UseExactPopupPosition: 0
-    ExactAnchoredPosition: {x: 0, y: 0}
-    ObjectsToEnable:
-    - {fileID: 775927960698963958}
-    - {fileID: 6062230466836874634}
-    ObjectsToDisable:
-    - {fileID: 1774823682202728929}
-    - {fileID: 6454175499698079801}
-    OneShot: 1
-    OneShotSharedKey: firsttemp
+    ConfirmCueText: The Report has been updated.
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: firsttemp
 --- !u!114 &2772782960711318170
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8157,9 +7722,9 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 130
+    Actions: 512
     StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
     ItemToGive: {fileID: 0}
     ItemIDToConsume: 
     QuestIDToComplete: 
@@ -8177,34 +7742,11 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-  - RequiredTool: 4
-    RequiredItem: {fileID: 0}
-    RequiredItemID: 
-    ConsumeRequiredItemOnUse: 0
-    Actions: 258
-    StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
-    ItemToGive: {fileID: 0}
-    ItemIDToConsume: 
-    QuestIDToComplete: 
-    InvestigationPointCategory: 2
-    InvestigationPointChange: 2
-    InvestigationPointChanges:
-    - Category: 1
-      ScoreChange: 1
-    DialogueText: 
-    TextPopupBody: 'The Report has been updated.
-
-'
-    TextPopupDuration: 2
-    PopupAnchorPlacement: 0
-    PopupAnchoredOffset: {x: -900, y: 390}
-    UseExactPopupPosition: 0
-    ExactAnchoredPosition: {x: 0, y: 0}
-    ObjectsToEnable: []
-    ObjectsToDisable: []
-    OneShot: 1
-    OneShotSharedKey: firsttemp
+    ConfirmCueText: The Report has been updated.
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: firsttemp
 --- !u!1 &7420366316595443458
 GameObject:
   m_ObjectHideFlags: 0
@@ -8366,9 +7908,9 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 130
+    Actions: 512
     StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
     ItemToGive: {fileID: 0}
     ItemIDToConsume: 
     QuestIDToComplete: 
@@ -8386,6 +7928,11 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
+    ConfirmCueText: The Report has been updated.
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: firsttemp
   - RequiredTool: 3
     RequiredItem: {fileID: 0}
     RequiredItemID: 
@@ -8599,7 +8146,7 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 386
+    Actions: 512
     StateVariant: {fileID: 0}
     ClueToCollect: {fileID: 11400000, guid: e7c4af955770cd1489fa16f91c49a49e, type: 2}
     ItemToGive: {fileID: 0}
@@ -8613,16 +8160,21 @@ MonoBehaviour:
     - Category: 2
       ScoreChange: 1
     DialogueText: 
-    TextPopupBody: The Report has been updated.
+    TextPopupBody: 1.4 x 0.9 cm
     TextPopupDuration: 2
-    PopupAnchorPlacement: 0
-    PopupAnchoredOffset: {x: -900, y: 360}
+    PopupAnchorPlacement: 4
+    PopupAnchoredOffset: {x: 40, y: 40}
     UseExactPopupPosition: 0
     ExactAnchoredPosition: {x: 0, y: 0}
     ObjectsToEnable: []
     ObjectsToDisable: []
-    OneShot: 1
+    OneShot: 0
     OneShotSharedKey: cont
+    ConfirmCueText: The Report has been updated.
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 360}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: cont
 --- !u!1 &7824294957536585820
 GameObject:
   m_ObjectHideFlags: 0
@@ -9099,9 +8651,9 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 130
+    Actions: 512
     StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50d72b7dc808ff3418800adc342670e7, type: 2}
     ItemToGive: {fileID: 0}
     ItemIDToConsume: 
     QuestIDToComplete: 
@@ -9123,34 +8675,11 @@ MonoBehaviour:
     - {fileID: 9133320278299043917}
     OneShot: 0
     OneShotSharedKey: 
-  - RequiredTool: 4
-    RequiredItem: {fileID: 0}
-    RequiredItemID: 
-    ConsumeRequiredItemOnUse: 0
-    Actions: 256
-    StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
-    ItemToGive: {fileID: 0}
-    ItemIDToConsume: 
-    QuestIDToComplete: 
-    InvestigationPointCategory: 2
-    InvestigationPointChange: 2
-    InvestigationPointChanges: []
-    DialogueText: 
-    TextPopupBody: "31.2\u2103"
-    TextPopupDuration: 3
-    PopupAnchorPlacement: 4
-    PopupAnchoredOffset: {x: 40, y: 40}
-    UseExactPopupPosition: 0
-    ExactAnchoredPosition: {x: 0, y: 0}
-    ObjectsToEnable:
-    - {fileID: 775927960698963958}
-    - {fileID: 6062230466836874634}
-    ObjectsToDisable:
-    - {fileID: 1774823682202728929}
-    - {fileID: 9133320278299043917}
-    OneShot: 1
-    OneShotSharedKey: firsttemp
+    ConfirmCueText: The Report has been updated.
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: firsttemp
 --- !u!114 &590581174634212276
 MonoBehaviour:
   m_ObjectHideFlags: 0

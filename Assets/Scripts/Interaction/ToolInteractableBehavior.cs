@@ -30,6 +30,7 @@ namespace NSC.Interaction
         ShowDialogue    = 1 << 6,  // Spawn a dialogue popup from a string
         ShowTextPopup   = 1 << 7,  // Spawn a small text-only popup
         ChangeInvestigationPoints = 1 << 8, // Adjust investigation score
+        ShowMeasuredData = 1 << 9, // Show a persistent clickable data popup; clicking it collects ClueToCollect
     }
 
     [System.Serializable]
@@ -119,8 +120,28 @@ namespace NSC.Interaction
         [Tooltip("Optional shared session key for linked OneShot behaviors. Use the same value on multiple hitboxes if firing one should disable all of them for this session.")]
         public string OneShotSharedKey;
 
+        [Header("Measured Data Confirm")]
+        [Tooltip("Text popup shown after the measured data is confirmed and written to the report. Leave empty for no cue.")]
+        public string ConfirmCueText;
+
+        [Tooltip("Placement anchor for the confirm cue popup shown after the data is committed.")]
+        public PopupPlacement ConfirmCuePlacement = PopupPlacement.Center;
+
+        [Tooltip("Offset from ConfirmCuePlacement for the confirm cue popup.")]
+        public Vector2 ConfirmCueOffset = new Vector2(-900f, 390f);
+
+        [Tooltip("If true, the measured data can only be committed to the report once per session.")]
+        public bool ConfirmOneShot = true;
+
+        [Tooltip("Optional shared session key for linked ConfirmOneShot behaviors. Use the same value on multiple hitboxes so committing one prevents commits on all of them.")]
+        public string ConfirmOneShotSharedKey;
+
         /// <summary>Runtime-only flag. Not serialized.</summary>
         [System.NonSerialized]
         public bool HasFired = false;
+
+        /// <summary>Runtime-only flag. Not serialized.</summary>
+        [System.NonSerialized]
+        public bool ConfirmHasFired = false;
     }
 }

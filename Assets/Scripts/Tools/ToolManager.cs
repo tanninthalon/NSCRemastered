@@ -32,6 +32,7 @@ namespace NSC.Tools
         // ─── Private State ────────────────────────────────────────────────────────
         private ToolType _currentTool = ToolType.None;
         private ItemSO _currentItem = null;
+        private InventoryManager _inventoryManager;
 
         [Header("Equipped Item Popup")]
         [SerializeField] private bool _showEquippedItemPopup = true;
@@ -53,6 +54,19 @@ namespace NSC.Tools
 
             Instance = this;
             DontDestroyOnLoad(gameObject);
+        }
+
+        private void Start()
+        {
+            BindInventoryManager();
+        }
+
+        private void OnDestroy()
+        {
+            UnbindInventoryManager();
+
+            if (Instance == this)
+                Instance = null;
         }
 
         // ─── Public API ───────────────────────────────────────────────────────────
@@ -282,6 +296,35 @@ namespace NSC.Tools
                 _equippedItemPopupOffset,
                 closeExistingInPlacement: true,
                 duration: _equippedItemPopupDuration);
+        }
+
+        private void BindInventoryManager()
+        {
+            if (_inventoryManager == InventoryManager.Instance)
+                return;
+
+            UnbindInventoryManager();
+
+            _inventoryManager = InventoryManager.Instance;
+            if (_inventoryManager != null)
+                _inventoryManager.OnItemRemoved += HandleInventoryItemRemoved;
+        }
+
+        private void UnbindInventoryManager()
+        {
+            if (_inventoryManager != null)
+                _inventoryManager.OnItemRemoved -= HandleInventoryItemRemoved;
+
+            _inventoryManager = null;
+        }
+
+        private void HandleInventoryItemRemoved(string itemID)
+        {
+            if (_currentItem == null || string.IsNullOrEmpty(itemID))
+                return;
+
+            if (string.Equals(_currentItem.ItemID, itemID, StringComparison.Ordinal))
+                UnequipItem();
         }
 
         private void ShowEquippedToolPopup(ToolType tool)

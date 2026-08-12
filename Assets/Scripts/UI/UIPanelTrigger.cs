@@ -94,7 +94,7 @@ namespace NSC.UI
 
         private void TriggerOpen()
         {
-            GameObject panelInstance = UIManager.Instance.ShowPanel(_panelPrefab, _closeOthersOnOpen);
+            GameObject panelInstance = UIManager.Instance.ShowPanel(_panelPrefab, _closeOthersOnOpen, this);
             
             // Record states and disable toggle objects when opening
             _previousActiveStates.Clear();
@@ -141,6 +141,9 @@ namespace NSC.UI
         /// </summary>
         public void TriggerClose()
         {
+            if (UIManager.Instance == null)
+                return;
+
             GameObject panelInstance = UIManager.Instance.GetInstance(_panelPrefab);
             if (panelInstance == null) return;
 

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15c8e731154fce240a144f1647628a3d, type: 3}
+  m_Name: HeartBloodResult
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.UI.Report.ClueData
+  ClueID: toxicology_heart_blood
+  Updates: []
+  TargetOrgan: {fileID: 11400000, guid: a0000000000000000000000000000002, type: 2}
+  OrganID:
+  OrganUpdates:
+  - FieldToUpdate: 1
+    StringValue: "Heart"
+    SpriteValue: {fileID: 0}
+  - FieldToUpdate: 6
+    StringValue: "Laboratory: Heart blood: sodium azide is detected, corroborating systemic exposure; interpreted as a backup specimen because central blood is more susceptible to postmortem redistribution."
+    SpriteValue: {fileID: 0}

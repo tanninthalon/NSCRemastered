@@ -142,6 +142,7 @@ namespace NSC.Room
             _subRoomHistory.Clear();
             if (NSC.Interaction.InspectionController.Instance != null)
                 NSC.Interaction.InspectionController.Instance.ClearInspection();
+            NSC.OrganInvestigation.OrganInvestigationManager.Instance?.RefreshInspectedBodyObjects();
 
             DeactivateCurrentRoom();
 
@@ -255,6 +256,7 @@ namespace NSC.Room
 
             if (NSC.Interaction.InspectionController.Instance != null)
                 NSC.Interaction.InspectionController.Instance.ClearInspection();
+            NSC.OrganInvestigation.OrganInvestigationManager.Instance?.RefreshInspectedBodyObjects();
 
             GameStateManager.Instance?.SetInteractionState(InteractionState.Idle);
             NSC.Camera.CameraController.Instance?.SnapToRoom();
@@ -331,6 +333,7 @@ namespace NSC.Room
 
             if (NSC.Interaction.InspectionController.Instance != null)
                 NSC.Interaction.InspectionController.Instance.ClearInspection();
+            NSC.OrganInvestigation.OrganInvestigationManager.Instance?.RefreshInspectedBodyObjects();
 
             NSC.Camera.CameraController.Instance?.SnapToRoom();
             ClearRoomPool();

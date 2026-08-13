@@ -291,7 +291,7 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-    ConfirmCueText: The Report has been updated.
+    ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
@@ -496,7 +496,7 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-    ConfirmCueText: The Report has been updated.
+    ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
@@ -701,7 +701,7 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-    ConfirmCueText: The Report has been updated.
+    ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
@@ -917,7 +917,7 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-    ConfirmCueText: The Report has been updated.
+    ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
@@ -1128,6 +1128,11 @@ MonoBehaviour:
     - {fileID: 1774801165732810814}
     OneShot: 1
     OneShotSharedKey: 
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
   - RequiredTool: 4
     RequiredItem: {fileID: 0}
     RequiredItemID: 
@@ -1155,7 +1160,7 @@ MonoBehaviour:
     - {fileID: 6062230466836874634}
     OneShot: 0
     OneShotSharedKey: 
-    ConfirmCueText: The Report has been updated.
+    ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
@@ -1377,7 +1382,7 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-    ConfirmCueText: The Report has been updated.
+    ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
@@ -1543,7 +1548,7 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 386
+    Actions: 258
     StateVariant: {fileID: 0}
     ClueToCollect: {fileID: 11400000, guid: 16b46f131ec1d6f41aedd3cac29d844b, type: 2}
     ItemToGive: {fileID: 0}
@@ -1557,7 +1562,7 @@ MonoBehaviour:
     - Category: 2
       ScoreChange: -2
     DialogueText: 
-    TextPopupBody: The Report has been updated.
+    TextPopupBody: 
     TextPopupDuration: 2
     PopupAnchorPlacement: 0
     PopupAnchoredOffset: {x: -900, y: 390}
@@ -1567,6 +1572,11 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 1
     OneShotSharedKey: lacech
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
   - RequiredTool: 5
     RequiredItem: {fileID: 0}
     RequiredItemID: 
@@ -1595,7 +1605,7 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: lacech
-    ConfirmCueText: The Report has been updated.
+    ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
@@ -1714,7 +1724,7 @@ MonoBehaviour:
   SubroomData: {fileID: 11400000, guid: 6123e3497c50ae54cbf45b32b2163430, type: 2}
   SubroomPrefab: {fileID: 0}
   SubroomPrefabId: 
-  OpenedContentPrefab: {fileID: 0}
+  OpenedContentPrefab: {fileID: 3870104098842263360, guid: 10000000000000000000000000000004, type: 3}
 --- !u!60 &5591456777539542738
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -2045,7 +2055,7 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-    ConfirmCueText: The Report has been updated.
+    ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
@@ -2210,7 +2220,7 @@ MonoBehaviour:
   SubroomData: {fileID: 11400000, guid: 6123e3497c50ae54cbf45b32b2163430, type: 2}
   SubroomPrefab: {fileID: 0}
   SubroomPrefabId: 
-  OpenedContentPrefab: {fileID: 0}
+  OpenedContentPrefab: {fileID: 1804930195335702436, guid: 10000000000000000000000000000010, type: 3}
 --- !u!114 &4697608635714290909
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2831,6 +2841,11 @@ MonoBehaviour:
     - {fileID: 9133320278299043917}
     OneShot: 1
     OneShotSharedKey: 
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
   - RequiredTool: 4
     RequiredItem: {fileID: 0}
     RequiredItemID: 
@@ -2859,7 +2874,7 @@ MonoBehaviour:
     - {fileID: 9133320278299043917}
     OneShot: 0
     OneShotSharedKey: 
-    ConfirmCueText: The Report has been updated.
+    ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
@@ -3081,7 +3096,7 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-    ConfirmCueText: The Report has been updated.
+    ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
@@ -3286,7 +3301,7 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-    ConfirmCueText: The Report has been updated.
+    ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
@@ -3320,6 +3335,11 @@ MonoBehaviour:
     - {fileID: 2278292473378350621}
     OneShot: 0
     OneShotSharedKey: 
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
 --- !u!1 &2371881098979773519
 GameObject:
   m_ObjectHideFlags: 0
@@ -3519,7 +3539,7 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-    ConfirmCueText: The Report has been updated.
+    ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
@@ -3685,7 +3705,7 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 386
+    Actions: 258
     StateVariant: {fileID: 0}
     ClueToCollect: {fileID: 11400000, guid: 16b46f131ec1d6f41aedd3cac29d844b, type: 2}
     ItemToGive: {fileID: 0}
@@ -3699,7 +3719,7 @@ MonoBehaviour:
     - Category: 2
       ScoreChange: -2
     DialogueText: 
-    TextPopupBody: The Report has been updated.
+    TextPopupBody: 
     TextPopupDuration: 2
     PopupAnchorPlacement: 0
     PopupAnchoredOffset: {x: -900, y: 390}
@@ -3709,6 +3729,11 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 1
     OneShotSharedKey: lacech
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
   - RequiredTool: 5
     RequiredItem: {fileID: 0}
     RequiredItemID: 
@@ -3737,7 +3762,7 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: lacech
-    ConfirmCueText: The Report has been updated.
+    ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
@@ -3903,7 +3928,7 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 386
+    Actions: 258
     StateVariant: {fileID: 0}
     ClueToCollect: {fileID: 11400000, guid: 2950fbc2bf8c34140b064d9ea455f54f, type: 2}
     ItemToGive: {fileID: 0}
@@ -3917,7 +3942,7 @@ MonoBehaviour:
     - Category: 2
       ScoreChange: -2
     DialogueText: 
-    TextPopupBody: The Report has been updated.
+    TextPopupBody: 
     TextPopupDuration: 2
     PopupAnchorPlacement: 0
     PopupAnchoredOffset: {x: -900, y: 390}
@@ -3927,6 +3952,11 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 1
     OneShotSharedKey: lace
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
   - RequiredTool: 5
     RequiredItem: {fileID: 0}
     RequiredItemID: 
@@ -3955,7 +3985,7 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: lace
-    ConfirmCueText: The Report has been updated.
+    ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
@@ -4251,7 +4281,7 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-    ConfirmCueText: The Report has been updated.
+    ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
@@ -4455,7 +4485,7 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-    ConfirmCueText: The Report has been updated.
+    ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
@@ -4641,7 +4671,7 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-    ConfirmCueText: The Report has been updated.
+    ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
@@ -4670,6 +4700,11 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 1
     OneShotSharedKey: pfbdraw
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
 --- !u!1 &4182748115056071528
 GameObject:
   m_ObjectHideFlags: 0
@@ -4869,7 +4904,7 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-    ConfirmCueText: The Report has been updated.
+    ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
@@ -5073,7 +5108,7 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-    ConfirmCueText: The Report has been updated.
+    ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
@@ -5277,7 +5312,7 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-    ConfirmCueText: The Report has been updated.
+    ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
@@ -5715,7 +5750,7 @@ MonoBehaviour:
   SubroomData: {fileID: 11400000, guid: 6123e3497c50ae54cbf45b32b2163430, type: 2}
   SubroomPrefab: {fileID: 0}
   SubroomPrefabId: 
-  OpenedContentPrefab: {fileID: 0}
+  OpenedContentPrefab: {fileID: 5681483364583612546, guid: 10000000000000000000000000000002, type: 3}
 --- !u!114 &3311929623878362803
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5930,7 +5965,7 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-    ConfirmCueText: The Report has been updated.
+    ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
@@ -6394,6 +6429,11 @@ MonoBehaviour:
     - {fileID: 1774801165732810814}
     OneShot: 1
     OneShotSharedKey: 
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
   - RequiredTool: 4
     RequiredItem: {fileID: 0}
     RequiredItemID: 
@@ -6421,7 +6461,7 @@ MonoBehaviour:
     - {fileID: 6062230466836874634}
     OneShot: 0
     OneShotSharedKey: 
-    ConfirmCueText: The Report has been updated.
+    ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
@@ -6734,7 +6774,7 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-    ConfirmCueText: The Report has been updated.
+    ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
@@ -6900,7 +6940,7 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 386
+    Actions: 258
     StateVariant: {fileID: 0}
     ClueToCollect: {fileID: 11400000, guid: 16b46f131ec1d6f41aedd3cac29d844b, type: 2}
     ItemToGive: {fileID: 0}
@@ -6914,7 +6954,7 @@ MonoBehaviour:
     - Category: 2
       ScoreChange: -2
     DialogueText: 
-    TextPopupBody: The Report has been updated.
+    TextPopupBody: 
     TextPopupDuration: 2
     PopupAnchorPlacement: 0
     PopupAnchoredOffset: {x: -900, y: 390}
@@ -6924,6 +6964,11 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 1
     OneShotSharedKey: lacech
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
   - RequiredTool: 5
     RequiredItem: {fileID: 0}
     RequiredItemID: 
@@ -6952,7 +6997,7 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: lacech
-    ConfirmCueText: The Report has been updated.
+    ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
@@ -7117,7 +7162,7 @@ MonoBehaviour:
   SubroomData: {fileID: 11400000, guid: 6123e3497c50ae54cbf45b32b2163430, type: 2}
   SubroomPrefab: {fileID: 0}
   SubroomPrefabId: 
-  OpenedContentPrefab: {fileID: 0}
+  OpenedContentPrefab: {fileID: 6228950577874043230, guid: 1000000000000000000000000000000f, type: 3}
 --- !u!114 &8405660441853357818
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7429,7 +7474,7 @@ MonoBehaviour:
     - {fileID: 6454175499698079801}
     OneShot: 0
     OneShotSharedKey: 
-    ConfirmCueText: The Report has been updated.
+    ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
@@ -7742,7 +7787,7 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-    ConfirmCueText: The Report has been updated.
+    ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
@@ -7928,7 +7973,7 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
-    ConfirmCueText: The Report has been updated.
+    ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
@@ -7957,6 +8002,11 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 1
     OneShotSharedKey: pfbdraw
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
 --- !u!1 &7666198892532481004
 GameObject:
   m_ObjectHideFlags: 0
@@ -8118,7 +8168,7 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 386
+    Actions: 258
     StateVariant: {fileID: 0}
     ClueToCollect: {fileID: 11400000, guid: 06c8396fb626be1458378f0e0adcd4bd, type: 2}
     ItemToGive: {fileID: 0}
@@ -8132,7 +8182,7 @@ MonoBehaviour:
     - Category: 2
       ScoreChange: -1
     DialogueText: 
-    TextPopupBody: The Report has been updated.
+    TextPopupBody: 
     TextPopupDuration: 2
     PopupAnchorPlacement: 0
     PopupAnchoredOffset: {x: -900, y: 360}
@@ -8142,6 +8192,11 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 1
     OneShotSharedKey: cont
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
   - RequiredTool: 5
     RequiredItem: {fileID: 0}
     RequiredItemID: 
@@ -8170,7 +8225,7 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: cont
-    ConfirmCueText: The Report has been updated.
+    ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 360}
     ConfirmOneShot: 1
@@ -8335,7 +8390,7 @@ MonoBehaviour:
   SubroomData: {fileID: 11400000, guid: 6123e3497c50ae54cbf45b32b2163430, type: 2}
   SubroomPrefab: {fileID: 0}
   SubroomPrefabId: 
-  OpenedContentPrefab: {fileID: 0}
+  OpenedContentPrefab: {fileID: 1257176358782121119, guid: 10000000000000000000000000000011, type: 3}
 --- !u!114 &780998160089467182
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8647,6 +8702,11 @@ MonoBehaviour:
     - {fileID: 9133320278299043917}
     OneShot: 1
     OneShotSharedKey: 
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
   - RequiredTool: 4
     RequiredItem: {fileID: 0}
     RequiredItemID: 
@@ -8675,7 +8735,7 @@ MonoBehaviour:
     - {fileID: 9133320278299043917}
     OneShot: 0
     OneShotSharedKey: 
-    ConfirmCueText: The Report has been updated.
+    ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1

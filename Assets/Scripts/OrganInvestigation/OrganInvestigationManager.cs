@@ -48,7 +48,8 @@ namespace NSC.OrganInvestigation
             string backgroundSourceRoomId,
             GameObject backgroundPrefab,
             GameObject specificContentPrefab,
-            GameObject bodyObjectToHide)
+            GameObject bodyVisualToHide,
+            GameObject bodyHitboxToDisable)
         {
             string normalizedOrganId = NormalizeOrganId(organId);
             if (string.IsNullOrEmpty(normalizedOrganId))
@@ -69,8 +70,11 @@ namespace NSC.OrganInvestigation
             if (specificContentPrefab != null)
                 registration.SpecificContentPrefab = specificContentPrefab;
 
-            if (bodyObjectToHide != null)
-                registration.BodyObjectsToHide.Add(bodyObjectToHide);
+            if (bodyVisualToHide != null)
+                registration.BodyObjectsToHide.Add(bodyVisualToHide);
+
+            if (bodyHitboxToDisable != null)
+                registration.BodyObjectsToHide.Add(bodyHitboxToDisable);
 
             if (_inspectedOrganIds.Contains(normalizedOrganId))
                 ApplyInspectedBodyState(registration);
@@ -192,6 +196,18 @@ namespace NSC.OrganInvestigation
             return !string.IsNullOrEmpty(normalizedOrganId) && _inspectedOrganIds.Contains(normalizedOrganId);
         }
 
+        /// <summary>
+        /// Reapplies body-object hiding after another system restores inspected child objects.
+        /// </summary>
+        public void RefreshInspectedBodyObjects()
+        {
+            foreach (string organId in _inspectedOrganIds)
+            {
+                if (_registrations.TryGetValue(organId, out OrganRegistration registration))
+                    ApplyInspectedBodyState(registration);
+            }
+        }
+
         private bool TryResolveRegistration(OrganInvestigationEntry entry, out string organId, out OrganRegistration registration)
         {
             organId = NormalizeOrganId(entry.OrganId);
@@ -210,9 +226,16 @@ namespace NSC.OrganInvestigation
             }
 
             GameObject specificContentPrefab = entry.GetSpecificOrganContentPrefab();
-            GameObject bodyObjectToHide = entry.GetBodyObjectToHide();
+            GameObject bodyVisualToHide = entry.GetBodyObjectToHide();
+            GameObject bodyHitboxToDisable = entry.gameObject;
 
-            RegisterOrgan(organId, backgroundSourceRoomId, backgroundPrefab, specificContentPrefab, bodyObjectToHide);
+            RegisterOrgan(
+                organId,
+                backgroundSourceRoomId,
+                backgroundPrefab,
+                specificContentPrefab,
+                bodyVisualToHide,
+                bodyHitboxToDisable);
             return _registrations.TryGetValue(organId, out registration);
         }
 

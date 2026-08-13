@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15c8e731154fce240a144f1647628a3d, type: 3}
+  m_Name: PituitaryInternal
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.UI.Report.ClueData
+  ClueID: pituitary_internal_examination
+  Updates: []
+  TargetOrgan: {fileID: 11400000, guid: a000000000000000000000000000000e, type: 2}
+  OrganID:
+  OrganUpdates:
+  - FieldToUpdate: 6
+    StringValue: "Uniform pink-tan cut surface without focal lesion."
+    SpriteValue: {fileID: 0}
+  - FieldToUpdate: 7
+    StringValue: "Grossly unremarkable pituitary."
+    SpriteValue: {fileID: 0}

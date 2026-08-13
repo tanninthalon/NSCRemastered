@@ -1983,6 +1983,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.UI.Report.ReportManager
   _reportTemplate: {fileID: 11400000, guid: 11462874c72af724c9bedc5f98ae281e, type: 2}
+  _showReportUpdateCue: 1
+  _reportUpdatePopupPrefab: {fileID: 0}
+  _reportUpdateTextPopupPrefab: {fileID: 0}
+  _reportUpdateCueText: The Report has been updated.
+  _reportUpdateCuePlacement: 0
+  _reportUpdateCueOffset: {x: -900, y: 390}
+  _reportUpdateCueDuration: 2
+  _closeExistingReportUpdateCue: 1
 --- !u!114 &1107498431
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2012,6 +2020,14 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 7dd20bb78ec4cf744a1c8e93e9da41c2, type: 2}
   - {fileID: 11400000, guid: dabc5665bb41ff141a4dc58cdc0304a8, type: 2}
   - {fileID: 11400000, guid: 7ca893dc3944a90498503f76438fc7b1, type: 2}
+  _showQuestCompletionCue: 1
+  _questCompletionPopupPrefab: {fileID: 0}
+  _questCompletionTextPopupPrefab: {fileID: 0}
+  _questCompletionCueText: '{quest} has been completed!'
+  _questCompletionCuePlacement: 0
+  _questCompletionCueOffset: {x: -900, y: 390}
+  _questCompletionCueDuration: 2
+  _closeExistingQuestCompletionCue: 1
 --- !u!114 &1107498433
 MonoBehaviour:
   m_ObjectHideFlags: 0

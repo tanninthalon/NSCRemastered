@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using NSC.UI.Popup;
 using UnityEngine;
 
 namespace NSC.UI.Report
@@ -11,6 +12,20 @@ namespace NSC.UI.Report
         [Header("Data")]
         [Tooltip("The template report data asset. A runtime copy will be made to protect your original file.")]
         [SerializeField] private CaseReportSO _reportTemplate;
+
+        [Header("Report Update Cue")]
+        [Tooltip("Show a popup automatically whenever runtime report data changes.")]
+        [SerializeField] private bool _showReportUpdateCue = true;
+        [Tooltip("Optional fully custom popup. When assigned, it is shown instead of the text popup below.")]
+        [SerializeField] private PopupBase _reportUpdatePopupPrefab;
+        [Tooltip("Optional text popup prefab. Leave empty to use PopupManager's Default Text Popup Prefab.")]
+        [SerializeField] private TextPopupController _reportUpdateTextPopupPrefab;
+        [TextArea(1, 3)]
+        [SerializeField] private string _reportUpdateCueText = "Report updated";
+        [SerializeField] private PopupPlacement _reportUpdateCuePlacement = PopupPlacement.Center;
+        [SerializeField] private Vector2 _reportUpdateCueOffset = Vector2.zero;
+        [SerializeField] private float _reportUpdateCueDuration = -1f;
+        [SerializeField] private bool _closeExistingReportUpdateCue = true;
         
         /// <summary>
         /// The active runtime copy of the report. Safe to modify!
@@ -129,8 +144,7 @@ namespace NSC.UI.Report
             EvaluateAutoFillDefinitions();
             ReapplySelectedInterpretationIfNeeded();
 
-            // Notify UI
-            OnReportUpdated?.Invoke();
+            NotifyReportUpdated();
         }
 
         public bool HasCollectedClue(string clueID)
@@ -177,7 +191,7 @@ namespace NSC.UI.Report
 
             CurrentReport.MannerOfDeath = manner;
             ReapplySelectedInterpretationIfNeeded();
-            OnReportUpdated?.Invoke();
+            NotifyReportUpdated();
             return true;
         }
 
@@ -188,7 +202,7 @@ namespace NSC.UI.Report
 
             _isCaseSigned = true;
             OnCaseSigned?.Invoke();
-            OnReportUpdated?.Invoke();
+            NotifyReportUpdated();
             return true;
         }
 
@@ -206,7 +220,7 @@ namespace NSC.UI.Report
             _selectedInterpretation = interpretation;
             ApplySelectedInterpretationOverlay();
             OnInterpretationSelected?.Invoke(_selectedInterpretation);
-            OnReportUpdated?.Invoke();
+            NotifyReportUpdated();
             return true;
         }
 
@@ -225,7 +239,7 @@ namespace NSC.UI.Report
             RestoreSelectedInterpretationSnapshot();
             _selectedInterpretation = null;
             OnInterpretationSelected?.Invoke(null);
-            OnReportUpdated?.Invoke();
+            NotifyReportUpdated();
         }
 
         public void ClearConfirmedInterpretation()
@@ -535,6 +549,50 @@ namespace NSC.UI.Report
                         CurrentReport.MannerOfDeath = mannerOfDeath;
                     break;
             }
+        }
+
+        private void NotifyReportUpdated()
+        {
+            OnReportUpdated?.Invoke();
+            ShowReportUpdateCue();
+        }
+
+        private void ShowReportUpdateCue()
+        {
+            if (!_showReportUpdateCue || PopupManager.Instance == null)
+                return;
+
+            if (_reportUpdatePopupPrefab != null)
+            {
+                PopupManager.Instance.ShowPopup(
+                    _reportUpdatePopupPrefab,
+                    _reportUpdateCuePlacement,
+                    _reportUpdateCueOffset,
+                    _closeExistingReportUpdateCue);
+                return;
+            }
+
+            if (string.IsNullOrWhiteSpace(_reportUpdateCueText))
+                return;
+
+            if (_reportUpdateTextPopupPrefab != null)
+            {
+                PopupManager.Instance.ShowTextPopup(
+                    _reportUpdateTextPopupPrefab,
+                    _reportUpdateCueText,
+                    _reportUpdateCuePlacement,
+                    _reportUpdateCueOffset,
+                    _closeExistingReportUpdateCue,
+                    _reportUpdateCueDuration);
+                return;
+            }
+
+            PopupManager.Instance.ShowTextPopup(
+                _reportUpdateCueText,
+                _reportUpdateCuePlacement,
+                _reportUpdateCueOffset,
+                _closeExistingReportUpdateCue,
+                _reportUpdateCueDuration);
         }
 
         private static bool HasMeaningfulText(string value)

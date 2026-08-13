@@ -803,7 +803,7 @@ MonoBehaviour:
     RequiredItem: {fileID: 11400000, guid: 5181a3a4f4b8c2f42b612d0b9107ee59, type: 2}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 1
-    Actions: 418
+    Actions: 290
     StateVariant: {fileID: 7099423532868143878}
     ClueToCollect: {fileID: 11400000, guid: 9e73a627bd700e0438775fcdb8895ca2, type: 2}
     ItemToGive: {fileID: 0}
@@ -817,7 +817,7 @@ MonoBehaviour:
     - Category: 2
       ScoreChange: 5
     DialogueText: 
-    TextPopupBody: The Report has been updated.
+    TextPopupBody: 
     TextPopupDuration: 2
     PopupAnchorPlacement: 0
     PopupAnchoredOffset: {x: -900, y: 360}

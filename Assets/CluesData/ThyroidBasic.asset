@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15c8e731154fce240a144f1647628a3d, type: 3}
+  m_Name: ThyroidBasic
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.UI.Report.ClueData
+  ClueID: thyroid_basic_examination
+  Updates: []
+  TargetOrgan: {fileID: 11400000, guid: a000000000000000000000000000000a, type: 2}
+  OrganID:
+  OrganUpdates:
+  - FieldToUpdate: 1
+    StringValue: "Thyroid"
+    SpriteValue: {fileID: 0}
+  - FieldToUpdate: 2
+    StringValue: ""
+    SpriteValue: {fileID: 0}
+  - FieldToUpdate: 3
+    StringValue: "22 g"
+    SpriteValue: {fileID: 0}
+  - FieldToUpdate: 5
+    StringValue: "Red-brown"
+    SpriteValue: {fileID: 0}

@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15c8e731154fce240a144f1647628a3d, type: 3}
+  m_Name: SmallAndLargeIntestinesMeasurements
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.UI.Report.ClueData
+  ClueID: intestines_measurements
+  Updates: []
+  TargetOrgan: {fileID: 11400000, guid: a0000000000000000000000000000011, type: 2}
+  OrganID:
+  OrganUpdates:
+  - FieldToUpdate: 4
+    StringValue: "Small bowel: 620 cm x 2.5 cm\nColon: 150 cm x 5.0 cm"
+    SpriteValue: {fileID: 0}

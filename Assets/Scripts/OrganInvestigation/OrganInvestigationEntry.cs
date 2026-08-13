@@ -112,7 +112,8 @@ namespace NSC.OrganInvestigation
                 roomId,
                 backgroundPrefab,
                 GetSpecificOrganContentPrefab(),
-                GetBodyObjectToHide());
+                GetBodyObjectToHide(),
+                gameObject);
         }
     }
 }

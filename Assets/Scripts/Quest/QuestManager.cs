@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Serialization;
+using NSC.UI.Popup;
 using NSC.UI.Report;
 
 namespace NSC.Quest
@@ -14,6 +15,20 @@ namespace NSC.Quest
         [Tooltip("Template quest assets for the current case. Runtime copies are created from these on Awake.")]
         [FormerlySerializedAs("_quests")]
         [SerializeField] private List<QuestSO> _questTemplates = new List<QuestSO>();
+
+        [Header("Quest Completion Cue")]
+        [Tooltip("Show a popup automatically whenever a quest becomes complete.")]
+        [SerializeField] private bool _showQuestCompletionCue = true;
+        [Tooltip("Optional fully custom popup. When assigned, it is shown instead of the text popup below.")]
+        [SerializeField] private PopupBase _questCompletionPopupPrefab;
+        [Tooltip("Optional text popup prefab. Leave empty to use PopupManager's Default Text Popup Prefab.")]
+        [SerializeField] private TextPopupController _questCompletionTextPopupPrefab;
+        [TextArea(1, 3)]
+        [SerializeField] private string _questCompletionCueText = "Quest completed: {quest}";
+        [SerializeField] private PopupPlacement _questCompletionCuePlacement = PopupPlacement.Center;
+        [SerializeField] private Vector2 _questCompletionCueOffset = Vector2.zero;
+        [SerializeField] private float _questCompletionCueDuration = -1f;
+        [SerializeField] private bool _closeExistingQuestCompletionCue = true;
 
         public static event Action<string> OnQuestCompleteRequested;
 
@@ -229,6 +244,7 @@ namespace NSC.Quest
 
             quest.State = QuestState.Done;
             Debug.Log($"[QuestManager] Quest completed: '{quest.QuestID}'");
+            ShowQuestCompletionCue(quest);
 
             QuestSO current = quest;
             while (_parentByQuest.TryGetValue(current, out QuestSO parent) && parent != null)
@@ -238,8 +254,52 @@ namespace NSC.Quest
 
                 parent.State = QuestState.Done;
                 Debug.Log($"[QuestManager] Parent quest auto-completed: '{parent.QuestID}'");
+                ShowQuestCompletionCue(parent);
                 current = parent;
             }
+        }
+
+        private void ShowQuestCompletionCue(QuestSO quest)
+        {
+            if (!_showQuestCompletionCue || quest == null || PopupManager.Instance == null)
+                return;
+
+            if (_questCompletionPopupPrefab != null)
+            {
+                PopupManager.Instance.ShowPopup(
+                    _questCompletionPopupPrefab,
+                    _questCompletionCuePlacement,
+                    _questCompletionCueOffset,
+                    _closeExistingQuestCompletionCue);
+                return;
+            }
+
+            if (string.IsNullOrWhiteSpace(_questCompletionCueText))
+                return;
+
+            string displayName = string.IsNullOrWhiteSpace(quest.Description)
+                ? quest.QuestID
+                : quest.Description;
+            string cueText = _questCompletionCueText.Replace("{quest}", displayName ?? string.Empty);
+
+            if (_questCompletionTextPopupPrefab != null)
+            {
+                PopupManager.Instance.ShowTextPopup(
+                    _questCompletionTextPopupPrefab,
+                    cueText,
+                    _questCompletionCuePlacement,
+                    _questCompletionCueOffset,
+                    _closeExistingQuestCompletionCue,
+                    _questCompletionCueDuration);
+                return;
+            }
+
+            PopupManager.Instance.ShowTextPopup(
+                cueText,
+                _questCompletionCuePlacement,
+                _questCompletionCueOffset,
+                _closeExistingQuestCompletionCue,
+                _questCompletionCueDuration);
         }
 
         private static bool AreAllSubQuestsDone(QuestSO quest)

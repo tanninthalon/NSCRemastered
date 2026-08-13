@@ -411,7 +411,7 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 386
+    Actions: 258
     StateVariant: {fileID: 0}
     ClueToCollect: {fileID: 11400000, guid: ef1f0e1a40640a044afda3babdcf6856, type: 2}
     ItemToGive: {fileID: 0}
@@ -425,7 +425,7 @@ MonoBehaviour:
     - Category: 2
       ScoreChange: 5
     DialogueText: 
-    TextPopupBody: The Report has been updated.
+    TextPopupBody: 
     TextPopupDuration: 2
     PopupAnchorPlacement: 0
     PopupAnchoredOffset: {x: -900, y: 390}
@@ -789,7 +789,7 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 386
+    Actions: 258
     StateVariant: {fileID: 0}
     ClueToCollect: {fileID: 11400000, guid: 5c13c36eeede7934b875a26c2e71b1c0, type: 2}
     ItemToGive: {fileID: 0}
@@ -803,7 +803,7 @@ MonoBehaviour:
     - Category: 2
       ScoreChange: 3
     DialogueText: 
-    TextPopupBody: The Report has been updated.
+    TextPopupBody: 
     TextPopupDuration: 2
     PopupAnchorPlacement: 0
     PopupAnchoredOffset: {x: -900, y: 390}
@@ -827,7 +827,7 @@ MonoBehaviour:
     InvestigationPointChange: 0
     InvestigationPointChanges: []
     DialogueText: 
-    TextPopupBody: The Report has been updated.
+    TextPopupBody: 
     TextPopupDuration: 2
     PopupAnchorPlacement: 0
     PopupAnchoredOffset: {x: -900, y: 390}

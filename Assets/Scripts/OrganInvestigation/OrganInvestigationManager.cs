@@ -100,6 +100,12 @@ namespace NSC.OrganInvestigation
                 return false;
             }
 
+            if (RoomManager.Instance == null)
+            {
+                Debug.LogWarning($"[OrganInvestigationManager] Cannot enter organ '{organId}' because no RoomManager exists.");
+                return false;
+            }
+
             bool isNewInspection = _inspectedOrganIds.Add(organId);
             ApplyInspectedBodyState(registration);
             if (isNewInspection)
@@ -107,12 +113,6 @@ namespace NSC.OrganInvestigation
 
             _activeSpecificOrganId = organId;
             _activeSpecificOpenedFromHub = false;
-
-            if (RoomManager.Instance == null)
-            {
-                Debug.LogWarning($"[OrganInvestigationManager] Cannot enter organ '{organId}' because no RoomManager exists.");
-                return false;
-            }
 
             RoomManager.Instance.LoadSubRoom(BuildSpecificRoomId(organId), registration.BackgroundPrefab, registration.SpecificContentPrefab);
             return true;
@@ -136,14 +136,14 @@ namespace NSC.OrganInvestigation
                 return false;
             }
 
-            _activeSpecificOrganId = normalizedOrganId;
-            _activeSpecificOpenedFromHub = true;
-
             if (RoomManager.Instance == null)
             {
                 Debug.LogWarning($"[OrganInvestigationManager] Cannot re-enter organ '{organId}' because no RoomManager exists.");
                 return false;
             }
+
+            _activeSpecificOrganId = normalizedOrganId;
+            _activeSpecificOpenedFromHub = true;
 
             RoomManager.Instance.LoadSubRoom(BuildSpecificRoomId(normalizedOrganId), registration.BackgroundPrefab, registration.SpecificContentPrefab);
             return true;

@@ -77,26 +77,7 @@ namespace NSC.UI
         /// </summary>
         public void CloseTray()
         {
-            // Find all UIPanelTriggers in the scene
-            UIPanelTrigger[] triggers = FindObjectsOfType<UIPanelTrigger>();
-            foreach (var trigger in triggers)
-            {
-                if (trigger.PanelPrefab != null && UIManager.Instance != null)
-                {
-                    // If the UIManager maps that trigger's prefab to this specific live instance:
-                    if (UIManager.Instance.GetInstance(trigger.PanelPrefab) == gameObject)
-                    {
-                        trigger.TriggerClose();
-                        return;
-                    }
-                }
-            }
-
-            // Fallback: If no trigger is found, close the panel instantly
-            if (UIManager.Instance != null)
-            {
-                UIManager.Instance.ClosePanel(gameObject);
-            }
+            UIManager.Instance?.TryClosePanelWithTransition(gameObject);
         }
     }
 }

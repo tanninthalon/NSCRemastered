@@ -71,19 +71,15 @@ namespace NSC.OrganInvestigation
 
         public GameObject GetSpecificOrganContentPrefab()
         {
+            GameObject configuredPrefab = GetValidatedContentPrefab(_specificOrganContentPrefab, nameof(_specificOrganContentPrefab));
+            if (configuredPrefab != null)
+                return configuredPrefab;
+
             if (_subroomInteractable == null)
                 _subroomInteractable = GetComponent<SubroomInteractable>();
 
-            if (_subroomInteractable != null && _subroomInteractable.OpenedContentPrefab == gameObject)
-            {
-                Debug.LogWarning(
-                    $"[OrganInvestigationEntry] '{gameObject.name}' has OpenedContentPrefab set to itself. " +
-                    "No valid organ content prefab will be loaded.");
-                return null;
-            }
-
             if (_subroomInteractable != null)
-                return _subroomInteractable.OpenedContentPrefab;
+                return GetValidatedContentPrefab(_subroomInteractable.OpenedContentPrefab, nameof(SubroomInteractable.OpenedContentPrefab));
 
             return null;
         }
@@ -93,10 +89,23 @@ namespace NSC.OrganInvestigation
             if (_bodyObjectToHide != null)
                 return _bodyObjectToHide;
 
-            if (_specificOrganContentPrefab != null)
-                return _specificOrganContentPrefab;
-
             return gameObject;
+        }
+
+        private GameObject GetValidatedContentPrefab(GameObject candidate, string fieldName)
+        {
+            if (candidate == null)
+                return null;
+
+            if (candidate == gameObject)
+            {
+                Debug.LogWarning(
+                    $"[OrganInvestigationEntry] '{gameObject.name}' has {fieldName} set to itself. " +
+                    "No valid organ content prefab will be loaded from that field.");
+                return null;
+            }
+
+            return candidate;
         }
 
         private void RegisterWithManagerIfPossible()

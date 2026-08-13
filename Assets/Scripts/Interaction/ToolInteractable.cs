@@ -91,9 +91,13 @@ namespace NSC.Interaction
             {
                 Debug.Log($"[ToolInteractable] Consuming required item '{heldItem.ItemID}' because ConsumeRequiredItemOnUse is active.");
                 if (InventoryManager.Instance != null)
+                {
                     InventoryManager.Instance.RemoveItem(heldItem.ItemID);
-                if (ToolManager.Instance != null)
+                }
+                else if (ToolManager.Instance != null)
+                {
                     ToolManager.Instance.UnequipItem();
+                }
             }
             else if (ToolManager.Instance != null && ToolManager.Instance.ShouldUnequipAfterSuccessfulToolUse())
             {

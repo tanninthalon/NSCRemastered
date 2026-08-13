@@ -17,6 +17,7 @@ namespace NSC.UI
 
         // Key = source prefab or scene reference, Value = the live instance inside the container
         private Dictionary<GameObject, GameObject> _pool = new Dictionary<GameObject, GameObject>();
+        private Dictionary<GameObject, UIPanelTrigger> _openTriggers = new Dictionary<GameObject, UIPanelTrigger>();
         // All currently visible panel instances
         private List<GameObject> _activePanels = new List<GameObject>();
 
@@ -29,6 +30,12 @@ namespace NSC.UI
             Instance = this;
         }
 
+        private void OnDestroy()
+        {
+            if (Instance == this)
+                Instance = null;
+        }
+
         // ── Public API ────────────────────────────────────────────────────────
 
         /// <summary>
@@ -36,7 +43,7 @@ namespace NSC.UI
         /// If <paramref name="closeOthers"/> is true, all currently visible panels are hidden first.
         /// Returns the live instance so callers can initialise it further if needed.
         /// </summary>
-        public GameObject ShowPanel(GameObject reference, bool closeOthers = false)
+        public GameObject ShowPanel(GameObject reference, bool closeOthers = false, UIPanelTrigger openedBy = null)
         {
             if (reference == null) return null;
 
@@ -44,6 +51,9 @@ namespace NSC.UI
 
             GameObject instance = GetOrSpawn(reference);
             instance.SetActive(true);
+
+            if (openedBy != null)
+                _openTriggers[reference] = openedBy;
 
             if (!_activePanels.Contains(instance))
             {
@@ -60,15 +70,38 @@ namespace NSC.UI
         public void ClosePanel(GameObject reference)
         {
             if (reference == null) return;
-            
-            GameObject instance = GetInstance(reference);
+
+            GameObject sourceReference = GetSourceReference(reference);
+            GameObject instance = GetInstance(sourceReference);
             if (instance != null)
             {
                 instance.SetActive(false);
                 _activePanels.Remove(instance);
+                _openTriggers.Remove(sourceReference);
                 OnPanelClosed?.Invoke(instance);
-                OnPanelClosed?.Invoke(reference); // Invoke for both to make listeners robust
             }
+        }
+
+        /// <summary>
+        /// Closes a panel through the trigger that opened it, so configured animations still play.
+        /// Falls back to an instant close when no trigger owns the visible instance.
+        /// </summary>
+        public bool TryClosePanelWithTransition(GameObject referenceOrInstance)
+        {
+            if (referenceOrInstance == null) return false;
+
+            GameObject sourceReference = GetSourceReference(referenceOrInstance);
+            GameObject instance = GetInstance(sourceReference);
+            if (instance == null) return false;
+
+            if (_openTriggers.TryGetValue(sourceReference, out UIPanelTrigger trigger) && trigger != null)
+            {
+                trigger.TriggerClose();
+                return true;
+            }
+
+            ClosePanel(sourceReference);
+            return true;
         }
 
         /// <summary>Hides all currently visible panels.</summary>
@@ -80,6 +113,8 @@ namespace NSC.UI
                 if (instance != null)
                 {
                     instance.SetActive(false);
+                    GameObject sourceReference = GetSourceReference(instance);
+                    _openTriggers.Remove(sourceReference);
                     OnPanelClosed?.Invoke(instance);
                 }
             }
@@ -90,8 +125,8 @@ namespace NSC.UI
         public bool IsPanelOpen(GameObject reference)
         {
             if (reference == null) return false;
-            
-            GameObject instance = GetInstance(reference);
+
+            GameObject instance = GetInstance(GetSourceReference(reference));
             if (instance != null) return instance.activeSelf;
             
             return false;
@@ -109,6 +144,20 @@ namespace NSC.UI
                 return reference;
                 
             return null;
+        }
+
+        private GameObject GetSourceReference(GameObject referenceOrInstance)
+        {
+            if (referenceOrInstance == null) return null;
+            if (_pool.ContainsKey(referenceOrInstance)) return referenceOrInstance;
+
+            foreach (KeyValuePair<GameObject, GameObject> entry in _pool)
+            {
+                if (entry.Value == referenceOrInstance)
+                    return entry.Key;
+            }
+
+            return referenceOrInstance;
         }
 
         // ── Internals ─────────────────────────────────────────────────────────

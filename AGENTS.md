@@ -73,3 +73,11 @@ Namespaces mirror folders: `NSC.Core`, `NSC.Room`, `NSC.Interaction`, `NSC.Input
 - Don't touch `Library/`, `Temp/`, `Logs/`, `UserSettings/` (Unity-generated, gitignored) or treat `Assets/_Recovery/` as real content.
 - When adding a new persistent manager, add it to the "Manager" GameObject in `MainScene.unity` and follow the existing singleton pattern exactly — agents should not introduce a second bootstrapping mechanism (e.g. a separate `GameObject.Find`/service locator).
 - This file should stay short. If a subsystem needs deep explanation, put it in a comment header on the relevant script, not here.
+
+## Documentation Maintenance
+
+- Start project discovery at `Docs/AGENTS.md`, then read only the relevant topic `AGENTS.md` files.
+- Any code, scene, prefab, ScriptableObject, setup, gameplay flow, or outcome change must update the owning `Docs/` topic in the same change.
+- Add a detailed dated entry to `Docs/ChangeLog/AGENTS.md` for every documentation-affecting change.
+- Keep intended behavior, implemented behavior, authored-but-unwired content, and known gaps explicitly separated.
+- When documentation and runtime sources disagree, verify the code and serialized assets, then update the documentation rather than preserving stale text.

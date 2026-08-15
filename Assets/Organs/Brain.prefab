@@ -250,7 +250,7 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 262
+    Actions: 390
     StateVariant: {fileID: 0}
     ClueToCollect: {fileID: 11400000, guid: e0000000000000000000000000000001, type: 2}
     ItemToGive: {fileID: 11400000, guid: 20000000000000000000000000000001, type: 2}
@@ -260,7 +260,7 @@ MonoBehaviour:
     InvestigationPointChange: 3
     InvestigationPointChanges: []
     DialogueText: 
-    TextPopupBody: 
+    TextPopupBody: Brain tissue collected for histology.
     TextPopupDuration: -1
     PopupAnchorPlacement: 0
     PopupAnchoredOffset: {x: 0, y: 0}
@@ -269,7 +269,7 @@ MonoBehaviour:
     ObjectsToEnable: []
     ObjectsToDisable: []
     OneShot: 1
-    OneShotSharedKey: 
+    OneShotSharedKey: histology_tissue_brain
     ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}

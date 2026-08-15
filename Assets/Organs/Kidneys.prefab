@@ -253,7 +253,7 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 262
+    Actions: 390
     StateVariant: {fileID: 0}
     ClueToCollect: {fileID: 11400000, guid: e0000000000000000000000000000007, type: 2}
     ItemToGive: {fileID: 11400000, guid: 20000000000000000000000000000007, type: 2}
@@ -263,7 +263,7 @@ MonoBehaviour:
     InvestigationPointChange: 3
     InvestigationPointChanges: []
     DialogueText: 
-    TextPopupBody: 
+    TextPopupBody: Kidney tissue collected for histology.
     TextPopupDuration: -1
     PopupAnchorPlacement: 0
     PopupAnchoredOffset: {x: 0, y: 0}
@@ -272,7 +272,7 @@ MonoBehaviour:
     ObjectsToEnable: []
     ObjectsToDisable: []
     OneShot: 1
-    OneShotSharedKey: 
+    OneShotSharedKey: histology_tissue_kidneys
     ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
@@ -282,17 +282,17 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 260
+    Actions: 420
     StateVariant: {fileID: 0}
     ClueToCollect: {fileID: 0}
     ItemToGive: {fileID: 11400000, guid: 40000000000000000000000000000007, type: 2}
     ItemIDToConsume: 
-    QuestIDToComplete: 
+    QuestIDToComplete: kidney_tisue
     InvestigationPointCategory: 1
     InvestigationPointChange: 2
     InvestigationPointChanges: []
     DialogueText: 
-    TextPopupBody: 
+    TextPopupBody: Kidney tissue collected for toxicology.
     TextPopupDuration: -1
     PopupAnchorPlacement: 0
     PopupAnchoredOffset: {x: 0, y: 0}
@@ -301,7 +301,7 @@ MonoBehaviour:
     ObjectsToEnable: []
     ObjectsToDisable: []
     OneShot: 1
-    OneShotSharedKey: 
+    OneShotSharedKey: specimen_case_kidney_toxicology_tissue
     ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}

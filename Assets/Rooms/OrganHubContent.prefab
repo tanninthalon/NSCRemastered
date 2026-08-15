@@ -897,7 +897,7 @@ Transform:
   - {fileID: 7092424499359962350}
   - {fileID: 5197042500025831827}
   - {fileID: 1329842903285693685}
-  - {fileID: 3631218469670621080}
+  - {fileID: 4032881639852409298}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &8685386415260209879
@@ -1954,7 +1954,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   _organId: stomach
---- !u!1001 &1128727510180835322
+--- !u!1001 &736631278721114544
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -2011,8 +2011,8 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8a99412d8ef619945afc2ea1fc95978f, type: 3}
---- !u!4 &3631218469670621080 stripped
+--- !u!4 &4032881639852409298 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4453679897839411298, guid: 8a99412d8ef619945afc2ea1fc95978f, type: 3}
-  m_PrefabInstance: {fileID: 1128727510180835322}
+  m_PrefabInstance: {fileID: 736631278721114544}
   m_PrefabAsset: {fileID: 0}

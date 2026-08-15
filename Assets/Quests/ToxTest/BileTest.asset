@@ -16,5 +16,6 @@ MonoBehaviour:
   Description: Test bile as supporting samples.
   State: 0
   SubQuests: []
-  AutoCompleteFromClues: 0
-  RequiredClueIDs: []
+  AutoCompleteFromClues: 1
+  RequiredClueIDs:
+  - toxicology_bile

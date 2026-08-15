@@ -16,5 +16,6 @@ MonoBehaviour:
   Description: Examine stomach and document its contents.
   State: 0
   SubQuests: []
-  AutoCompleteFromClues: 0
-  RequiredClueIDs: []
+  AutoCompleteFromClues: 1
+  RequiredClueIDs:
+  - stomach_internal_examination

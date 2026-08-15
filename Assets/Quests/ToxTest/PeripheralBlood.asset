@@ -16,5 +16,6 @@ MonoBehaviour:
   Description: Test peripheral blood.
   State: 0
   SubQuests: []
-  AutoCompleteFromClues: 0
-  RequiredClueIDs: []
+  AutoCompleteFromClues: 1
+  RequiredClueIDs:
+  - glass_half_empty_peripheral_blood_toxicology

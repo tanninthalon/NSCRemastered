@@ -16,5 +16,7 @@ MonoBehaviour:
   Description: Review hair and buccal-reference results.
   State: 0
   SubQuests: []
-  AutoCompleteFromClues: 0
-  RequiredClueIDs: []
+  AutoCompleteFromClues: 1
+  RequiredClueIDs:
+  - trace_hair_standard
+  - trace_buccal_reference

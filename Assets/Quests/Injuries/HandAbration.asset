@@ -16,5 +16,6 @@ MonoBehaviour:
   Description: Document the right-hand abrasion.
   State: 0
   SubQuests: []
-  AutoCompleteFromClues: 0
-  RequiredClueIDs: []
+  AutoCompleteFromClues: 1
+  RequiredClueIDs:
+  - right_hand_abrasion

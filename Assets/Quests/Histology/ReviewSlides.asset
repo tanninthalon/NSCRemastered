@@ -16,5 +16,15 @@ MonoBehaviour:
   Description: Review all slides with the microscope.
   State: 0
   SubQuests: []
-  AutoCompleteFromClues: 0
-  RequiredClueIDs: []
+  AutoCompleteFromClues: 1
+  RequiredClueIDs:
+  - brain_histology_examination
+  - heart_histology_examination
+  - lung_histology_examination
+  - liver_histology_examination
+  - kidneys_histology_examination
+  - pancreas_histology_examination
+  - adrenal_glands_histology_examination
+  - thyroid_histology_examination
+  - facial_wound_histology_examination
+  - forearm_contusion_histology_examination

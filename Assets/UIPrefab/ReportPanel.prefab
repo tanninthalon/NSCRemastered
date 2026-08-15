@@ -4773,6 +4773,7 @@ GameObject:
   - component: {fileID: 1033642031055679643}
   - component: {fileID: 5305049873852360080}
   - component: {fileID: 7908920058078697685}
+  - component: {fileID: 1793310273449611434}
   m_Layer: 5
   m_Name: ReportPanel
   m_TagString: Untagged
@@ -4842,6 +4843,21 @@ MonoBehaviour:
   _reportInteractionCanvasGroup: {fileID: 0}
   _signatureHoldDuration: 0.2
   _transitionDuration: 0.7
+--- !u!114 &1793310273449611434
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6817722621680867489}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c67f1073b09ea774ba5d3b31c066c208, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Quest.ReportQuestBridge
+  _reportOpenedQuestID: body_identify
+  _interpretationSelectedQuestID: intepretation
+  _caseSignedQuestID: completion
 --- !u!1 &7359578343092232682
 GameObject:
   m_ObjectHideFlags: 0

@@ -16,5 +16,7 @@ MonoBehaviour:
   Description: Examine pancreas and spleen.
   State: 0
   SubQuests: []
-  AutoCompleteFromClues: 0
-  RequiredClueIDs: []
+  AutoCompleteFromClues: 1
+  RequiredClueIDs:
+  - pancreas_internal_examination
+  - spleen_internal_examination

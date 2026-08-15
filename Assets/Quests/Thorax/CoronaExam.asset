@@ -16,5 +16,6 @@ MonoBehaviour:
   Description: Examine heart and coronary arteries.
   State: 0
   SubQuests: []
-  AutoCompleteFromClues: 0
-  RequiredClueIDs: []
+  AutoCompleteFromClues: 1
+  RequiredClueIDs:
+  - heart_internal_examination

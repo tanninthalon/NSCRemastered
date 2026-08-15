@@ -16,5 +16,7 @@ MonoBehaviour:
   Description: Examine both kidneys and urinary bladder.
   State: 0
   SubQuests: []
-  AutoCompleteFromClues: 0
-  RequiredClueIDs: []
+  AutoCompleteFromClues: 1
+  RequiredClueIDs:
+  - kidneys_internal_examination
+  - urinary_bladder_internal_examination

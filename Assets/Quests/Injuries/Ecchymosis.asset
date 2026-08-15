@@ -16,5 +16,6 @@ MonoBehaviour:
   Description: Measure the surrounding abrasion and ecchymosis.
   State: 0
   SubQuests: []
-  AutoCompleteFromClues: 0
-  RequiredClueIDs: []
+  AutoCompleteFromClues: 1
+  RequiredClueIDs:
+  - laceration_head

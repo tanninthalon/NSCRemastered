@@ -16,32 +16,7 @@ Single bootstrap scene (`Assets/Scenes/MainScene.unity`) hosts one `GameObject` 
 
 ## Directory Structure
 
-```
-Assets/
-  Scripts/
-    Core/           GameStateManager, NavigationState, InteractionState enums, dev reset hotkey
-    Room/           RoomData (SO), RoomController, RoomManager (pooling/transitions)
-    Interaction/    Interactable, InteractableRegistry, SubroomInteractable, ToolInteractable(+Behavior), InspectionController
-    Input/          ClickInputHandler (New Input System raycasts)
-    Camera/         CameraController (tween to room / inspect focus)
-    Tools/          ToolManager, ToolType enum
-    Inventory/      InventoryManager, ItemSO
-    Quest/          QuestSO (tree), QuestManager, QuestBoxUI/QuestEntryUI
-    Investigation/  InvestigationPointsManager (5 scoring categories)
-    OrganInvestigation/ Hub <-> body dual-entry into reusable organ subrooms
-    UI/             GameUIController (state-driven visibility, tray/case-file slide panels), UIManager (generic panel pool), UIPanelTrigger
-      Dialogue/     DialogueFormatParser (inline markup), DialogueBoxController, DialogueSequencePlayer (scripted steps), DialogueSequenceClickTarget
-      Popup/        PopupManager (placement-based popup pool), PopupBase, TextPopupController
-      Report/       CaseReportSO, ClueData, ReportManager (the autopsy report — largest subsystem), OrganReportSO/Display, InterpretationDefinitionSO, ReportPaperController/Display, ReportSignOffController
-      Evaluation/   EvaluationController (post-signoff scored cinematic screen)
-  RoomData/ Items/ Quests/ CluesData/ Organs/ Interpretation/ ReportData/   ScriptableObject content assets
-  Rooms/          Room prefabs (one folder per room, background + interactables as children)
-  Scenes/         MainScene, MainMenu, EvaluationScene
-  UIPrefab/       Popup/panel/report/tool-tray prefabs
-  _Recovery/      Stray leftover files — do not treat as canonical content
-```
-
-Namespaces mirror folders: `NSC.Core`, `NSC.Room`, `NSC.Interaction`, `NSC.Input`, `NSC.Camera`, `NSC.Tools`, `NSC.Inventory`, `NSC.Quest`, `NSC.Investigation`, `NSC.OrganInvestigation`, `NSC.UI`, `NSC.UI.Dialogue`, `NSC.UI.Popup`, `NSC.UI.Report`, `NSC.UI.Evaluation`.
+Full layout and namespaces live in [Docs/Architecture/PROJECT-STRUCTURE.md](Docs/Architecture/PROJECT-STRUCTURE.md). Brief sketch: `Assets/Scripts/` mirrors namespaces (`NSC.Core`, `NSC.Room`, `NSC.Interaction`, `NSC.Input`, `NSC.Camera`, `NSC.Tools`, `NSC.Inventory`, `NSC.Quest`, `NSC.Investigation`, `NSC.OrganInvestigation`, `NSC.UI.*`); `Assets/RoomData/ Items/ Quests/ CluesData/ Organs/ Interpretation/ ReportData/` hold ScriptableObject content; `Assets/Rooms/` holds room prefabs; `Assets/UIPrefab/` holds UI prefabs; `Assets/_Recovery/` is not canonical.
 
 ## Key Invariants
 
@@ -76,8 +51,21 @@ Namespaces mirror folders: `NSC.Core`, `NSC.Room`, `NSC.Interaction`, `NSC.Input
 
 ## Documentation Maintenance
 
-- Start project discovery at `Docs/AGENTS.md`, then read only the relevant topic `AGENTS.md` files.
-- Any code, scene, prefab, ScriptableObject, setup, gameplay flow, or outcome change must update the owning `Docs/` topic in the same change.
-- Add a detailed dated entry to `Docs/ChangeLog/AGENTS.md` for every documentation-affecting change.
+- Start project discovery at [Docs/INDEX.md](Docs/INDEX.md), select the smallest relevant document set, and do not preload the whole documentation tree.
+- Keep detailed knowledge in clearly named topic documents; `Docs/INDEX.md` is the only documentation router.
+- When behavior or setup changes, update the document that owns that knowledge. Update the history only for broad documentation baselines or major reorganizations.
 - Keep intended behavior, implemented behavior, authored-but-unwired content, and known gaps explicitly separated.
 - When documentation and runtime sources disagree, verify the code and serialized assets, then update the documentation rather than preserving stale text.
+
+## Quick Routes
+
+- Architecture rules and invariants: `Docs/Architecture/ARCHITECTURE-SPINE.md`
+- State ownership and lifecycles: `Docs/Architecture/OWNERSHIP.md`, `Docs/Architecture/LIFECYCLES.md`
+- System behavior: one file per system under `Docs/Systems/`
+- Flows and class diagrams: `Docs/Diagrams/`
+- Current case authored content: `Docs/CaseContent/`
+- Add new content: `Docs/ContentPipeline/INDEX.md`
+- Editor wiring and prefab guides: `Docs/EditorSetup/`
+- Player flow: `Docs/GameplayTutorial/`
+- Outcomes, scoring, and ranks: `Docs/Outcomes/`
+- Test matrices and diagnosis: `Docs/TestingDebugging/`

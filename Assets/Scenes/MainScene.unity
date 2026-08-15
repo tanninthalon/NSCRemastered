@@ -2016,10 +2016,20 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Quest.QuestManager
   _questTemplates:
-  - {fileID: 11400000, guid: 9e468c8b528ea96409ac7c467ee8d883, type: 2}
-  - {fileID: 11400000, guid: 7dd20bb78ec4cf744a1c8e93e9da41c2, type: 2}
-  - {fileID: 11400000, guid: dabc5665bb41ff141a4dc58cdc0304a8, type: 2}
-  - {fileID: 11400000, guid: 7ca893dc3944a90498503f76438fc7b1, type: 2}
+  - {fileID: 11400000, guid: 48f42fcd6e438be4885c2d0f41efc104, type: 2}
+  - {fileID: 11400000, guid: 6aca21cb16e6f334e94d0ce80f7048d8, type: 2}
+  - {fileID: 11400000, guid: 7357293dc305a4246a6391a2f333ef92, type: 2}
+  - {fileID: 11400000, guid: 7dd1deba145abbd4592d519f2cbfe4af, type: 2}
+  - {fileID: 11400000, guid: ab9f71fb1fcb03642ba2de923655b910, type: 2}
+  - {fileID: 11400000, guid: 27d7ac9ec4d901548bd7bf2821fb2358, type: 2}
+  - {fileID: 11400000, guid: 458b6944e626f1d43a82677b2cdbd9b2, type: 2}
+  - {fileID: 11400000, guid: 19a4b6a88aa42b8469e9e477d3612d48, type: 2}
+  - {fileID: 11400000, guid: feb19433bf473b646a3372833d773f1f, type: 2}
+  - {fileID: 11400000, guid: b539a0681ba25884bac93b64e55703d7, type: 2}
+  - {fileID: 11400000, guid: 7ceca12ec68a10748a5a7476b5c5baa8, type: 2}
+  - {fileID: 11400000, guid: b7ae0ba59bf5fa941a5dbc93c5a6fd99, type: 2}
+  - {fileID: 11400000, guid: 62bec83b99f76484d8d6f10d03e2b562, type: 2}
+  - {fileID: 11400000, guid: 6811fbd05133b3844977c61efaec90aa, type: 2}
   _showQuestCompletionCue: 1
   _questCompletionPopupPrefab: {fileID: 0}
   _questCompletionTextPopupPrefab: {fileID: 0}

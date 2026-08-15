@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77d92a792964b904484d9bdd96a21356, type: 3}
+  m_Name: ToxicologySampling
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Quest.QuestSO
+  QuestID: toxicology_sampling
+  Description: Collect Toxicology Specimens
+  State: 0
+  SubQuests:
+  - {fileID: 11400000, guid: ecec2f20e2d21d54e8c2fcdea6b4bc01, type: 2}
+  - {fileID: 11400000, guid: 029a261b5b6d4a743a64eea061dc943d, type: 2}
+  - {fileID: 11400000, guid: 5f7c75b8168b21e48822254915c9678d, type: 2}
+  - {fileID: 11400000, guid: 1f21f524fd0f7fb46a8cf26a7b170b77, type: 2}
+  - {fileID: 11400000, guid: 99a7aeaf98622284599c1eb219ca8e52, type: 2}
+  - {fileID: 11400000, guid: e5671aab212c718498bb37828995a43f, type: 2}
+  - {fileID: 11400000, guid: 230864bc68aa9154abc1821bd2416e62, type: 2}
+  - {fileID: 11400000, guid: ddf2e3ffb1ac5b34eb905d8188e6b7a8, type: 2}
+  AutoCompleteFromClues: 1
+  RequiredClueIDs: []

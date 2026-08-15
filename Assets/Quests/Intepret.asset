@@ -12,8 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 77d92a792964b904484d9bdd96a21356, type: 3}
   m_Name: Intepret
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Quest.QuestSO
-  QuestID: examine_body
-  Description: Examine the body of Anton Elmers
+  QuestID: intepretation
+  Description: Interpret The Case
   State: 0
-  SubQuests:
-  - {fileID: 11400000, guid: 959d208448a44024ea75871619ebab80, type: 2}
+  SubQuests: []
+  AutoCompleteFromClues: 0
+  RequiredClueIDs: []

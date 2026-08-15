@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77d92a792964b904484d9bdd96a21356, type: 3}
+  m_Name: ExternalExam
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Quest.QuestSO
+  QuestID: external_examination
+  Description: Perform External Examination
+  State: 0
+  SubQuests:
+  - {fileID: 11400000, guid: 8efb4e5f654c95b46b4c4e8425af461b, type: 2}
+  - {fileID: 11400000, guid: 2c73ddc3fbdbeb44cab3340b88d50bbc, type: 2}
+  - {fileID: 11400000, guid: cb3e9ed01bdece845a8456aebd325f0a, type: 2}
+  - {fileID: 11400000, guid: 240ef4ceef4acf74388a62b8b8023839, type: 2}
+  - {fileID: 11400000, guid: 606078807120e4a428e60c000d7e2107, type: 2}
+  - {fileID: 11400000, guid: beaeb3550e7f92941ac74c0e8824a9d0, type: 2}
+  - {fileID: 11400000, guid: c6a2a19d75b5f8a45b33b682c4869704, type: 2}
+  - {fileID: 11400000, guid: bfbc0fad72d492e4b9c4ee5e1c1b6839, type: 2}
+  AutoCompleteFromClues: 1
+  RequiredClueIDs: []

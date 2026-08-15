@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77d92a792964b904484d9bdd96a21356, type: 3}
+  m_Name: ExternalInjuries
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Quest.QuestSO
+  QuestID: external_injuries
+  Description: Document External Injuries
+  State: 0
+  SubQuests:
+  - {fileID: 11400000, guid: 3d5a788dd390cd749a02dbe09f3143f8, type: 2}
+  - {fileID: 11400000, guid: 85ca36e2500b6764088abc5d58b6c82c, type: 2}
+  - {fileID: 11400000, guid: 81e82ee98c7e929478b515968f972b2d, type: 2}
+  - {fileID: 11400000, guid: cfb1c1cc136470b4ba08b14ba5a59962, type: 2}
+  - {fileID: 11400000, guid: c1d2644a0d42c284a9e6d72dc3b86fec, type: 2}
+  AutoCompleteFromClues: 1
+  RequiredClueIDs: []

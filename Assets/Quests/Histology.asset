@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77d92a792964b904484d9bdd96a21356, type: 3}
+  m_Name: Histology
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Quest.QuestSO
+  QuestID: histology
+  Description: Process Histology
+  State: 0
+  SubQuests:
+  - {fileID: 11400000, guid: f4ce6ce93e1730a40955abb32cbf828c, type: 2}
+  - {fileID: 11400000, guid: 16371a0926a64664fa95b275212e1a6a, type: 2}
+  - {fileID: 11400000, guid: 6742bb4698c2e5c479bd2be251f80806, type: 2}
+  - {fileID: 11400000, guid: 58c730cc5b54d4b4fb4fdbb849939081, type: 2}
+  - {fileID: 11400000, guid: d788912d6568aae4b92fb1d838d4a30c, type: 2}
+  - {fileID: 11400000, guid: c368bb9846bfb2a40a309e1901b1b720, type: 2}
+  - {fileID: 11400000, guid: 66f7bcdb8c3f0e743987592670d27a24, type: 2}
+  - {fileID: 11400000, guid: 0980d3449c173314ab249458bf3445ba, type: 2}
+  - {fileID: 11400000, guid: 3dd372b8e89c07641927aadf9e56a1f0, type: 2}
+  - {fileID: 11400000, guid: fb81cc9608fa22a43984817281bdf64c, type: 2}
+  - {fileID: 11400000, guid: a13b515c24a5f0940b27c1c11ad7be8d, type: 2}
+  AutoCompleteFromClues: 1
+  RequiredClueIDs: []

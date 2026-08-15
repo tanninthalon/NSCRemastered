@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77d92a792964b904484d9bdd96a21356, type: 3}
+  m_Name: ToxicologyTest
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Quest.QuestSO
+  QuestID: toxicology_test
+  Description: Run Toxicology And Chemistry
+  State: 0
+  SubQuests:
+  - {fileID: 11400000, guid: cc4c2d85587933f41b7cceff347e2e30, type: 2}
+  - {fileID: 11400000, guid: fb4edd8ae4b44af4b8a3c6d4a81f9674, type: 2}
+  - {fileID: 11400000, guid: f3df83747e896e347b799547749e3c37, type: 2}
+  - {fileID: 11400000, guid: 28f59c0acf86dbc4fa59df2d06f2da00, type: 2}
+  - {fileID: 11400000, guid: 7aab3146405299847940dc53e0eb42ab, type: 2}
+  - {fileID: 11400000, guid: 4f2a3bbcd8f12cb4ca5baccaa987aa25, type: 2}
+  - {fileID: 11400000, guid: 0063a93b78fac8c4eaea77e075538e0e, type: 2}
+  - {fileID: 11400000, guid: 4563e72a9186288439e1f88814353bba, type: 2}
+  AutoCompleteFromClues: 1
+  RequiredClueIDs: []

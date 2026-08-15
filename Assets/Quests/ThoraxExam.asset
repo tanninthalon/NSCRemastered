@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77d92a792964b904484d9bdd96a21356, type: 3}
+  m_Name: ThoraxExam
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Quest.QuestSO
+  QuestID: thorax_examination
+  Description: Examine Thoracic And Abdominal Organs
+  State: 0
+  SubQuests:
+  - {fileID: 11400000, guid: c4642a7d00ebef54cb238fac0517cdea, type: 2}
+  - {fileID: 11400000, guid: fde5d3704cb7e8142beb3b7912d99898, type: 2}
+  - {fileID: 11400000, guid: e62e1d0122866c446a48324517039218, type: 2}
+  - {fileID: 11400000, guid: cec71b51cbc68d84790f73214b310f57, type: 2}
+  - {fileID: 11400000, guid: b7fe9fc44dee7304cb9fad5614530490, type: 2}
+  - {fileID: 11400000, guid: 6edb6fe07ff6f4b44a4a5fbe0b8361f0, type: 2}
+  - {fileID: 11400000, guid: a0da86f405f853649ad751655780a47c, type: 2}
+  AutoCompleteFromClues: 1
+  RequiredClueIDs: []

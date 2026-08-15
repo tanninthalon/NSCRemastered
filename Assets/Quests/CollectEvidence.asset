@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77d92a792964b904484d9bdd96a21356, type: 3}
+  m_Name: CollectEvidence
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Quest.QuestSO
+  QuestID: collect_evidence
+  Description: Collect Trace And Reference Evidence
+  State: 0
+  SubQuests:
+  - {fileID: 11400000, guid: be61c1efbc10ae94db89fd731782b014, type: 2}
+  - {fileID: 11400000, guid: e43c740d529fe91438490450f531c1cd, type: 2}
+  - {fileID: 11400000, guid: 042ebdf3e3bd4a349a12c6a80af1322c, type: 2}
+  - {fileID: 11400000, guid: 0742ab2256e2b0242a4dd8d1b8534e5b, type: 2}
+  - {fileID: 11400000, guid: 9cc64ca1d2d8fef42899df54fb68f1f9, type: 2}
+  AutoCompleteFromClues: 1
+  RequiredClueIDs: []

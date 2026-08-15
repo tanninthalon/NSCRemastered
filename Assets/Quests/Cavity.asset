@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77d92a792964b904484d9bdd96a21356, type: 3}
+  m_Name: Cavity
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Quest.QuestSO
+  QuestID: cavity
+  Description: Open And Document Body Cavities
+  State: 0
+  SubQuests:
+  - {fileID: 11400000, guid: a7f97afc7875ef44f8f84e60fb65dce7, type: 2}
+  - {fileID: 11400000, guid: 95dad4c1f9c53b74a9f1949feec10379, type: 2}
+  - {fileID: 11400000, guid: 282ca8ef861920143b71fc1abb03d028, type: 2}
+  - {fileID: 11400000, guid: d5244eaa019e34448a134ca3bdf05f65, type: 2}
+  - {fileID: 11400000, guid: 0af1375c44cd3b44b98e518a1535090b, type: 2}
+  AutoCompleteFromClues: 1
+  RequiredClueIDs: []

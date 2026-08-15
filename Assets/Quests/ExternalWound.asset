@@ -14,6 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Quest.QuestSO
   QuestID: wounds
   Description: Examine all the external wounds from the body
+  ObjectiveText: Check external wounds
+  TutorText: Look over the visible injury marks first. The forehead, chest, and left forearm each have their own finding.
   State: 0
   SubQuests:
   - {fileID: 11400000, guid: 0f8a5c7dfd897db4a9ab24e9a59448b3, type: 2}

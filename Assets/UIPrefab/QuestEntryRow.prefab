@@ -94,12 +94,12 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 30
-  m_fontSizeBase: 30
+  m_fontSize: 20
+  m_fontSizeBase: 20
   m_fontWeight: 400
   m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_fontSizeMin: 14
+  m_fontSizeMax: 28
   m_fontStyle: 0
   m_HorizontalAlignment: 1
   m_VerticalAlignment: 256
@@ -205,8 +205,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Quest.QuestEntryUI
   _descriptionText: {fileID: 5260142180483043484}
   _indentTarget: {fileID: 1003265101622434721}
-  _doneTextColor: {r: 0.76729554, g: 0.02654158, b: 0.02654158, a: 1}
-  _pendingTextColor: {r: 1, g: 1, b: 1, a: 1}
+  _doneTextColor: {r: 0.48, g: 0.58, b: 0.61, a: 1}
+  _pendingTextColor: {r: 0.9, g: 0.96, b: 0.98, a: 1}
   _expandToggle: {fileID: 8201273424369620792}
   _arrowIcon: {fileID: 5985915695622180846}
   _toggleIconImage: {fileID: 3090297745843027422}
@@ -214,9 +214,9 @@ MonoBehaviour:
   _leafQuestSprite: {fileID: 5362934540270218073, guid: b44dc01d2fac95b499f3824ba3f5b16a, type: 3}
   _expandedArrowRotation: {x: 0, y: 0, z: -90}
   _collapsedArrowRotation: {x: 0, y: 0, z: 0}
-  _indentPerLevel: 48
-  _verticalPadding: 6.5
-  _minimumRowHeight: 17.1
+  _indentPerLevel: 34
+  _verticalPadding: 10
+  _minimumRowHeight: 32
 --- !u!114 &7819220455852175025
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -14,6 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Quest.QuestSO
   QuestID: examine_body
   Description: Examine the body of Anton Elmers
+  ObjectiveText: Examine the body
+  TutorText: Start with visible injuries and basic measurements before moving to samples.
   State: 0
   SubQuests:
   - {fileID: 11400000, guid: 959d208448a44024ea75871619ebab80, type: 2}

@@ -96,6 +96,8 @@ namespace NSC.Quest
             copy.name = $"{source.name} (Runtime)";
             copy.QuestID = source.QuestID;
             copy.Description = source.Description;
+            copy.ObjectiveText = source.ObjectiveText;
+            copy.TutorText = source.TutorText;
             copy.State = source.State;
             copy.AutoCompleteFromClues = source.AutoCompleteFromClues;
             copy.RequiredClueIDs = new List<string>(source.RequiredClueIDs);

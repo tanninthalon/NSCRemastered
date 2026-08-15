@@ -1452,7 +1452,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 0.392}
+  m_Color: {r: 0.035, g: 0.047, b: 0.055, a: 0.62}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -1530,7 +1530,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 0.27450982}
+  m_Color: {r: 0.04, g: 0.055, b: 0.065, a: 0.78}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -1620,7 +1620,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &1051964778
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1635,6 +1635,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NSC.UI.Dialogue.DialogueSequencePlayer
   _playOnStart: 1
   _playOnlyOnce: 1
+  _useProcedureGuide: 1
+  _procedureAutoCloseSeconds: 3.5
   _steps:
   - StepType: 0
     Text: ^(0.03)Welcome to Caseline\!#(0.5)%Your task is to examine the body#(0.5),
@@ -1646,6 +1648,10 @@ MonoBehaviour:
     UseExactPosition: 0
     ExactAnchoredPosition: {x: 0, y: 0}
     TextPopupDuration: 0
+    ProcedureLabel: PROCEDURE 01
+    ProcedureTitle: Initial body examination
+    ProcedureInstruction: Inspect the body and record any visible findings.
+    ProcedureStatus: Use the left and right arrows to move between stations
     ObjectsToEnable: []
     ObjectsToDisable: []
     PrefabToSpawn: {fileID: 0}
@@ -1666,6 +1672,10 @@ MonoBehaviour:
     UseExactPosition: 0
     ExactAnchoredPosition: {x: 0, y: 0}
     TextPopupDuration: 0
+    ProcedureLabel: CASE PROCEDURE
+    ProcedureTitle: 
+    ProcedureInstruction: 
+    ProcedureStatus: 
     ObjectsToEnable: []
     ObjectsToDisable: []
     PrefabToSpawn: {fileID: 0}
@@ -1680,12 +1690,16 @@ MonoBehaviour:
     ShowClickTargetHighlightsWhileWaiting: 1
     WaitSeconds: 0
   - StepType: 0
-    Text: Perfect\!%Now try pressing that microscope to use them.
+    Text: Select the microscope to begin the laboratory examination.
     Placement: 0
     AnchoredOffset: {x: -880, y: 300}
     UseExactPosition: 0
     ExactAnchoredPosition: {x: 0, y: 0}
     TextPopupDuration: 0
+    ProcedureLabel: PROCEDURE 02
+    ProcedureTitle: Examination equipment
+    ProcedureInstruction: Use the microscope to examine the collected evidence.
+    ProcedureStatus: Select the highlighted microscope
     ObjectsToEnable: []
     ObjectsToDisable: []
     PrefabToSpawn: {fileID: 0}
@@ -1705,6 +1719,10 @@ MonoBehaviour:
     UseExactPosition: 0
     ExactAnchoredPosition: {x: 0, y: 0}
     TextPopupDuration: 0
+    ProcedureLabel: CASE PROCEDURE
+    ProcedureTitle: 
+    ProcedureInstruction: 
+    ProcedureStatus: 
     ObjectsToEnable: []
     ObjectsToDisable: []
     PrefabToSpawn: {fileID: 0}
@@ -1718,12 +1736,16 @@ MonoBehaviour:
     ShowClickTargetHighlightsWhileWaiting: 1
     WaitSeconds: 0
   - StepType: 0
-    Text: bruh#(4)
+    Text: Continue the examination and complete the active case tasks.
     Placement: 0
     AnchoredOffset: {x: -880, y: 300}
     UseExactPosition: 0
     ExactAnchoredPosition: {x: 0, y: 0}
     TextPopupDuration: 0
+    ProcedureLabel: PROCEDURE READY
+    ProcedureTitle: Continue the examination
+    ProcedureInstruction: Complete the active case tasks and document each finding.
+    ProcedureStatus: Follow the Case tasks panel
     ObjectsToEnable: []
     ObjectsToDisable: []
     PrefabToSpawn: {fileID: 0}
@@ -2156,7 +2178,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: To-do list
+  m_text: Case tasks
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -2165,8 +2187,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+    rgba: 4293980400
+  m_fontColor: {r: 0.88, g: 0.95, b: 0.96, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -2183,8 +2205,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
+  m_fontSize: 30
+  m_fontSizeBase: 30
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18

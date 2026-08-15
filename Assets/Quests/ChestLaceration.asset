@@ -14,6 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Quest.QuestSO
   QuestID: chest_lace
   Description: Upper left of the chest.
+  ObjectiveText: Inspect chest wound
+  TutorText: Check the upper-left chest area and add the laceration clue to the report.
   State: 0
   SubQuests:
   - {fileID: 11400000, guid: 959d208448a44024ea75871619ebab80, type: 2}

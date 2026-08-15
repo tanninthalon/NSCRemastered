@@ -14,6 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Quest.QuestSO
   QuestID: tox_test
   Description: Test for unusual toxin inside the body.
+  ObjectiveText: Run toxin test
+  TutorText: After preparing the sample, use the lab test setup to check for unusual toxins.
   State: 0
   SubQuests:
   - {fileID: 11400000, guid: 959d208448a44024ea75871619ebab80, type: 2}

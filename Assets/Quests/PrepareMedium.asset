@@ -14,6 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Quest.QuestSO
   QuestID: prep
   Description: Inject blood sample into couvette.
+  ObjectiveText: Prepare test cuvette
+  TutorText: Place the collected blood sample into the cuvette before starting the toxin test.
   State: 0
   SubQuests:
   - {fileID: 11400000, guid: 959d208448a44024ea75871619ebab80, type: 2}

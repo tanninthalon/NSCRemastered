@@ -33,6 +33,13 @@ namespace NSC.UI.Dialogue
         public Vector2 ExactAnchoredPosition = Vector2.zero;
         public float TextPopupDuration = -1f;
 
+        [Header("Procedure Guide")]
+        public string ProcedureLabel = "CASE PROCEDURE";
+        public string ProcedureTitle;
+        [TextArea(2, 4)]
+        public string ProcedureInstruction;
+        public string ProcedureStatus;
+
         [Header("Toggle Objects")]
         public List<GameObject> ObjectsToEnable = new List<GameObject>();
         public List<GameObject> ObjectsToDisable = new List<GameObject>();
@@ -57,12 +64,17 @@ namespace NSC.UI.Dialogue
     {
         [SerializeField] private bool _playOnStart = true;
         [SerializeField] private bool _playOnlyOnce = true;
+        [Header("Presentation")]
+        [SerializeField] private bool _useProcedureGuide = true;
+        [SerializeField] [Min(0.5f)] private float _procedureAutoCloseSeconds = 3.5f;
         [SerializeField] private List<DialogueSequenceStep> _steps = new List<DialogueSequenceStep>();
 
         private Coroutine _playRoutine;
         private bool _hasPlayed;
         private readonly Dictionary<int, GameObject> _spawnedPrefabsByStep = new Dictionary<int, GameObject>();
         private DialogueBoxController _heldDialoguePopup;
+        private ProcedureGuideController _procedureGuide;
+        private int _preparedWaitStepIndex = -1;
 
         private void Start()
         {
@@ -111,7 +123,10 @@ namespace NSC.UI.Dialogue
             switch (step.StepType)
             {
                 case DialogueSequenceStepType.Dialogue:
-                    yield return StartCoroutine(ShowDialogueStep(step, stepIndex));
+                    if (_useProcedureGuide)
+                        yield return StartCoroutine(ShowProcedureStep(step, stepIndex));
+                    else
+                        yield return StartCoroutine(ShowDialogueStep(step, stepIndex));
                     break;
 
                 case DialogueSequenceStepType.TextPopup:
@@ -132,7 +147,7 @@ namespace NSC.UI.Dialogue
                     break;
 
                 case DialogueSequenceStepType.WaitForTargetClick:
-                    yield return StartCoroutine(WaitForTargetClickStep(step));
+                    yield return StartCoroutine(WaitForTargetClickStep(step, stepIndex));
                     break;
             }
         }
@@ -164,6 +179,38 @@ namespace NSC.UI.Dialogue
 
             _heldDialoguePopup = popup;
             yield return StartCoroutine(WaitForDialoguePlaybackToComplete(popup));
+        }
+
+        private IEnumerator ShowProcedureStep(DialogueSequenceStep step, int stepIndex)
+        {
+            if (!EnsureProcedureGuide())
+            {
+                Debug.LogWarning($"[DialogueSequencePlayer] No active canvas exists for procedure guide on '{gameObject.name}'.");
+                yield break;
+            }
+
+            bool keepVisibleForNextWait = ShouldKeepDialogueVisibleForNextWait(stepIndex);
+            string instruction = string.IsNullOrWhiteSpace(step.ProcedureInstruction)
+                ? GetPlainDialogueText(step.Text)
+                : step.ProcedureInstruction;
+
+            _procedureGuide.Show(
+                step.ProcedureLabel,
+                step.ProcedureTitle,
+                instruction,
+                step.ProcedureStatus);
+
+            if (keepVisibleForNextWait)
+                PrepareNextWaitStep(stepIndex + 1);
+
+            yield return new WaitForSecondsRealtime(0.2f);
+
+            if (keepVisibleForNextWait)
+                yield break;
+
+            yield return new WaitForSecondsRealtime(Mathf.Max(0.5f, _procedureAutoCloseSeconds));
+            _procedureGuide.Hide();
+            yield return new WaitForSecondsRealtime(0.18f);
         }
 
         private IEnumerator ShowTextPopupStep(DialogueSequenceStep step)
@@ -231,7 +278,7 @@ namespace NSC.UI.Dialogue
             _spawnedPrefabsByStep[stepIndex] = instance;
         }
 
-        private IEnumerator WaitForTargetClickStep(DialogueSequenceStep step)
+        private IEnumerator WaitForTargetClickStep(DialogueSequenceStep step, int stepIndex)
         {
             List<DialogueSequenceClickTarget> targets = ResolveClickTargets(step);
             Debug.Log($"[DialogueSequencePlayer] WaitForTargetClick started on '{gameObject.name}'. Resolved targets: {targets.Count}. Direct refs: {step.ClickTargets.Count}. Keys: {step.ClickTargetKeys.Count}. RequireAll: {step.RequireAllClickTargets}");
@@ -241,7 +288,17 @@ namespace NSC.UI.Dialogue
                 yield break;
             }
 
-            if (step.ShowClickTargetHighlightsWhileWaiting)
+            bool wasPreparedBeforeWait = _preparedWaitStepIndex == stepIndex;
+            if (step.ResetTargetClickedStateBeforeWaiting && !wasPreparedBeforeWait)
+            {
+                for (int i = 0; i < targets.Count; i++)
+                {
+                    Debug.Log($"[DialogueSequencePlayer] Reset clicked state for target '{targets[i].gameObject.name}' key '{targets[i].TargetKey}'.");
+                    targets[i].ResetClickedState();
+                }
+            }
+
+            if (step.ShowClickTargetHighlightsWhileWaiting && !wasPreparedBeforeWait)
             {
                 for (int i = 0; i < targets.Count; i++)
                 {
@@ -250,14 +307,7 @@ namespace NSC.UI.Dialogue
                 }
             }
 
-            if (step.ResetTargetClickedStateBeforeWaiting)
-            {
-                for (int i = 0; i < targets.Count; i++)
-                {
-                    Debug.Log($"[DialogueSequencePlayer] Reset clicked state for target '{targets[i].gameObject.name}' key '{targets[i].TargetKey}'.");
-                    targets[i].ResetClickedState();
-                }
-            }
+            _preparedWaitStepIndex = -1;
 
             if (step.RequireAllClickTargets)
             {
@@ -282,10 +332,19 @@ namespace NSC.UI.Dialogue
                 }
 
                 CloseHeldDialoguePopupIfAny();
+                CloseProcedureGuideIfAny();
                 yield break;
             }
 
             bool anyClicked = false;
+            for (int i = 0; i < targets.Count; i++)
+            {
+                if (targets[i].WasClickedThisSession)
+                {
+                    anyClicked = true;
+                    break;
+                }
+            }
             Action<DialogueSequenceClickTarget> handler = target =>
             {
                 Debug.Log($"[DialogueSequencePlayer] Any-target click satisfied for sequence '{gameObject.name}': '{target.gameObject.name}' key '{target.TargetKey}'.");
@@ -305,6 +364,62 @@ namespace NSC.UI.Dialogue
             }
 
             CloseHeldDialoguePopupIfAny();
+            CloseProcedureGuideIfAny();
+        }
+
+        private void PrepareNextWaitStep(int waitStepIndex)
+        {
+            if (waitStepIndex < 0 || waitStepIndex >= _steps.Count)
+                return;
+
+            DialogueSequenceStep waitStep = _steps[waitStepIndex];
+            if (waitStep == null || waitStep.StepType != DialogueSequenceStepType.WaitForTargetClick)
+                return;
+
+            List<DialogueSequenceClickTarget> targets = ResolveClickTargets(waitStep);
+            if (targets.Count == 0)
+                return;
+
+            if (waitStep.ResetTargetClickedStateBeforeWaiting)
+            {
+                for (int i = 0; i < targets.Count; i++)
+                    targets[i].ResetClickedState();
+            }
+
+            if (waitStep.ShowClickTargetHighlightsWhileWaiting)
+            {
+                for (int i = 0; i < targets.Count; i++)
+                    targets[i].ShowHighlight();
+            }
+
+            _preparedWaitStepIndex = waitStepIndex;
+        }
+
+        private bool EnsureProcedureGuide()
+        {
+            if (_procedureGuide != null)
+                return true;
+
+            Canvas canvas = ProcedureGuideController.FindBestCanvas();
+            _procedureGuide = ProcedureGuideController.Create(canvas);
+            return _procedureGuide != null;
+        }
+
+        private static string GetPlainDialogueText(string formattedText)
+        {
+            List<DialogueFormatToken> tokens = DialogueFormatParser.Parse(formattedText ?? string.Empty);
+            var text = new System.Text.StringBuilder();
+
+            for (int i = 0; i < tokens.Count; i++)
+            {
+                DialogueFormatToken token = tokens[i];
+                if (token.Type == DialogueFormatTokenType.Text)
+                    text.Append(token.Text);
+                else if (token.Type == DialogueFormatTokenType.NewLine || token.Type == DialogueFormatTokenType.Clear)
+                    text.Append(' ');
+            }
+
+            return text.ToString().Trim();
         }
 
         private List<DialogueSequenceClickTarget> ResolveClickTargets(DialogueSequenceStep step)
@@ -410,6 +525,19 @@ namespace NSC.UI.Dialogue
             _heldDialoguePopup.SetCloseWhenPlaybackCompletes(true);
             _heldDialoguePopup.Manager?.ClosePopup(_heldDialoguePopup, false);
             _heldDialoguePopup = null;
+        }
+
+        private void CloseProcedureGuideIfAny()
+        {
+            if (_procedureGuide != null)
+                _procedureGuide.Hide();
+        }
+
+        private void OnDisable()
+        {
+            CloseHeldDialoguePopupIfAny();
+            if (_procedureGuide != null)
+                _procedureGuide.Hide(true);
         }
 
         private bool ShouldKeepDialogueVisibleForNextWait(int stepIndex)

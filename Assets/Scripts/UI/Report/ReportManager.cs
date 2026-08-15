@@ -131,6 +131,7 @@ namespace NSC.UI.Report
 
             // Notify UI
             OnReportUpdated?.Invoke();
+            ReportUpdateToast.Show();
         }
 
         public bool HasCollectedClue(string clueID)

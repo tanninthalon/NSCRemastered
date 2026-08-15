@@ -14,6 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Quest.QuestSO
   QuestID: temperature
   Description: 'Measure the body temperature to estimate time of death '
+  ObjectiveText: Measure body temperature
+  TutorText: Use the thermometer on the body, then confirm the temperature clue for the report.
   State: 0
   SubQuests:
   - {fileID: 11400000, guid: 959d208448a44024ea75871619ebab80, type: 2}

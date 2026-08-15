@@ -205,6 +205,12 @@ namespace NSC.Interaction
 
         private static void ShowTextPopup(ToolBehaviorEntry entry)
         {
+            if (ReportUpdateToast.IsReportUpdateCue(entry.TextPopupBody))
+            {
+                ReportUpdateToast.Show();
+                return;
+            }
+
             PopupPresentation presentation = PopupPresentation.Resolve(entry);
             if (presentation.UseExactPosition)
                 PopupManager.Instance.ShowTextPopupAt(entry.TextPopupBody, presentation.ExactPosition, duration: entry.TextPopupDuration);
@@ -252,6 +258,13 @@ namespace NSC.Interaction
 
             if (!string.IsNullOrEmpty(entry.ConfirmCueText) && PopupManager.Instance != null)
             {
+                if (ReportUpdateToast.IsReportUpdateCue(entry.ConfirmCueText))
+                {
+                    ReportUpdateToast.Show();
+                    MarkFired(entry, confirm: true);
+                    return;
+                }
+
                 PopupManager.Instance.ShowTextPopup(
                     entry.ConfirmCueText,
                     entry.ConfirmCuePlacement,

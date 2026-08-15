@@ -20,6 +20,12 @@ MonoBehaviour:
     BodyDescriptionValue: 0
     RigorValue: 0
     MannerOfDeathValue: 0
+  - FieldToUpdate: 11
+    StringValue: Left facial ecchymosis, 4.8 x 3.5 cm, with deep soft-tissue hemorrhage.
+    BodyPartValue: 1
+    BodyDescriptionValue: 0
+    RigorValue: 0
+    MannerOfDeathValue: 0
   TargetOrgan: {fileID: 0}
   OrganID: 
   OrganUpdates: []

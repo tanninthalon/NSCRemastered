@@ -15,7 +15,7 @@ MonoBehaviour:
   ClueID: temperature
   Updates:
   - FieldToUpdate: 10
-    StringValue: June 23, 2007, ~1:40 A.M. - 5:40 A.M.
+    StringValue: July 10, 2026, approximately 7:30 P.M. - 9:30 P.M.
     BodyPartValue: 0
     BodyDescriptionValue: 0
     RigorValue: 0

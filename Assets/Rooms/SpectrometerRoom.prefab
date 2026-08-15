@@ -181,6 +181,11 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 1
     OneShotSharedKey: 
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
 --- !u!1 &5987034249026420342
 GameObject:
   m_ObjectHideFlags: 0
@@ -216,6 +221,7 @@ Transform:
   - {fileID: 3340936426946939697}
   - {fileID: 9116008262140784295}
   - {fileID: 9096227157806663896}
+  - {fileID: 3379726047243181866}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &5838519227072028821
@@ -322,6 +328,38 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &6757704434376090286
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3379726047243181866}
+  m_Layer: 0
+  m_Name: _CaseQuestInteractions
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3379726047243181866
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6757704434376090286}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7367050142842896176}
+  m_Father: {fileID: 5244084305395541654}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &7099423532868143878
 GameObject:
   m_ObjectHideFlags: 0
@@ -507,6 +545,400 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 0
     OneShotSharedKey: 
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
+--- !u!1 &7514241622102129029
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7367050142842896176}
+  - component: {fileID: 4729772948256557263}
+  - component: {fileID: 8002356034874436356}
+  - component: {fileID: 369725663818490899}
+  m_Layer: 0
+  m_Name: CaseToxicologyAnalyzer
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7367050142842896176
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7514241622102129029}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3379726047243181866}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &4729772948256557263
+SpriteRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7514241622102129029}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 100
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+  m_Color: {r: 0.15, g: 0.85, b: 0.95, a: 0.035}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 0.16, y: 0.16}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
+--- !u!61 &8002356034874436356
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7514241622102129029}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0.049999997, y: 0.049999997, z: 0.049999997, w: 0.049999997}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 0.16, y: 0.16}
+    newSize: {x: 0.16, y: 0.16}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1.6, y: 1.1}
+  m_EdgeRadius: 0
+--- !u!114 &369725663818490899
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7514241622102129029}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55ac90d3786a6304cb85013e2c76b7f2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ToolInteractable
+  InspectTarget: {fileID: 0}
+  CustomUIPrefab: {fileID: 0}
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  _behaviors:
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 40000000000000000000000000000001, type: 2}
+    RequiredItemID: 
+    ConsumeRequiredItemOnUse: 1
+    Actions: 130
+    StateVariant: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50000000000000000000000000000001, type: 2}
+    ItemToGive: {fileID: 0}
+    ItemIDToConsume: 
+    QuestIDToComplete: 
+    InvestigationPointCategory: 1
+    InvestigationPointChange: 0
+    InvestigationPointChanges: []
+    DialogueText: 
+    TextPopupBody: Specimen consumed; toxicology result added to the report.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    UseExactPopupPosition: 0
+    ExactAnchoredPosition: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: tox_analysis_peripheral
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 40000000000000000000000000000005, type: 2}
+    RequiredItemID: 
+    ConsumeRequiredItemOnUse: 1
+    Actions: 130
+    StateVariant: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50000000000000000000000000000005, type: 2}
+    ItemToGive: {fileID: 0}
+    ItemIDToConsume: 
+    QuestIDToComplete: 
+    InvestigationPointCategory: 1
+    InvestigationPointChange: 0
+    InvestigationPointChanges: []
+    DialogueText: 
+    TextPopupBody: Specimen consumed; toxicology result added to the report.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    UseExactPopupPosition: 0
+    ExactAnchoredPosition: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: tox_analysis_gastric
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 40000000000000000000000000000003, type: 2}
+    RequiredItemID: 
+    ConsumeRequiredItemOnUse: 1
+    Actions: 130
+    StateVariant: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50000000000000000000000000000003, type: 2}
+    ItemToGive: {fileID: 0}
+    ItemIDToConsume: 
+    QuestIDToComplete: 
+    InvestigationPointCategory: 1
+    InvestigationPointChange: 0
+    InvestigationPointChanges: []
+    DialogueText: 
+    TextPopupBody: Specimen consumed; toxicology result added to the report.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    UseExactPopupPosition: 0
+    ExactAnchoredPosition: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: tox_analysis_urine
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 40000000000000000000000000000006, type: 2}
+    RequiredItemID: 
+    ConsumeRequiredItemOnUse: 1
+    Actions: 130
+    StateVariant: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50000000000000000000000000000006, type: 2}
+    ItemToGive: {fileID: 0}
+    ItemIDToConsume: 
+    QuestIDToComplete: 
+    InvestigationPointCategory: 1
+    InvestigationPointChange: 0
+    InvestigationPointChanges: []
+    DialogueText: 
+    TextPopupBody: Specimen consumed; toxicology result added to the report.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    UseExactPopupPosition: 0
+    ExactAnchoredPosition: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: tox_analysis_liver
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 40000000000000000000000000000002, type: 2}
+    RequiredItemID: 
+    ConsumeRequiredItemOnUse: 1
+    Actions: 130
+    StateVariant: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50000000000000000000000000000002, type: 2}
+    ItemToGive: {fileID: 0}
+    ItemIDToConsume: 
+    QuestIDToComplete: 
+    InvestigationPointCategory: 1
+    InvestigationPointChange: 0
+    InvestigationPointChanges: []
+    DialogueText: 
+    TextPopupBody: Specimen consumed; toxicology result added to the report.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    UseExactPopupPosition: 0
+    ExactAnchoredPosition: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: tox_analysis_heart
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 40000000000000000000000000000007, type: 2}
+    RequiredItemID: 
+    ConsumeRequiredItemOnUse: 1
+    Actions: 130
+    StateVariant: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50000000000000000000000000000007, type: 2}
+    ItemToGive: {fileID: 0}
+    ItemIDToConsume: 
+    QuestIDToComplete: 
+    InvestigationPointCategory: 1
+    InvestigationPointChange: 0
+    InvestigationPointChanges: []
+    DialogueText: 
+    TextPopupBody: Specimen consumed; toxicology result added to the report.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    UseExactPopupPosition: 0
+    ExactAnchoredPosition: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: tox_analysis_kidney
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 40000000000000000000000000000008, type: 2}
+    RequiredItemID: 
+    ConsumeRequiredItemOnUse: 1
+    Actions: 130
+    StateVariant: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50000000000000000000000000000008, type: 2}
+    ItemToGive: {fileID: 0}
+    ItemIDToConsume: 
+    QuestIDToComplete: 
+    InvestigationPointCategory: 1
+    InvestigationPointChange: 0
+    InvestigationPointChanges: []
+    DialogueText: 
+    TextPopupBody: Specimen consumed; toxicology result added to the report.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    UseExactPopupPosition: 0
+    ExactAnchoredPosition: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: tox_analysis_bile
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 40000000000000000000000000000004, type: 2}
+    RequiredItemID: 
+    ConsumeRequiredItemOnUse: 1
+    Actions: 130
+    StateVariant: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50000000000000000000000000000004, type: 2}
+    ItemToGive: {fileID: 0}
+    ItemIDToConsume: 
+    QuestIDToComplete: 
+    InvestigationPointCategory: 1
+    InvestigationPointChange: 0
+    InvestigationPointChanges: []
+    DialogueText: 
+    TextPopupBody: Specimen consumed; toxicology result added to the report.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    UseExactPopupPosition: 0
+    ExactAnchoredPosition: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: tox_analysis_vitreous
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
 --- !u!1 &8589361449093227983
 GameObject:
   m_ObjectHideFlags: 0
@@ -688,6 +1120,11 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 1
     OneShotSharedKey: 
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
 --- !u!1 &8764977286405494959
 GameObject:
   m_ObjectHideFlags: 0
@@ -827,6 +1264,11 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 1
     OneShotSharedKey: 
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
 --- !u!60 &1333814846038688056
 PolygonCollider2D:
   m_ObjectHideFlags: 0

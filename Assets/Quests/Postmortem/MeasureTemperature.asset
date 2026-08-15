@@ -16,5 +16,6 @@ MonoBehaviour:
   Description: Measure body temperature
   State: 0
   SubQuests: []
-  AutoCompleteFromClues: 0
-  RequiredClueIDs: []
+  AutoCompleteFromClues: 1
+  RequiredClueIDs:
+  - temperature

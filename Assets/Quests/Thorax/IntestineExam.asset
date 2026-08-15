@@ -16,5 +16,7 @@ MonoBehaviour:
   Description: Examine esophagus, small bowel, and colon.
   State: 0
   SubQuests: []
-  AutoCompleteFromClues: 0
-  RequiredClueIDs: []
+  AutoCompleteFromClues: 1
+  RequiredClueIDs:
+  - esophagus_internal_examination
+  - intestines_internal_examination

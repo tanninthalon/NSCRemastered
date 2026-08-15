@@ -16,5 +16,6 @@ MonoBehaviour:
   Description: Examine brain and record findings.
   State: 0
   SubQuests: []
-  AutoCompleteFromClues: 0
-  RequiredClueIDs: []
+  AutoCompleteFromClues: 1
+  RequiredClueIDs:
+  - brain_internal_examination

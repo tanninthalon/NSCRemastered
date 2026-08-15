@@ -417,7 +417,7 @@ MonoBehaviour:
     RequiredItem: {fileID: 11400000, guid: 60000000000000000000000000000001, type: 2}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 1
-    Actions: 258
+    Actions: 386
     StateVariant: {fileID: 0}
     ClueToCollect: {fileID: 11400000, guid: 70000000000000000000000000000001, type: 2}
     ItemToGive: {fileID: 0}
@@ -427,7 +427,7 @@ MonoBehaviour:
     InvestigationPointChange: 3
     InvestigationPointChanges: []
     DialogueText: 
-    TextPopupBody: 
+    TextPopupBody: Fingernail Scrapings analyzed; result added to the report.
     TextPopupDuration: -1
     PopupAnchorPlacement: 0
     PopupAnchoredOffset: {x: 0, y: 0}
@@ -436,7 +436,7 @@ MonoBehaviour:
     ObjectsToEnable: []
     ObjectsToDisable: []
     OneShot: 1
-    OneShotSharedKey: 
+    OneShotSharedKey: trace_analysis_case_fingernail_trace
     ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
@@ -446,7 +446,7 @@ MonoBehaviour:
     RequiredItem: {fileID: 11400000, guid: 60000000000000000000000000000002, type: 2}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 1
-    Actions: 258
+    Actions: 386
     StateVariant: {fileID: 0}
     ClueToCollect: {fileID: 11400000, guid: 70000000000000000000000000000002, type: 2}
     ItemToGive: {fileID: 0}
@@ -456,7 +456,7 @@ MonoBehaviour:
     InvestigationPointChange: 3
     InvestigationPointChanges: []
     DialogueText: 
-    TextPopupBody: 
+    TextPopupBody: Hair Standard analyzed; result added to the report.
     TextPopupDuration: -1
     PopupAnchorPlacement: 0
     PopupAnchoredOffset: {x: 0, y: 0}
@@ -465,7 +465,7 @@ MonoBehaviour:
     ObjectsToEnable: []
     ObjectsToDisable: []
     OneShot: 1
-    OneShotSharedKey: 
+    OneShotSharedKey: trace_analysis_case_hair_standard
     ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
@@ -475,7 +475,7 @@ MonoBehaviour:
     RequiredItem: {fileID: 11400000, guid: 60000000000000000000000000000003, type: 2}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 1
-    Actions: 258
+    Actions: 386
     StateVariant: {fileID: 0}
     ClueToCollect: {fileID: 11400000, guid: 70000000000000000000000000000003, type: 2}
     ItemToGive: {fileID: 0}
@@ -485,7 +485,7 @@ MonoBehaviour:
     InvestigationPointChange: 3
     InvestigationPointChanges: []
     DialogueText: 
-    TextPopupBody: 
+    TextPopupBody: Buccal Swab analyzed; result added to the report.
     TextPopupDuration: -1
     PopupAnchorPlacement: 0
     PopupAnchoredOffset: {x: 0, y: 0}
@@ -494,7 +494,7 @@ MonoBehaviour:
     ObjectsToEnable: []
     ObjectsToDisable: []
     OneShot: 1
-    OneShotSharedKey: 
+    OneShotSharedKey: trace_analysis_case_buccal_swab
     ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
@@ -504,7 +504,7 @@ MonoBehaviour:
     RequiredItem: {fileID: 11400000, guid: 60000000000000000000000000000004, type: 2}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 1
-    Actions: 258
+    Actions: 386
     StateVariant: {fileID: 0}
     ClueToCollect: {fileID: 11400000, guid: 70000000000000000000000000000004, type: 2}
     ItemToGive: {fileID: 0}
@@ -514,7 +514,7 @@ MonoBehaviour:
     InvestigationPointChange: 3
     InvestigationPointChanges: []
     DialogueText: 
-    TextPopupBody: 
+    TextPopupBody: Clothing Stain Swab analyzed; result added to the report.
     TextPopupDuration: -1
     PopupAnchorPlacement: 0
     PopupAnchoredOffset: {x: 0, y: 0}
@@ -523,7 +523,7 @@ MonoBehaviour:
     ObjectsToEnable: []
     ObjectsToDisable: []
     OneShot: 1
-    OneShotSharedKey: 
+    OneShotSharedKey: trace_analysis_case_clothing_stain_swab
     ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}

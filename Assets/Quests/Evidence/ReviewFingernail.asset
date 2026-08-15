@@ -16,5 +16,6 @@ MonoBehaviour:
   Description: Review the fingernail trace result.
   State: 0
   SubQuests: []
-  AutoCompleteFromClues: 0
-  RequiredClueIDs: []
+  AutoCompleteFromClues: 1
+  RequiredClueIDs:
+  - trace_fingernail_trace

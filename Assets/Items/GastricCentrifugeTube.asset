@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Inventory.ItemSO
   ItemID: case_gastric_centrifuge_tube
   DisplayName: Prepared Gastric Tube
-  Icon: {fileID: 0}
+  Icon: {fileID: -3942202370570325497, guid: 0b27ce4dfaf2e3948a09a36fe4572faa, type: 3}
   Description: Gastric contents prepared for centrifugation.

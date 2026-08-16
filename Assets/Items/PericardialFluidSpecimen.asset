@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Inventory.ItemSO
   ItemID: case_pericardial_fluid
   DisplayName: Pericardial Fluid Specimen
-  Icon: {fileID: 0}
+  Icon: {fileID: -3942202370570325497, guid: 0b27ce4dfaf2e3948a09a36fe4572faa, type: 3}
   Description: Fluid specimen collected from the pericardial sac.

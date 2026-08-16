@@ -12,8 +12,9 @@ This is the source catalog for tool-sensitive case content requested for the cur
 ## Runtime Availability
 
 - `ForensicRoom` is registered in the current `MainScene` room list.
-- `XrayRoom`, `CentrifugeRoom`, `SpectrometerRoom`, and `MicroscopeRoom` have authored `RoomData` but must be registered with `RoomManager` in the Unity Editor before their workflows are reachable in play mode. Run `NSC > Case Setup > Register Forensic Workflow Rooms` to add the missing entries idempotently.
-- Verify every `RoomController.RoomId` exactly matches its `RoomData.RoomId` when registering those rooms.
+- `XrayRoom`, `CentrifugeRoom`, `SpectrometerRoom`, and `MicroscopeRoom` are registered in `RoomManager` on the `Manager` object in `MainScene`. No editor registration helper is required.
+- Their authored `RoomData.RoomId` values are `xray`, `centrifuge`, `spectrometer`, and `microscope`. Every corresponding `RoomController.RoomId` must remain an exact match.
+- The room prefabs already contain `ToolInteractable` targets. Extend their existing behavior lists and item IDs rather than creating a second interaction component or registration helper.
 
 ## Forensic Room
 

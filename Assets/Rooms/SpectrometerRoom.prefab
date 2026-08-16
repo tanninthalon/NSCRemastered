@@ -156,36 +156,7 @@ MonoBehaviour:
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
-  _behaviors:
-  - RequiredTool: 0
-    RequiredItem: {fileID: 0}
-    RequiredItemID: 
-    ConsumeRequiredItemOnUse: 0
-    Actions: 2
-    StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
-    ItemToGive: {fileID: 0}
-    ItemIDToConsume: 
-    QuestIDToComplete: 
-    InvestigationPointCategory: 1
-    InvestigationPointChange: 0
-    InvestigationPointChanges: []
-    DialogueText: 
-    TextPopupBody: 
-    TextPopupDuration: -1
-    PopupAnchorPlacement: 0
-    PopupAnchoredOffset: {x: 0, y: 0}
-    UseExactPopupPosition: 0
-    ExactAnchoredPosition: {x: 0, y: 0}
-    ObjectsToEnable: []
-    ObjectsToDisable: []
-    OneShot: 1
-    OneShotSharedKey: 
-    ConfirmCueText: 
-    ConfirmCuePlacement: 0
-    ConfirmCueOffset: {x: -900, y: 390}
-    ConfirmOneShot: 1
-    ConfirmOneShotSharedKey: 
+  _behaviors: []
 --- !u!1 &4075740828357595009
 GameObject:
   m_ObjectHideFlags: 0
@@ -905,40 +876,7 @@ MonoBehaviour:
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
-  _behaviors:
-  - RequiredTool: 0
-    RequiredItem: {fileID: 0}
-    RequiredItemID: 
-    ConsumeRequiredItemOnUse: 0
-    Actions: 2
-    StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
-    ItemToGive: {fileID: 0}
-    ItemIDToConsume: 
-    QuestIDToComplete: 
-    InvestigationPointCategory: 0
-    InvestigationPointChange: 0
-    InvestigationPointChanges:
-    - Category: 1
-      ScoreChange: 3
-    - Category: 2
-      ScoreChange: 5
-    DialogueText: 
-    TextPopupBody: 
-    TextPopupDuration: 0
-    PopupAnchorPlacement: 0
-    PopupAnchoredOffset: {x: 0, y: 0}
-    UseExactPopupPosition: 0
-    ExactAnchoredPosition: {x: 0, y: 0}
-    ObjectsToEnable: []
-    ObjectsToDisable: []
-    OneShot: 0
-    OneShotSharedKey: 
-    ConfirmCueText: 
-    ConfirmCuePlacement: 0
-    ConfirmCueOffset: {x: -900, y: 390}
-    ConfirmOneShot: 1
-    ConfirmOneShotSharedKey: 
+  _behaviors: []
 --- !u!1 &8589361449093227983
 GameObject:
   m_ObjectHideFlags: 0

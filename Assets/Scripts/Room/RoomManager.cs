@@ -137,29 +137,35 @@ namespace NSC.Room
             }
 
             _isTransitioning = true;
-            yield return StartCoroutine(FadeRoutine(1f));
-
-            _subRoomHistory.Clear();
-            if (NSC.Interaction.InspectionController.Instance != null)
-                NSC.Interaction.InspectionController.Instance.ClearInspection();
-            NSC.OrganInvestigation.OrganInvestigationManager.Instance?.RefreshInspectedBodyObjects();
-
-            DeactivateCurrentRoom();
-
-            RememberRoomPoolSource(roomId, data.RoomPrefab, null);
-            RoomController room = GetOrCreateRoom(roomId, data.RoomPrefab, "room");
-            if (room != null)
+            try
             {
-                room.SetDynamicContent(null);
-                room.gameObject.SetActive(true);
-                room.OnRoomEnter();
+                yield return StartCoroutine(FadeRoutine(1f));
+
+                _subRoomHistory.Clear();
+                if (NSC.Interaction.InspectionController.Instance != null)
+                    NSC.Interaction.InspectionController.Instance.ClearInspection();
+                NSC.OrganInvestigation.OrganInvestigationManager.Instance?.RefreshInspectedBodyObjects();
+
+                DeactivateCurrentRoom();
+
+                RememberRoomPoolSource(roomId, data.RoomPrefab, null);
+                RoomController room = GetOrCreateRoom(roomId, data.RoomPrefab, "room");
+                if (room != null)
+                {
+                    room.SetDynamicContent(null);
+                    room.gameObject.SetActive(true);
+                    room.OnRoomEnter();
+                }
+
+                GameStateManager.Instance?.SetNavigationState(NavigationState.RoomView);
+                GameStateManager.Instance?.SetInteractionState(InteractionState.Idle);
+
+                yield return StartCoroutine(FadeRoutine(0f));
             }
-
-            GameStateManager.Instance?.SetNavigationState(NavigationState.RoomView);
-            GameStateManager.Instance?.SetInteractionState(InteractionState.Idle);
-
-            yield return StartCoroutine(FadeRoutine(0f));
-            _isTransitioning = false;
+            finally
+            {
+                _isTransitioning = false;
+            }
         }
 
         public void DeactivateCurrentRoom()
@@ -505,7 +511,8 @@ namespace NSC.Room
 
             while (elapsed < _fadeDuration)
             {
-                elapsed += Time.deltaTime;
+                // UI navigation must remain responsive while gameplay time is paused.
+                elapsed += Time.unscaledDeltaTime;
                 _fadeCanvasGroup.alpha = Mathf.Lerp(startAlpha, targetAlpha, elapsed / _fadeDuration);
                 yield return null;
             }

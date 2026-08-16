@@ -47,6 +47,7 @@ namespace NSC.Interaction
                 {
                     string heldThing = heldTool != ToolType.None ? heldTool.ToString() : heldItem.DisplayName;
                     Debug.Log($"[ToolInteractable] No behavior defined for '{heldThing}' on '{gameObject.name}'. Falling back to base Interactable.");
+                    ShowRequirementFeedback(heldThing);
                 }
 
                 base.OnInteract();
@@ -169,6 +170,54 @@ namespace NSC.Interaction
             }
 
             return matches;
+        }
+
+        private void ShowRequirementFeedback(string heldThing)
+        {
+            if (_behaviors.Count == 0 || PopupManager.Instance == null)
+                return;
+
+            var requirements = new HashSet<string>();
+            bool supportsEmptyHand = false;
+
+            for (int i = 0; i < _behaviors.Count; i++)
+            {
+                ToolBehaviorEntry behavior = _behaviors[i];
+                if (behavior == null)
+                    continue;
+
+                if (behavior.RequiredTool == ToolType.None)
+                {
+                    supportsEmptyHand = true;
+                    continue;
+                }
+
+                if (behavior.RequiredTool == ToolType.CustomItem)
+                {
+                    string itemName = behavior.RequiredItem != null
+                        ? behavior.RequiredItem.DisplayName
+                        : behavior.RequiredItemID;
+
+                    requirements.Add(string.IsNullOrWhiteSpace(itemName) ? "a required item" : itemName);
+                    continue;
+                }
+
+                requirements.Add(behavior.RequiredTool.ToString());
+            }
+
+            string message;
+            if (requirements.Count > 0)
+                message = $"{heldThing} cannot be used here. Requires: {System.String.Join(" or ", requirements)}.";
+            else if (supportsEmptyHand)
+                message = $"Put away {heldThing} to interact here.";
+            else
+                return;
+
+            PopupManager.Instance.ShowTextPopupAtCursor(
+                message,
+                new Vector2(16f, -16f),
+                closeExistingInPlacement: true,
+                duration: 2f);
         }
 
         protected override void OnDrawGizmosSelected()

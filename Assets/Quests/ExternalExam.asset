@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: ExternalExam
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Quest.QuestSO
   QuestID: external_examination
-  Description: Perform External Examination
+  Description: Perform External Examination. Use the Pen to document external findings.
   State: 0
   SubQuests:
   - {fileID: 11400000, guid: 8efb4e5f654c95b46b4c4e8425af461b, type: 2}

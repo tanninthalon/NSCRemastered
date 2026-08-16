@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: BodyIdentify
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Quest.QuestSO
   QuestID: body_identify
-  Description: Open case report to establish that the correct body arrived in an
+  Description: Open the Case Report to establish that the correct body arrived in an
     appropriate condition for examination.
   State: 0
   SubQuests: []

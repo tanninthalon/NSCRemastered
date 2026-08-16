@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: PostmortemChanges
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Quest.QuestSO
   QuestID: postmortem_changes
-  Description: Assess Postmortem Changes
+  Description: Assess Postmortem Changes. Measure temperature and confirm the reading.
   State: 0
   SubQuests:
   - {fileID: 11400000, guid: d6c15bce01111cb438162a4d7d369e8e, type: 2}

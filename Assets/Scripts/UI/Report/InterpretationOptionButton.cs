@@ -2,13 +2,17 @@ using System;
 using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
+using UnityEngine.UI;
 
 namespace NSC.UI.Report
 {
     public class InterpretationOptionButton : MonoBehaviour, IPointerDownHandler, IPointerClickHandler, IBeginDragHandler, IDragHandler, IEndDragHandler
     {
         [SerializeField] private TextMeshProUGUI _label;
+        [SerializeField] private LayoutElement _layoutElement;
         [SerializeField] private float _dragThreshold = 8f;
+        [SerializeField] private float _minimumHeight = 30f;
+        [SerializeField] private float _verticalPadding = 8f;
 
         private Action<InterpretationDefinitionSO> _onClick;
         private InterpretationDefinitionSO _interpretation;
@@ -44,7 +48,23 @@ namespace NSC.UI.Report
             {
                 _label.text = interpretation != null ? interpretation.GetResolvedTitle() : string.Empty;
                 _label.color = isSelected ? selectedColor : normalColor;
+                UpdateLayoutHeight();
             }
+        }
+
+        private void UpdateLayoutHeight()
+        {
+            if (_layoutElement == null)
+                _layoutElement = GetComponent<LayoutElement>();
+
+            if (_layoutElement == null || _label == null)
+                return;
+
+            _label.ForceMeshUpdate();
+            float height = Mathf.Max(_minimumHeight, _label.preferredHeight + _verticalPadding);
+            _layoutElement.minHeight = height;
+            _layoutElement.preferredHeight = height;
+            _layoutElement.flexibleHeight = 0f;
         }
 
         public void OnPointerClick(PointerEventData eventData)

@@ -25,6 +25,15 @@ namespace NSC.UI.Report
         [Tooltip("Reserved for later stage-complete logic.")]
         public bool IsFinalInterpretation;
 
+        [Header("Evaluation")]
+        [Tooltip("Only the interpretation authored as correct receives its evaluation bonus.")]
+        public bool IsCorrectForCase;
+        [Tooltip("Extra points awarded in evaluation when this is the correct conclusion.")]
+        [Min(0)] public int CorrectConclusionBonus;
+        [TextArea(2, 6)]
+        [Tooltip("Case-specific feedback shown after the player signs this interpretation.")]
+        public string EvaluationExplanation;
+
         public bool AreRequirementsMet(IReadOnlyCollection<string> collectedClueIDs)
         {
             if (collectedClueIDs == null)

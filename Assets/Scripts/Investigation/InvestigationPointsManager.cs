@@ -20,6 +20,10 @@ namespace NSC.Investigation
     {
         public static InvestigationPointsManager Instance { get; private set; }
 
+        [Header("Evaluation")]
+        [Tooltip("The maximum investigation score used to calculate the final evaluation percentage.")]
+        [SerializeField, Min(1)] private int _maximumScore = 100;
+
         public event Action<InvestigationPointCategory, int, int> OnScoreChanged;
 
         private readonly Dictionary<InvestigationPointCategory, int> _scores = new Dictionary<InvestigationPointCategory, int>();
@@ -64,6 +68,11 @@ namespace NSC.Investigation
                 total += entry.Value;
 
             return total;
+        }
+
+        public int GetMaximumScore()
+        {
+            return Mathf.Max(1, _maximumScore);
         }
 
         public void ResetScores()

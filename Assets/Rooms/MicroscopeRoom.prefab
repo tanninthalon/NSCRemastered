@@ -1125,31 +1125,152 @@ MonoBehaviour:
       m_Calls: []
   _behaviors:
   - RequiredTool: 9
-    RequiredItem: {fileID: 11400000, guid: f011ba8428df75c4ea1d7de2fdfc7c84, type: 2}
-    RequiredItemID: 
+    RequiredItem: {fileID: 11400000, guid: 20000000000000000000000000000001, type: 2}
     ConsumeRequiredItemOnUse: 1
-    Actions: 4
-    StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
-    ItemToGive: {fileID: 11400000, guid: 183e7bac6658e4e41948b06628578322, type: 2}
-    ItemIDToConsume: 
-    QuestIDToComplete: 
-    InvestigationPointCategory: 1
-    InvestigationPointChange: 0
+    Actions: 164
+    ItemToGive: {fileID: 11400000, guid: 30000000000000000000000000000001, type: 2}
+    QuestIDToComplete: brain_slide
     InvestigationPointChanges: []
-    DialogueText: 
-    TextPopupBody: 
+    TextPopupBody: Brain slide prepared.
     TextPopupDuration: -1
     PopupAnchorPlacement: 0
     PopupAnchoredOffset: {x: 0, y: 0}
-    UseExactPopupPosition: 0
-    ExactAnchoredPosition: {x: 0, y: 0}
     ObjectsToEnable: []
     ObjectsToDisable: []
     OneShot: 1
-    OneShotSharedKey: 
-    ConfirmCueText: 
-    ConfirmCuePlacement: 0
-    ConfirmCueOffset: {x: -900, y: 390}
-    ConfirmOneShot: 1
-    ConfirmOneShotSharedKey: 
+    OneShotSharedKey: histology_prepare_brain
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 20000000000000000000000000000002, type: 2}
+    ConsumeRequiredItemOnUse: 1
+    Actions: 164
+    ItemToGive: {fileID: 11400000, guid: 30000000000000000000000000000002, type: 2}
+    QuestIDToComplete: heart_slide
+    InvestigationPointChanges: []
+    TextPopupBody: Heart slide prepared.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: histology_prepare_heart
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 20000000000000000000000000000003, type: 2}
+    ConsumeRequiredItemOnUse: 1
+    Actions: 164
+    ItemToGive: {fileID: 11400000, guid: 30000000000000000000000000000003, type: 2}
+    QuestIDToComplete: lung_slide
+    InvestigationPointChanges: []
+    TextPopupBody: Lung slide prepared.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: histology_prepare_lungs
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 20000000000000000000000000000004, type: 2}
+    ConsumeRequiredItemOnUse: 1
+    Actions: 164
+    ItemToGive: {fileID: 11400000, guid: 30000000000000000000000000000004, type: 2}
+    QuestIDToComplete: liver_slide
+    InvestigationPointChanges: []
+    TextPopupBody: Liver slide prepared.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: histology_prepare_liver
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 20000000000000000000000000000007, type: 2}
+    ConsumeRequiredItemOnUse: 1
+    Actions: 164
+    ItemToGive: {fileID: 11400000, guid: 30000000000000000000000000000007, type: 2}
+    QuestIDToComplete: kidney_slide
+    InvestigationPointChanges: []
+    TextPopupBody: Kidney slide prepared.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: histology_prepare_kidneys
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 20000000000000000000000000000009, type: 2}
+    ConsumeRequiredItemOnUse: 1
+    Actions: 164
+    ItemToGive: {fileID: 11400000, guid: 30000000000000000000000000000009, type: 2}
+    QuestIDToComplete: pancreas_slide
+    InvestigationPointChanges: []
+    TextPopupBody: Pancreas slide prepared.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: histology_prepare_pancreas
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 2000000000000000000000000000000b, type: 2}
+    ConsumeRequiredItemOnUse: 1
+    Actions: 164
+    ItemToGive: {fileID: 11400000, guid: 3000000000000000000000000000000b, type: 2}
+    QuestIDToComplete: adrenal_slide
+    InvestigationPointChanges: []
+    TextPopupBody: Adrenal slide prepared.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: histology_prepare_adrenal
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 2000000000000000000000000000000a, type: 2}
+    ConsumeRequiredItemOnUse: 1
+    Actions: 164
+    ItemToGive: {fileID: 11400000, guid: 3000000000000000000000000000000a, type: 2}
+    QuestIDToComplete: thyroid_slide
+    InvestigationPointChanges: []
+    TextPopupBody: Thyroid slide prepared.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: histology_prepare_thyroid
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 80000000000000000000000000000001, type: 2}
+    ConsumeRequiredItemOnUse: 1
+    Actions: 164
+    ItemToGive: {fileID: 11400000, guid: 80000000000000000000000000000003, type: 2}
+    QuestIDToComplete: facial_wound_slide
+    InvestigationPointChanges: []
+    TextPopupBody: Facial wound slide prepared.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: histology_prepare_facial_wound
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 80000000000000000000000000000002, type: 2}
+    ConsumeRequiredItemOnUse: 1
+    Actions: 164
+    ItemToGive: {fileID: 11400000, guid: 80000000000000000000000000000004, type: 2}
+    QuestIDToComplete: forearm_contusion_slide
+    InvestigationPointChanges: []
+    TextPopupBody: Forearm contusion slide prepared.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: histology_prepare_forearm_wound

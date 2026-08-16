@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: e3bd9102f31a6054e9c035ae6cd551b6
+guid: fd250d691d0e30f4e9cc9dd9343530a9
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -871290766339672411
-    second: reportmenu_reportpaper_w_no_rank (1)_0
+      213: -7712297209265757546
+    second: reportmenu_reportpaper_w_no_rank_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,7 +113,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: reportmenu_reportpaper_w_no_rank (1)_0
+      name: reportmenu_reportpaper_w_no_rank_0
       rect:
         serializedVersion: 2
         x: 0
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5a6fe301aad88e3f0800000000000000
-      internalID: -871290766339672411
+      spriteID: 6926a77bc8a68f490800000000000000
+      internalID: -7712297209265757546
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      reportmenu_reportpaper_w_no_rank (1)_0: -871290766339672411
+      reportmenu_reportpaper_w_no_rank_0: -7712297209265757546
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

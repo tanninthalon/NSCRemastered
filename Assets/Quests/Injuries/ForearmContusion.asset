@@ -16,6 +16,6 @@ MonoBehaviour:
   Description: Document the three left forearm contusions.
   State: 0
   SubQuests: []
-  AutoCompleteFromClues: 1
+  AutoCompleteFromClues: 0
   RequiredClueIDs:
   - contuision

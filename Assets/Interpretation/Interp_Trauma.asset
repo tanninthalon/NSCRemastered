@@ -13,8 +13,9 @@ MonoBehaviour:
   m_Name: Interp_Trauma
   m_EditorClassIdentifier: Assembly-CSharp::NSC.UI.Report.InterpretationDefinitionSO
   InterpretationID: trauma
-  Title: Traumaric Death
-  BodyText: nganganganga
+  Title: Fatal blunt head trauma
+  BodyText: The facial injury and associated bruising raise a trauma hypothesis. This
+    remains a differential diagnosis until cranial examination excludes a lethal injury.
   ReportUpdates:
   - FieldToUpdate: 12
     StringValue: Blunt force craniocerebral trauma
@@ -39,4 +40,10 @@ MonoBehaviour:
   RequiredClueIDs:
   - laceration_head
   - contuision
+  - brain_internal_examination
   IsFinalInterpretation: 0
+  IsCorrectForCase: 0
+  CorrectConclusionBonus: 0
+  EvaluationExplanation: The craniofacial injuries are important findings, but the case
+    toxicology establishes acute sodium azide poisoning as the fatal mechanism. Trauma
+    alone is not the correct conclusion.

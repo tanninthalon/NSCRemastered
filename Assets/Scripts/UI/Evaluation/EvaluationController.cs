@@ -2,6 +2,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.Text;
+using NSC.Core;
 using NSC.Investigation;
 using NSC.UI.Dialogue;
 using NSC.UI.Report;
@@ -31,6 +32,12 @@ namespace NSC.UI.Evaluation
         [SerializeField] private TextMeshProUGUI _timeField;
         [SerializeField] private TextMeshProUGUI _bodyField;
 
+        [Header("Evaluation Paper Fields")]
+        [SerializeField] private TextMeshProUGUI _paperTitleField;
+        [SerializeField] private TextMeshProUGUI _paperRankField;
+        [SerializeField] private TextMeshProUGUI _paperTimeField;
+        [SerializeField] private TextMeshProUGUI _paperBodyField;
+
         [Header("Completion")]
         [SerializeField] private Button _mainMenuButton;
         [SerializeField] private string _mainMenuSceneName = "MainMenu";
@@ -56,12 +63,15 @@ namespace NSC.UI.Evaluation
         [TextArea(3, 10)] [SerializeField] private string _bodyTemplate =
             "CASE FINDINGS%%INJURIES:%{injuries}%%APPROX. TIME OF DEATH: {tod}%%COMMENT:%{comment}";
 
-        [Header("Ranks")]
+        [Header("Grades")]
+        [Tooltip("Minimum final score percentage required for this grade.")]
         [SerializeField] private List<EvaluationRankTier> _rankTiers = new List<EvaluationRankTier>
         {
-            new EvaluationRankTier { MinimumScore = 0, RankName = "TRAINEE" },
-            new EvaluationRankTier { MinimumScore = 50, RankName = "INVESTIGATOR" },
-            new EvaluationRankTier { MinimumScore = 100, RankName = "FORENSIC SPECIALIST" },
+            new EvaluationRankTier { MinimumScore = 0, RankName = "F" },
+            new EvaluationRankTier { MinimumScore = 20, RankName = "D" },
+            new EvaluationRankTier { MinimumScore = 40, RankName = "C" },
+            new EvaluationRankTier { MinimumScore = 60, RankName = "B" },
+            new EvaluationRankTier { MinimumScore = 80, RankName = "A" },
         };
 
         [Header("Typewriter Sound")]
@@ -126,15 +136,21 @@ namespace NSC.UI.Evaluation
         private IEnumerator PlaySequence()
         {
             EvaluationValues values = CollectValues();
-            yield return StartCoroutine(TypeField(_titleField, ReplaceTokens(_titleTemplate, values), _titleDuration));
+            string title = ReplaceTokens(_titleTemplate, values);
+            string rank = ReplaceTokens(_rankTemplate, values);
+            string time = ReplaceTokens(_timeTemplate, values);
+            string body = ReplaceTokens(_bodyTemplate, values);
+            PopulatePaperFields(title, values.Rank, FormatPaperElapsedTime(values.ElapsedSeconds), body);
+
+            yield return StartCoroutine(TypeField(_titleField, title, _titleDuration));
             yield return StartCoroutine(WaitForIntroAnimation());
 
             if (_initialDelay > 0f)
                 yield return new WaitForSecondsRealtime(_initialDelay);
 
-            yield return StartCoroutine(TypeField(_rankField, ReplaceTokens(_rankTemplate, values), _rankDuration));
-            yield return StartCoroutine(TypeField(_timeField, ReplaceTokens(_timeTemplate, values), _timeDuration));
-            yield return StartCoroutine(TypeField(_bodyField, ReplaceTokens(_bodyTemplate, values), _bodyDuration));
+            yield return StartCoroutine(TypeField(_rankField, rank, _rankDuration));
+            yield return StartCoroutine(TypeField(_timeField, time, _timeDuration));
+            yield return StartCoroutine(TypeField(_bodyField, body, _bodyDuration));
 
             _hasCompletedSequence = true;
             _sequenceRoutine = null;
@@ -289,6 +305,14 @@ namespace NSC.UI.Evaluation
             return result.ToString();
         }
 
+        private void PopulatePaperFields(string title, string rank, string time, string body)
+        {
+            SetFieldText(_paperTitleField, ResolveFinalText(DialogueFormatParser.Parse(title)));
+            SetFieldText(_paperRankField, rank);
+            SetFieldText(_paperTimeField, time);
+            SetFieldText(_paperBodyField, ResolveFinalText(DialogueFormatParser.Parse(body)));
+        }
+
         private EvaluationValues CollectValues()
         {
             InvestigationPointsManager scoreManager = InvestigationPointsManager.Instance;
@@ -297,7 +321,8 @@ namespace NSC.UI.Evaluation
             int correctness = GetScore(scoreManager, InvestigationPointCategory.Correctness);
             int cleanliness = GetScore(scoreManager, InvestigationPointCategory.Cleanliness);
             int restoration = GetScore(scoreManager, InvestigationPointCategory.Restoration);
-            int total = scoreManager != null ? scoreManager.GetTotalScore() : 0;
+            int baseScore = scoreManager != null ? scoreManager.GetTotalScore() : 0;
+            int maximumScore = scoreManager != null ? scoreManager.GetMaximumScore() : 100;
 
             ReportManager reportManager = ReportManager.Instance;
             string cause = reportManager != null && reportManager.CurrentReport != null
@@ -317,6 +342,21 @@ namespace NSC.UI.Evaluation
             if (string.IsNullOrWhiteSpace(cause) && reportManager != null && reportManager.SelectedInterpretation != null)
                 cause = reportManager.SelectedInterpretation.GetResolvedTitle();
 
+            InterpretationDefinitionSO interpretation = reportManager != null && reportManager.SelectedInterpretation != null
+                ? reportManager.SelectedInterpretation
+                : reportManager != null ? reportManager.ConfirmedInterpretation : null;
+
+            int conclusionBonus = interpretation != null && interpretation.IsCorrectForCase
+                ? Mathf.Max(0, interpretation.CorrectConclusionBonus)
+                : 0;
+            int finalScore = Mathf.Clamp(baseScore + conclusionBonus, 0, maximumScore);
+            int percentage = Mathf.RoundToInt(finalScore * 100f / maximumScore);
+            string explanation = interpretation != null && !string.IsNullOrWhiteSpace(interpretation.EvaluationExplanation)
+                ? interpretation.EvaluationExplanation
+                : "No interpretation feedback is available for this conclusion.";
+
+            float elapsedSeconds = CaseSessionTimer.Instance != null ? CaseSessionTimer.Instance.ElapsedSeconds : 0f;
+
             return new EvaluationValues
             {
                 Preparation = preparation,
@@ -324,13 +364,19 @@ namespace NSC.UI.Evaluation
                 Correctness = correctness,
                 Cleanliness = cleanliness,
                 Restoration = restoration,
-                Total = total,
-                Rank = ResolveRank(total),
-                ElapsedTime = FormatElapsedTime(Time.realtimeSinceStartup),
+                BaseScore = baseScore,
+                MaximumScore = maximumScore,
+                ConclusionBonus = conclusionBonus,
+                FinalScore = finalScore,
+                Percentage = percentage,
+                Rank = ResolveRank(percentage),
+                ElapsedSeconds = elapsedSeconds,
+                ElapsedTime = FormatElapsedTime(elapsedSeconds),
                 CauseOfDeath = string.IsNullOrWhiteSpace(cause) ? "UNRESOLVED" : cause,
                 Injuries = injuries,
                 ProbableTimeOfDeath = string.IsNullOrWhiteSpace(probableTimeOfDeath) ? "UNRESOLVED" : probableTimeOfDeath,
                 Comment = string.IsNullOrWhiteSpace(comment) ? "No final comment recorded." : comment,
+                Explanation = explanation,
             };
         }
 
@@ -391,7 +437,7 @@ namespace NSC.UI.Evaluation
             return manager != null ? manager.GetScore(category) : 0;
         }
 
-        private string ResolveRank(int totalScore)
+        private string ResolveRank(int percentage)
         {
             string result = "UNRANKED";
             int highestMatchedThreshold = int.MinValue;
@@ -399,7 +445,7 @@ namespace NSC.UI.Evaluation
             for (int i = 0; i < _rankTiers.Count; i++)
             {
                 EvaluationRankTier tier = _rankTiers[i];
-                if (tier == null || totalScore < tier.MinimumScore || tier.MinimumScore < highestMatchedThreshold)
+                if (tier == null || percentage < tier.MinimumScore || tier.MinimumScore < highestMatchedThreshold)
                     continue;
 
                 highestMatchedThreshold = tier.MinimumScore;
@@ -419,17 +465,29 @@ namespace NSC.UI.Evaluation
                 .Replace("{correctness}", values.Correctness.ToString())
                 .Replace("{cleanliness}", values.Cleanliness.ToString())
                 .Replace("{restoration}", values.Restoration.ToString())
-                .Replace("{total}", values.Total.ToString())
+                .Replace("{total}", values.FinalScore.ToString())
+                .Replace("{baseScore}", values.BaseScore.ToString())
+                .Replace("{maximumScore}", values.MaximumScore.ToString())
+                .Replace("{bonus}", values.ConclusionBonus.ToString())
+                .Replace("{score}", values.FinalScore.ToString())
+                .Replace("{percentage}", values.Percentage.ToString())
                 .Replace("{cause}", values.CauseOfDeath)
                 .Replace("{injuries}", values.Injuries)
                 .Replace("{tod}", values.ProbableTimeOfDeath)
-                .Replace("{comment}", values.Comment);
+                .Replace("{comment}", values.Comment)
+                .Replace("{explanation}", values.Explanation);
         }
 
         private string FormatElapsedTime(float elapsedSeconds)
         {
             TimeSpan time = TimeSpan.FromSeconds(Mathf.Max(0f, elapsedSeconds));
             return string.Format("{0:D2}:{1:D2}:{2:D2}", (int)time.TotalHours, time.Minutes, time.Seconds);
+        }
+
+        private string FormatPaperElapsedTime(float elapsedSeconds)
+        {
+            int totalSeconds = Mathf.FloorToInt(Mathf.Max(0f, elapsedSeconds));
+            return string.Format("{0:D2}.{1:D2} mins", totalSeconds / 60, totalSeconds % 60);
         }
 
         private void ClearAllFields()
@@ -486,13 +544,19 @@ namespace NSC.UI.Evaluation
             public int Correctness;
             public int Cleanliness;
             public int Restoration;
-            public int Total;
+            public int BaseScore;
+            public int MaximumScore;
+            public int ConclusionBonus;
+            public int FinalScore;
+            public int Percentage;
             public string Rank;
+            public float ElapsedSeconds;
             public string ElapsedTime;
             public string CauseOfDeath;
             public string Injuries;
             public string ProbableTimeOfDeath;
             public string Comment;
+            public string Explanation;
         }
     }
 }

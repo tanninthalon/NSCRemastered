@@ -24,8 +24,14 @@ MonoBehaviour:
     m_path: Assets/Scenes/MainMenu.unity
     m_guid: 3926aed9f86a16143aa0a89260d2c5d1
   - m_enabled: 1
+    m_path: Assets/Scenes/LoadingScene.unity
+    m_guid: 1583072187de8a04c95f7c9e66b66e46
+  - m_enabled: 1
     m_path: Assets/Scenes/MainScene.unity
     m_guid: 8c9cfa26abfee488c85f1582747f6a02
+  - m_enabled: 1
+    m_path: Assets/Scenes/EvaluationScene.unity
+    m_guid: 8211b20f13ce89140a00819c4f232562
   m_HasScriptingDefines: 0
   m_ScriptingDefines: []
   m_PlayerSettingsYaml:

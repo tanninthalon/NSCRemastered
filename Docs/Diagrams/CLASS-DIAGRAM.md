@@ -79,7 +79,7 @@ classDiagram
 - Report runtime/UI: `ReportManager`, `ReportPaperController`, `ReportPaperDisplay`, `CheckboxOption<T>`, `OrganReportDisplay`, `OrganTabButton`, `InterpretationStickyNoteController`, `InterpretationOptionButton`, `ReportMannerOfDeathClickTarget`, and `ReportSignOffController`.
 - Evaluation: `EvaluationController` and `EvaluationRankTier`.
 - General UI: `GameUIController`, `InspectionUIPanel`, `UIManager`, `UIPanelTrigger`, `UITransitionWorker`, `SlideAnimationType`, `TriggerAction`, `UIToolEquipButton`, `InventoryUIController`, `InventorySlotContainer`, `InventorySlotUI`, `MouseWheelOnlyScroll`, `UIDragHandle`, `UIDragProxy`, and `TransformableButton`.
-- Miscellaneous: `SceneLoader` and `MachinePulse`.
+- Miscellaneous: `SceneLoader`, `LoadingSceneController`, and `MachinePulse`.
 - If a new `.cs` file adds or removes a public class, enum, struct, or interface, update this inventory and the relevant relationship diagram.
 
 ## Class Responsibility Map

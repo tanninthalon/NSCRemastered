@@ -44,6 +44,7 @@ namespace NSC.Quest
         private readonly Dictionary<string, QuestSO> _cache = new Dictionary<string, QuestSO>();
         private readonly Dictionary<QuestSO, QuestSO> _parentByQuest = new Dictionary<QuestSO, QuestSO>();
         private readonly List<QuestSO> _runtimeQuests = new List<QuestSO>();
+        private bool _isSubscribedToReportUpdates;
 
         private void Awake()
         {
@@ -62,22 +63,49 @@ namespace NSC.Quest
         private void OnEnable()
         {
             OnQuestCompleteRequested += HandleCompleteRequested;
+            SubscribeToReportUpdates();
+        }
 
-            if (ReportManager.Instance != null)
-                ReportManager.Instance.OnReportUpdated += HandleReportUpdated;
+        private void Start()
+        {
+            // Components on the persistent Manager object can enable before the
+            // ReportManager has assigned Instance. Retry after initialization.
+            SubscribeToReportUpdates();
         }
 
         private void OnDisable()
         {
             OnQuestCompleteRequested -= HandleCompleteRequested;
-
-            if (ReportManager.Instance != null)
-                ReportManager.Instance.OnReportUpdated -= HandleReportUpdated;
+            UnsubscribeFromReportUpdates();
         }
 
         private void OnDestroy()
         {
+            UnsubscribeFromReportUpdates();
             ReleaseRuntimeQuestCopies();
+        }
+
+        private void SubscribeToReportUpdates()
+        {
+            if (_isSubscribedToReportUpdates || ReportManager.Instance == null)
+                return;
+
+            ReportManager.Instance.OnReportUpdated += HandleReportUpdated;
+            _isSubscribedToReportUpdates = true;
+
+            // Cover clues collected during initialization before this listener bound.
+            HandleReportUpdated();
+        }
+
+        private void UnsubscribeFromReportUpdates()
+        {
+            if (!_isSubscribedToReportUpdates)
+                return;
+
+            if (ReportManager.Instance != null)
+                ReportManager.Instance.OnReportUpdated -= HandleReportUpdated;
+
+            _isSubscribedToReportUpdates = false;
         }
 
         private void BuildCache()

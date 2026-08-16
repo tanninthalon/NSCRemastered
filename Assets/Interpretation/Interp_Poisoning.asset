@@ -13,8 +13,9 @@ MonoBehaviour:
   m_Name: Interp_Poisoning
   m_EditorClassIdentifier: Assembly-CSharp::NSC.UI.Report.InterpretationDefinitionSO
   InterpretationID: poisoning
-  Title: Sodium Azide Poisoning
-  BodyText: nganganganga
+  Title: Acute sodium azide poisoning, oral ingestion
+  BodyText: Fatal sodium azide is confirmed in peripheral blood and gastric contents.
+    Systemic distribution and recent oral ingestion support poisoning as the cause of death.
   ReportUpdates:
   - FieldToUpdate: 12
     StringValue: Sodium azide poisoning.
@@ -36,5 +37,16 @@ MonoBehaviour:
     RigorValue: 0
     MannerOfDeathValue: 5
   RequiredClueIDs:
-  - toxicology
-  IsFinalInterpretation: 0
+  - glass_half_empty_peripheral_blood_toxicology
+  - toxicology_gastric_contents
+  - toxicology_urine
+  - toxicology_liver_tissue
+  - laceration_head
+  - contuision
+  - trace_fingernail_trace
+  IsFinalInterpretation: 1
+  IsCorrectForCase: 1
+  CorrectConclusionBonus: 40
+  EvaluationExplanation: The toxicology, distribution across blood, urine, and liver,
+    gastric findings, and associated case evidence support deliberate oral sodium azide
+    poisoning. This is the correct case conclusion.

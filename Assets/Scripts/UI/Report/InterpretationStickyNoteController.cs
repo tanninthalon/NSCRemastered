@@ -158,6 +158,9 @@ namespace NSC.UI.Report
                 _spawnedButtons.Add(option);
             }
 
+            if (_optionListParent is RectTransform optionListRect)
+                LayoutRebuilder.ForceRebuildLayoutImmediate(optionListRect);
+
             if (_scrollRect != null)
                 _scrollRect.verticalNormalizedPosition = 1f;
         }

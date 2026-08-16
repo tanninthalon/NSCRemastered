@@ -37,6 +37,9 @@
 ## Evaluation Scene
 
 - Add `EvaluationController` to a stable scene object.
+- Use `EvaluationController`'s `Evaluation Paper Fields` section to assign the paper's title, grade, time, and body TMP fields.
+- Those fields receive the same fully resolved strings as the side title/rank/time/body fields immediately, without typewriter animation.
+- The paper grade is the raw letter only; its time is formatted as `MM.SS mins`; its body remains an exact copy of the side body text.
 - Assign title, rank, time label/value, and body TMP fields.
 - Assign the main-menu button and keep it hidden initially.
 - Assign report-paper Animator or animation completion source used by the intro gate.

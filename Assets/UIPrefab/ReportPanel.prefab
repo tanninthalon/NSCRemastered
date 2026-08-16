@@ -1085,9 +1085,9 @@ MonoBehaviour:
   m_ChildAlignment: 0
   m_Spacing: 0
   m_ChildForceExpandWidth: 1
-  m_ChildForceExpandHeight: 1
-  m_ChildControlWidth: 0
-  m_ChildControlHeight: 0
+  m_ChildForceExpandHeight: 0
+  m_ChildControlWidth: 1
+  m_ChildControlHeight: 1
   m_ChildScaleWidth: 0
   m_ChildScaleHeight: 0
   m_ReverseArrangement: 0
@@ -2037,6 +2037,10 @@ MonoBehaviour:
   _interpretations:
   - {fileID: 11400000, guid: e654ba7d2d1cf074e9f9e9224b87afab, type: 2}
   - {fileID: 11400000, guid: 146cc99af798eac4e915dba13c832571, type: 2}
+  - {fileID: 11400000, guid: 7f8d5e306b914d1da6d33c9e7a917504, type: 2}
+  - {fileID: 11400000, guid: 24e6c95a1a1d49f5b2d4a7c13e98f064, type: 2}
+  - {fileID: 11400000, guid: 62fd3a70c2ef4dd6a1b88f9e5b5a90c1, type: 2}
+  - {fileID: 11400000, guid: d9728ac4bb9c49f4aa7f109b0ae4f66d, type: 2}
   _optionListParent: {fileID: 5331118434436176850}
   _optionButtonPrefab: {fileID: 7274075675825605419, guid: 9a39284cf4b8036448471860e499dd8b, type: 3}
   _scrollRect: {fileID: 3345955693119112347}

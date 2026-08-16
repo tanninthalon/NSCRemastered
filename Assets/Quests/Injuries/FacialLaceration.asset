@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: FacialLaceration
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Quest.QuestSO
   QuestID: facial_laceration
-  Description: Perform External Examination
+  Description: Document Facial LAceration.
   State: 0
   SubQuests: []
-  AutoCompleteFromClues: 1
+  AutoCompleteFromClues: 0
   RequiredClueIDs:
   - laceration_head

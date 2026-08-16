@@ -1100,12 +1100,12 @@ MonoBehaviour:
     RequiredItem: {fileID: 11400000, guid: 6316fc5d33630674ab710263f9ac26c3, type: 2}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 1
-    Actions: 164
+    Actions: 132
     StateVariant: {fileID: 0}
     ClueToCollect: {fileID: 0}
     ItemToGive: {fileID: 11400000, guid: 5181a3a4f4b8c2f42b612d0b9107ee59, type: 2}
     ItemIDToConsume: 
-    QuestIDToComplete: prep
+    QuestIDToComplete:
     InvestigationPointCategory: 0
     InvestigationPointChange: 5
     InvestigationPointChanges: []
@@ -1240,12 +1240,12 @@ MonoBehaviour:
     RequiredItem: {fileID: 11400000, guid: 5181a3a4f4b8c2f42b612d0b9107ee59, type: 2}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 1
-    Actions: 290
+    Actions: 258
     StateVariant: {fileID: 7099423532868143878}
     ClueToCollect: {fileID: 11400000, guid: 9e73a627bd700e0438775fcdb8895ca2, type: 2}
     ItemToGive: {fileID: 0}
     ItemIDToConsume: 
-    QuestIDToComplete: tox_test
+    QuestIDToComplete:
     InvestigationPointCategory: 1
     InvestigationPointChange: 0
     InvestigationPointChanges:

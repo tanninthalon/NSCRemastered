@@ -6,6 +6,9 @@
 - Compile in Unity and require a clean Console before behavior testing.
 - Test in play mode from `MainScene` and through the normal `MainMenu` path.
 - Test both a clean session and room-prefab reset.
+- Development shortcut: press `F9` in `MainScene` to collect every authored clue through the normal report APIs; choose an available interpretation manually afterward.
+- Development shortcut: press `F10` to destroy the persistent runtime `Manager` and reload `MainScene` as a completely fresh case session.
+- The `DeveloperCaseCompletionHotkey` component is intentionally wired with direct `ClueData` references on the persistent `Manager`; it does not use `AssetDatabase`, `Resources`, or fake report-field writes.
 - Record durable diagnostic knowledge here when it will help future work.
 - Do not silence logs that expose a missing manager, prefab, ID, or event subscription.
 

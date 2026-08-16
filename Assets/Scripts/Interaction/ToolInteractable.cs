@@ -42,14 +42,14 @@ namespace NSC.Interaction
             string heldItemName = heldItem != null ? heldItem.DisplayName : "None";
             Debug.Log($"[ToolInteractable] Clicked '{gameObject.name}'. Held Tool: {heldTool}, Held Item: {heldItemName}");
 
-            if (heldTool == ToolType.None && heldItem == null)
+            List<ToolBehaviorEntry> matchingEntries = FindMatchingEntries(heldTool, heldItem);
+
+            if (heldTool == ToolType.None && heldItem == null && matchingEntries.Count == 0)
             {
-                Debug.Log($"[ToolInteractable] No tool held on '{gameObject.name}'. Using normal inspection flow.");
+                Debug.Log($"[ToolInteractable] No tool held on '{gameObject.name}' and no bare-hand behavior exists. Using normal inspection flow.");
                 base.OnInteract();
                 return;
             }
-
-            List<ToolBehaviorEntry> matchingEntries = FindMatchingEntries(heldTool, heldItem);
 
             if (matchingEntries.Count == 0)
             {
@@ -153,6 +153,21 @@ namespace NSC.Interaction
 
                     if (!string.IsNullOrEmpty(behavior.RequiredItemID) && behavior.RequiredItemID == heldItem.ItemID)
                         matches.Add(behavior);
+                }
+            }
+
+            if (heldTool == ToolType.None && heldItem == null)
+            {
+                for (int i = 0; i < _behaviors.Count; i++)
+                {
+                    ToolBehaviorEntry behavior = _behaviors[i];
+                    if (behavior != null
+                        && behavior.RequiredTool == ToolType.None
+                        && behavior.RequiredItem == null
+                        && string.IsNullOrEmpty(behavior.RequiredItemID))
+                    {
+                        matches.Add(behavior);
+                    }
                 }
             }
 

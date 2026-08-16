@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 648598354882151375}
   - component: {fileID: 4708612944746309626}
   - component: {fileID: 3397365430444509899}
-  - component: {fileID: 7375120053251722395}
+  - component: {fileID: 64890203360111889}
   m_Layer: 0
   m_Name: LThigh
   m_TagString: Untagged
@@ -139,7 +139,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
---- !u!114 &7375120053251722395
+--- !u!114 &64890203360111889
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -148,12 +148,15 @@ MonoBehaviour:
   m_GameObject: {fileID: 181965896851441831}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cd8a4b08784b05942bd6fd0bacdf2a84, type: 3}
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.Interactable
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
   InspectTarget: {fileID: 648598354882151375}
   CustomUIPrefab: {fileID: 0}
-  OnInteractEvent:
+  OnZoomInteractEvent:
     m_PersistentCalls:
       m_Calls: []
 --- !u!1 &251739260706016902
@@ -167,7 +170,7 @@ GameObject:
   - component: {fileID: 805204561952613869}
   - component: {fileID: 2298632234587430482}
   - component: {fileID: 6723882527012510466}
-  - component: {fileID: 3624678362889343953}
+  - component: {fileID: 8912123334189197054}
   m_Layer: 0
   m_Name: Head
   m_TagString: Untagged
@@ -296,7 +299,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
---- !u!114 &3624678362889343953
+--- !u!114 &8912123334189197054
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -305,12 +308,15 @@ MonoBehaviour:
   m_GameObject: {fileID: 251739260706016902}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cd8a4b08784b05942bd6fd0bacdf2a84, type: 3}
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.Interactable
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
   InspectTarget: {fileID: 805204561952613869}
   CustomUIPrefab: {fileID: 0}
-  OnInteractEvent:
+  OnZoomInteractEvent:
     m_PersistentCalls:
       m_Calls: []
 --- !u!1 &335239964984901813
@@ -324,7 +330,7 @@ GameObject:
   - component: {fileID: 8684663147612904833}
   - component: {fileID: 3416259419238475175}
   - component: {fileID: 3529761487289790548}
-  - component: {fileID: 8011326760889550049}
+  - component: {fileID: 4070793099967685503}
   m_Layer: 0
   m_Name: RThigh
   m_TagString: Untagged
@@ -452,7 +458,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
---- !u!114 &8011326760889550049
+--- !u!114 &4070793099967685503
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -461,12 +467,15 @@ MonoBehaviour:
   m_GameObject: {fileID: 335239964984901813}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cd8a4b08784b05942bd6fd0bacdf2a84, type: 3}
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.Interactable
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
   InspectTarget: {fileID: 8684663147612904833}
   CustomUIPrefab: {fileID: 0}
-  OnInteractEvent:
+  OnZoomInteractEvent:
     m_PersistentCalls:
       m_Calls: []
 --- !u!1 &407267746496667792
@@ -481,6 +490,7 @@ GameObject:
   - component: {fileID: 832551502809418799}
   - component: {fileID: 3039298187099106595}
   - component: {fileID: 5577230662304214283}
+  - component: {fileID: 4278487249067607029}
   m_Layer: 0
   m_Name: ChestImaging
   m_TagString: Untagged
@@ -620,8 +630,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 55ac90d3786a6304cb85013e2c76b7f2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ToolInteractable
-  InspectTarget: {fileID: 0}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -655,6 +663,26 @@ MonoBehaviour:
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
     ConfirmOneShotSharedKey: 
+--- !u!114 &4278487249067607029
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 407267746496667792}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  InspectTarget: {fileID: 0}
+  CustomUIPrefab: {fileID: 0}
+  OnZoomInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &824172473008502912
 GameObject:
   m_ObjectHideFlags: 0
@@ -666,7 +694,7 @@ GameObject:
   - component: {fileID: 7689912986083651516}
   - component: {fileID: 4230302897484609148}
   - component: {fileID: 5911544612199355251}
-  - component: {fileID: 2221129484033691407}
+  - component: {fileID: 5283052597064618981}
   m_Layer: 0
   m_Name: LShoulder
   m_TagString: Untagged
@@ -794,7 +822,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
---- !u!114 &2221129484033691407
+--- !u!114 &5283052597064618981
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -803,12 +831,15 @@ MonoBehaviour:
   m_GameObject: {fileID: 824172473008502912}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cd8a4b08784b05942bd6fd0bacdf2a84, type: 3}
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.Interactable
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
   InspectTarget: {fileID: 7689912986083651516}
   CustomUIPrefab: {fileID: 0}
-  OnInteractEvent:
+  OnZoomInteractEvent:
     m_PersistentCalls:
       m_Calls: []
 --- !u!1 &1326019569332931099
@@ -823,6 +854,7 @@ GameObject:
   - component: {fileID: 4279966573413459209}
   - component: {fileID: 8611075632917654077}
   - component: {fileID: 4185712731672406891}
+  - component: {fileID: 5370160658235163409}
   m_Layer: 0
   m_Name: NeckImaging
   m_TagString: Untagged
@@ -962,8 +994,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 55ac90d3786a6304cb85013e2c76b7f2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ToolInteractable
-  InspectTarget: {fileID: 0}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -997,6 +1027,26 @@ MonoBehaviour:
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
     ConfirmOneShotSharedKey: 
+--- !u!114 &5370160658235163409
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1326019569332931099}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  InspectTarget: {fileID: 0}
+  CustomUIPrefab: {fileID: 0}
+  OnZoomInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &1373854283233966743
 GameObject:
   m_ObjectHideFlags: 0
@@ -1008,7 +1058,7 @@ GameObject:
   - component: {fileID: 1007552888169414993}
   - component: {fileID: 7137352160842609293}
   - component: {fileID: 5091864625899332907}
-  - component: {fileID: 4264044691979441276}
+  - component: {fileID: 1276500361130339154}
   m_Layer: 0
   m_Name: LCalf
   m_TagString: Untagged
@@ -1136,7 +1186,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
---- !u!114 &4264044691979441276
+--- !u!114 &1276500361130339154
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1145,12 +1195,15 @@ MonoBehaviour:
   m_GameObject: {fileID: 1373854283233966743}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cd8a4b08784b05942bd6fd0bacdf2a84, type: 3}
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.Interactable
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
   InspectTarget: {fileID: 1007552888169414993}
   CustomUIPrefab: {fileID: 0}
-  OnInteractEvent:
+  OnZoomInteractEvent:
     m_PersistentCalls:
       m_Calls: []
 --- !u!1 &1390288511530201253
@@ -1165,6 +1218,7 @@ GameObject:
   - component: {fileID: 2601614951291093629}
   - component: {fileID: 8565319393758911180}
   - component: {fileID: 3426846739264503208}
+  - component: {fileID: 93634112300918712}
   m_Layer: 0
   m_Name: Wound
   m_TagString: Untagged
@@ -1304,8 +1358,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 55ac90d3786a6304cb85013e2c76b7f2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ToolInteractable
-  InspectTarget: {fileID: 524045963258034609}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -1368,6 +1420,26 @@ MonoBehaviour:
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
     ConfirmOneShotSharedKey: 
+--- !u!114 &93634112300918712
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1390288511530201253}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  InspectTarget: {fileID: 524045963258034609}
+  CustomUIPrefab: {fileID: 0}
+  OnZoomInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &1488897318033655892
 GameObject:
   m_ObjectHideFlags: 0
@@ -1414,7 +1486,7 @@ GameObject:
   - component: {fileID: 1530769641095771469}
   - component: {fileID: 4737957434876758279}
   - component: {fileID: 5480678288860503628}
-  - component: {fileID: 7126155276403053853}
+  - component: {fileID: 7458232275991779941}
   m_Layer: 0
   m_Name: Chest
   m_TagString: Untagged
@@ -1542,7 +1614,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
---- !u!114 &7126155276403053853
+--- !u!114 &7458232275991779941
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1551,12 +1623,15 @@ MonoBehaviour:
   m_GameObject: {fileID: 1774823682202728929}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cd8a4b08784b05942bd6fd0bacdf2a84, type: 3}
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.Interactable
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
   InspectTarget: {fileID: 1530769641095771469}
   CustomUIPrefab: {fileID: 0}
-  OnInteractEvent:
+  OnZoomInteractEvent:
     m_PersistentCalls:
       m_Calls: []
 --- !u!1 &2206010515486682960
@@ -1570,7 +1645,7 @@ GameObject:
   - component: {fileID: 5693292489685378618}
   - component: {fileID: 1650255678425229800}
   - component: {fileID: 1682406046478849733}
-  - component: {fileID: 1262708558961861967}
+  - component: {fileID: 3880782934612606058}
   m_Layer: 0
   m_Name: LHand
   m_TagString: Untagged
@@ -1698,7 +1773,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
---- !u!114 &1262708558961861967
+--- !u!114 &3880782934612606058
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1707,12 +1782,15 @@ MonoBehaviour:
   m_GameObject: {fileID: 2206010515486682960}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cd8a4b08784b05942bd6fd0bacdf2a84, type: 3}
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.Interactable
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
   InspectTarget: {fileID: 5693292489685378618}
   CustomUIPrefab: {fileID: 0}
-  OnInteractEvent:
+  OnZoomInteractEvent:
     m_PersistentCalls:
       m_Calls: []
 --- !u!1 &2371881098979773519
@@ -1726,7 +1804,7 @@ GameObject:
   - component: {fileID: 1399785993772394543}
   - component: {fileID: 2029496856268315165}
   - component: {fileID: 3277692238963681705}
-  - component: {fileID: 9178037407232391265}
+  - component: {fileID: 657642843749060259}
   m_Layer: 0
   m_Name: LFoot
   m_TagString: Untagged
@@ -1854,7 +1932,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
---- !u!114 &9178037407232391265
+--- !u!114 &657642843749060259
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1863,12 +1941,15 @@ MonoBehaviour:
   m_GameObject: {fileID: 2371881098979773519}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cd8a4b08784b05942bd6fd0bacdf2a84, type: 3}
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.Interactable
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
   InspectTarget: {fileID: 1399785993772394543}
   CustomUIPrefab: {fileID: 0}
-  OnInteractEvent:
+  OnZoomInteractEvent:
     m_PersistentCalls:
       m_Calls: []
 --- !u!1 &2789256129690500761
@@ -1882,7 +1963,7 @@ GameObject:
   - component: {fileID: 1021804647938534258}
   - component: {fileID: 6011704258354699625}
   - component: {fileID: 1319946495137267419}
-  - component: {fileID: 3500632613738490302}
+  - component: {fileID: 7431224458049838078}
   m_Layer: 0
   m_Name: LForearm
   m_TagString: Untagged
@@ -2010,7 +2091,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
---- !u!114 &3500632613738490302
+--- !u!114 &7431224458049838078
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2019,12 +2100,15 @@ MonoBehaviour:
   m_GameObject: {fileID: 2789256129690500761}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cd8a4b08784b05942bd6fd0bacdf2a84, type: 3}
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.Interactable
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
   InspectTarget: {fileID: 1021804647938534258}
   CustomUIPrefab: {fileID: 0}
-  OnInteractEvent:
+  OnZoomInteractEvent:
     m_PersistentCalls:
       m_Calls: []
 --- !u!1 &2857926014011862552
@@ -2038,7 +2122,7 @@ GameObject:
   - component: {fileID: 5750896002342149355}
   - component: {fileID: 2535566639901862076}
   - component: {fileID: 9088040270497061205}
-  - component: {fileID: 1827714949591214351}
+  - component: {fileID: 6873138665945830910}
   m_Layer: 0
   m_Name: RUpperArm
   m_TagString: Untagged
@@ -2166,7 +2250,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
---- !u!114 &1827714949591214351
+--- !u!114 &6873138665945830910
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2175,12 +2259,15 @@ MonoBehaviour:
   m_GameObject: {fileID: 2857926014011862552}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cd8a4b08784b05942bd6fd0bacdf2a84, type: 3}
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.Interactable
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
   InspectTarget: {fileID: 5750896002342149355}
   CustomUIPrefab: {fileID: 0}
-  OnInteractEvent:
+  OnZoomInteractEvent:
     m_PersistentCalls:
       m_Calls: []
 --- !u!1 &3308484064374359761
@@ -2195,6 +2282,7 @@ GameObject:
   - component: {fileID: 2900952099527716551}
   - component: {fileID: 8279467326043867675}
   - component: {fileID: 1743130559919861269}
+  - component: {fileID: 8028465396989307466}
   m_Layer: 0
   m_Name: AbdomenImaging
   m_TagString: Untagged
@@ -2334,8 +2422,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 55ac90d3786a6304cb85013e2c76b7f2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ToolInteractable
-  InspectTarget: {fileID: 0}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -2369,6 +2455,26 @@ MonoBehaviour:
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
     ConfirmOneShotSharedKey: 
+--- !u!114 &8028465396989307466
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3308484064374359761}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  InspectTarget: {fileID: 0}
+  CustomUIPrefab: {fileID: 0}
+  OnZoomInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &4182748115056071528
 GameObject:
   m_ObjectHideFlags: 0
@@ -2380,7 +2486,7 @@ GameObject:
   - component: {fileID: 169670190496304864}
   - component: {fileID: 8290683866591617366}
   - component: {fileID: 2999018087070243474}
-  - component: {fileID: 733348739268279048}
+  - component: {fileID: 9080999974684852601}
   m_Layer: 0
   m_Name: RCalf
   m_TagString: Untagged
@@ -2508,7 +2614,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
---- !u!114 &733348739268279048
+--- !u!114 &9080999974684852601
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2517,12 +2623,15 @@ MonoBehaviour:
   m_GameObject: {fileID: 4182748115056071528}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cd8a4b08784b05942bd6fd0bacdf2a84, type: 3}
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.Interactable
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
   InspectTarget: {fileID: 169670190496304864}
   CustomUIPrefab: {fileID: 0}
-  OnInteractEvent:
+  OnZoomInteractEvent:
     m_PersistentCalls:
       m_Calls: []
 --- !u!1 &4534397645431951554
@@ -2536,7 +2645,7 @@ GameObject:
   - component: {fileID: 5449786447373634933}
   - component: {fileID: 332216905431799058}
   - component: {fileID: 3169797292915579896}
-  - component: {fileID: 1183506490148676411}
+  - component: {fileID: 8770660864510350523}
   m_Layer: 0
   m_Name: RForearm
   m_TagString: Untagged
@@ -2664,7 +2773,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
---- !u!114 &1183506490148676411
+--- !u!114 &8770660864510350523
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2673,12 +2782,15 @@ MonoBehaviour:
   m_GameObject: {fileID: 4534397645431951554}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cd8a4b08784b05942bd6fd0bacdf2a84, type: 3}
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.Interactable
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
   InspectTarget: {fileID: 5449786447373634933}
   CustomUIPrefab: {fileID: 0}
-  OnInteractEvent:
+  OnZoomInteractEvent:
     m_PersistentCalls:
       m_Calls: []
 --- !u!1 &4664136586669497179
@@ -2692,7 +2804,7 @@ GameObject:
   - component: {fileID: 7970201146860313964}
   - component: {fileID: 112966851066694122}
   - component: {fileID: 1526672538052744481}
-  - component: {fileID: 2726420950601534177}
+  - component: {fileID: 4474450697700884462}
   m_Layer: 0
   m_Name: LUpperArm
   m_TagString: Untagged
@@ -2821,7 +2933,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
---- !u!114 &2726420950601534177
+--- !u!114 &4474450697700884462
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2830,12 +2942,15 @@ MonoBehaviour:
   m_GameObject: {fileID: 4664136586669497179}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cd8a4b08784b05942bd6fd0bacdf2a84, type: 3}
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.Interactable
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
   InspectTarget: {fileID: 7970201146860313964}
   CustomUIPrefab: {fileID: 0}
-  OnInteractEvent:
+  OnZoomInteractEvent:
     m_PersistentCalls:
       m_Calls: []
 --- !u!1 &5331385137384831870
@@ -2849,7 +2964,7 @@ GameObject:
   - component: {fileID: 1354384540083636696}
   - component: {fileID: 1635102319431061510}
   - component: {fileID: 3959514579948020487}
-  - component: {fileID: 3026655754950699321}
+  - component: {fileID: 6196610521036844159}
   m_Layer: 0
   m_Name: RFoot
   m_TagString: Untagged
@@ -2977,7 +3092,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
---- !u!114 &3026655754950699321
+--- !u!114 &6196610521036844159
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2986,12 +3101,15 @@ MonoBehaviour:
   m_GameObject: {fileID: 5331385137384831870}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cd8a4b08784b05942bd6fd0bacdf2a84, type: 3}
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.Interactable
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
   InspectTarget: {fileID: 1354384540083636696}
   CustomUIPrefab: {fileID: 0}
-  OnInteractEvent:
+  OnZoomInteractEvent:
     m_PersistentCalls:
       m_Calls: []
 --- !u!1 &5389745639001892671
@@ -3006,6 +3124,7 @@ GameObject:
   - component: {fileID: 2180790728623011765}
   - component: {fileID: 7886448787032340164}
   - component: {fileID: 4166866784377405523}
+  - component: {fileID: 2244483048757808289}
   m_Layer: 0
   m_Name: HeadImaging
   m_TagString: Untagged
@@ -3145,8 +3264,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 55ac90d3786a6304cb85013e2c76b7f2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ToolInteractable
-  InspectTarget: {fileID: 0}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -3181,6 +3298,26 @@ MonoBehaviour:
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
     ConfirmOneShotSharedKey: 
+--- !u!114 &2244483048757808289
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5389745639001892671}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  InspectTarget: {fileID: 0}
+  CustomUIPrefab: {fileID: 0}
+  OnZoomInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &5421333498872828000
 GameObject:
   m_ObjectHideFlags: 0
@@ -3257,6 +3394,7 @@ GameObject:
   - component: {fileID: 5027008862131444507}
   - component: {fileID: 8555985978392722786}
   - component: {fileID: 5000304818715870640}
+  - component: {fileID: 1667378549648202349}
   m_Layer: 0
   m_Name: Crack
   m_TagString: Untagged
@@ -3396,8 +3534,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 55ac90d3786a6304cb85013e2c76b7f2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ToolInteractable
-  InspectTarget: {fileID: 9142102362177391108}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -3431,6 +3567,26 @@ MonoBehaviour:
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
     ConfirmOneShotSharedKey: 
+--- !u!114 &1667378549648202349
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5911064201363569437}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  InspectTarget: {fileID: 9142102362177391108}
+  CustomUIPrefab: {fileID: 0}
+  OnZoomInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &6109021525546794196
 GameObject:
   m_ObjectHideFlags: 0
@@ -3533,7 +3689,7 @@ GameObject:
   - component: {fileID: 8322735110949090910}
   - component: {fileID: 4621361125921013343}
   - component: {fileID: 8140360378262650533}
-  - component: {fileID: 2308480083443657983}
+  - component: {fileID: 5738962060435147861}
   m_Layer: 0
   m_Name: RHand
   m_TagString: Untagged
@@ -3661,7 +3817,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
---- !u!114 &2308480083443657983
+--- !u!114 &5738962060435147861
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -3670,12 +3826,15 @@ MonoBehaviour:
   m_GameObject: {fileID: 6348383183707469926}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cd8a4b08784b05942bd6fd0bacdf2a84, type: 3}
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.Interactable
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
   InspectTarget: {fileID: 8322735110949090910}
   CustomUIPrefab: {fileID: 0}
-  OnInteractEvent:
+  OnZoomInteractEvent:
     m_PersistentCalls:
       m_Calls: []
 --- !u!1 &7333464927550892927
@@ -3689,7 +3848,7 @@ GameObject:
   - component: {fileID: 5578424605183370442}
   - component: {fileID: 3339134585376457872}
   - component: {fileID: 6573735029925298231}
-  - component: {fileID: 2529814678033814716}
+  - component: {fileID: 8606633104853672282}
   m_Layer: 0
   m_Name: RShoulder
   m_TagString: Untagged
@@ -3817,7 +3976,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
---- !u!114 &2529814678033814716
+--- !u!114 &8606633104853672282
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -3826,12 +3985,15 @@ MonoBehaviour:
   m_GameObject: {fileID: 7333464927550892927}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cd8a4b08784b05942bd6fd0bacdf2a84, type: 3}
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.Interactable
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
   InspectTarget: {fileID: 5578424605183370442}
   CustomUIPrefab: {fileID: 0}
-  OnInteractEvent:
+  OnZoomInteractEvent:
     m_PersistentCalls:
       m_Calls: []
 --- !u!1 &9133320278299043917
@@ -3845,7 +4007,7 @@ GameObject:
   - component: {fileID: 6651539908380102055}
   - component: {fileID: 6231277505275878370}
   - component: {fileID: 8219289237286378067}
-  - component: {fileID: 7478880937536947014}
+  - component: {fileID: 6647694978514686667}
   m_Layer: 0
   m_Name: Abdomen
   m_TagString: Untagged
@@ -3973,7 +4135,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
---- !u!114 &7478880937536947014
+--- !u!114 &6647694978514686667
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -3982,11 +4144,14 @@ MonoBehaviour:
   m_GameObject: {fileID: 9133320278299043917}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cd8a4b08784b05942bd6fd0bacdf2a84, type: 3}
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.Interactable
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
   InspectTarget: {fileID: 6651539908380102055}
   CustomUIPrefab: {fileID: 0}
-  OnInteractEvent:
+  OnZoomInteractEvent:
     m_PersistentCalls:
       m_Calls: []

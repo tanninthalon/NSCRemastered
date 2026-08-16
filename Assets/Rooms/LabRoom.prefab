@@ -151,8 +151,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b935cb134b0f22040a17a35c33223b75, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.SubroomInteractable
-  InspectTarget: {fileID: 373058683965655170}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -268,6 +266,7 @@ GameObject:
   - component: {fileID: 3641267101196956994}
   - component: {fileID: 6709516881842369667}
   - component: {fileID: 4990976053232675977}
+  - component: {fileID: 8121361465850033823}
   m_Layer: 0
   m_Name: TraceEvidenceAnalyzer (1)
   m_TagString: Untagged
@@ -407,8 +406,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 55ac90d3786a6304cb85013e2c76b7f2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ToolInteractable
-  InspectTarget: {fileID: 8730496663182708585}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -529,6 +526,26 @@ MonoBehaviour:
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
     ConfirmOneShotSharedKey: 
+--- !u!114 &8121361465850033823
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2684946392880822803}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  InspectTarget: {fileID: 8730496663182708585}
+  CustomUIPrefab: {fileID: 0}
+  OnZoomInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &2879754405163081043
 GameObject:
   m_ObjectHideFlags: 0
@@ -680,8 +697,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b935cb134b0f22040a17a35c33223b75, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.SubroomInteractable
-  InspectTarget: {fileID: 2680704329037335630}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -840,8 +855,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b935cb134b0f22040a17a35c33223b75, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.SubroomInteractable
-  InspectTarget: {fileID: 1437969953550986563}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -1001,8 +1014,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b935cb134b0f22040a17a35c33223b75, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.SubroomInteractable
-  InspectTarget: {fileID: 1789868844671064912}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -1183,8 +1194,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b935cb134b0f22040a17a35c33223b75, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.SubroomInteractable
-  InspectTarget: {fileID: 1770230542816518067}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []

@@ -151,8 +151,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4bdf06b7a8c24f0cb3341d1f967ce572, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.OrganInvestigation.OrganHubEntryInteractable
-  InspectTarget: {fileID: 2287951763980964125}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -308,8 +306,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4bdf06b7a8c24f0cb3341d1f967ce572, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.OrganInvestigation.OrganHubEntryInteractable
-  InspectTarget: {fileID: 5887766440747907238}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -535,8 +531,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4bdf06b7a8c24f0cb3341d1f967ce572, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.OrganInvestigation.OrganHubEntryInteractable
-  InspectTarget: {fileID: 5196395029770151738}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -692,8 +686,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4bdf06b7a8c24f0cb3341d1f967ce572, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.OrganInvestigation.OrganHubEntryInteractable
-  InspectTarget: {fileID: 5197042500025831827}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -849,8 +841,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4bdf06b7a8c24f0cb3341d1f967ce572, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.OrganInvestigation.OrganHubEntryInteractable
-  InspectTarget: {fileID: 4916939854689682407}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -1097,8 +1087,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4bdf06b7a8c24f0cb3341d1f967ce572, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.OrganInvestigation.OrganHubEntryInteractable
-  InspectTarget: {fileID: 1329842903285693685}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -1254,8 +1242,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4bdf06b7a8c24f0cb3341d1f967ce572, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.OrganInvestigation.OrganHubEntryInteractable
-  InspectTarget: {fileID: 6642391848919658065}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -1411,8 +1397,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4bdf06b7a8c24f0cb3341d1f967ce572, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.OrganInvestigation.OrganHubEntryInteractable
-  InspectTarget: {fileID: 7092424499359962350}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -1700,8 +1684,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4bdf06b7a8c24f0cb3341d1f967ce572, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.OrganInvestigation.OrganHubEntryInteractable
-  InspectTarget: {fileID: 474886923195499831}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -1948,8 +1930,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4bdf06b7a8c24f0cb3341d1f967ce572, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.OrganInvestigation.OrganHubEntryInteractable
-  InspectTarget: {fileID: 4712697151167565930}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []

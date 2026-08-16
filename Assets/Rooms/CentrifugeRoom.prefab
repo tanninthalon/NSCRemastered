@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 4842596636328833447}
   - component: {fileID: 7410207613643534720}
   - component: {fileID: 800376543413733282}
+  - component: {fileID: 6873919688909903964}
   m_Layer: 0
   m_Name: CentrifugeWorking
   m_TagString: Untagged
@@ -152,8 +153,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 55ac90d3786a6304cb85013e2c76b7f2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ToolInteractable
-  InspectTarget: {fileID: 8408382026975841812}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -204,6 +203,26 @@ MonoBehaviour:
   pulseSpeed: 6
   verticalSquash: 0.005
   horizontalStretch: 0.005
+--- !u!114 &6873919688909903964
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2772842830100977055}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  InspectTarget: {fileID: 8408382026975841812}
+  CustomUIPrefab: {fileID: 0}
+  OnZoomInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &3068165876776677607
 GameObject:
   m_ObjectHideFlags: 0
@@ -216,6 +235,7 @@ GameObject:
   - component: {fileID: 849293497212168953}
   - component: {fileID: 7589163207476030565}
   - component: {fileID: 2685558504661681608}
+  - component: {fileID: 3349334716388912001}
   m_Layer: 0
   m_Name: Centrifuge
   m_TagString: Untagged
@@ -355,8 +375,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 55ac90d3786a6304cb85013e2c76b7f2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ToolInteractable
-  InspectTarget: {fileID: 4141454616456975254}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -421,6 +439,26 @@ MonoBehaviour:
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
     ConfirmOneShotSharedKey: 
+--- !u!114 &3349334716388912001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3068165876776677607}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  InspectTarget: {fileID: 4141454616456975254}
+  CustomUIPrefab: {fileID: 0}
+  OnZoomInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &5491544917265424230
 GameObject:
   m_ObjectHideFlags: 0
@@ -433,6 +471,7 @@ GameObject:
   - component: {fileID: 8826618685937749227}
   - component: {fileID: 8803839291654978683}
   - component: {fileID: 8023254387153262607}
+  - component: {fileID: 2567053808211191494}
   m_Layer: 0
   m_Name: Vial
   m_TagString: Untagged
@@ -572,8 +611,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 55ac90d3786a6304cb85013e2c76b7f2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ToolInteractable
-  InspectTarget: {fileID: 3482612053874620209}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -636,6 +673,26 @@ MonoBehaviour:
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
     ConfirmOneShotSharedKey: 
+--- !u!114 &2567053808211191494
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5491544917265424230}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  InspectTarget: {fileID: 3482612053874620209}
+  CustomUIPrefab: {fileID: 0}
+  OnZoomInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &7348633937592446782
 GameObject:
   m_ObjectHideFlags: 0
@@ -789,6 +846,7 @@ GameObject:
   - component: {fileID: 8595360288858034599}
   - component: {fileID: 6262160380521968583}
   - component: {fileID: 4478008942206293986}
+  - component: {fileID: 7109668433102470104}
   m_Layer: 0
   m_Name: CentrifugeDone
   m_TagString: Untagged
@@ -928,8 +986,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 55ac90d3786a6304cb85013e2c76b7f2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ToolInteractable
-  InspectTarget: {fileID: 6430667965716862940}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -963,3 +1019,23 @@ MonoBehaviour:
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
     ConfirmOneShotSharedKey: 
+--- !u!114 &7109668433102470104
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8359477115956086348}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  InspectTarget: {fileID: 6430667965716862940}
+  CustomUIPrefab: {fileID: 0}
+  OnZoomInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []

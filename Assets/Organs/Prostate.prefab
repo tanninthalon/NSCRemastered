@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 541935772434408949}
   - component: {fileID: 3244377708655714636}
   - component: {fileID: 327490837798280775}
+  - component: {fileID: 5522355925012882550}
   m_Layer: 0
   m_Name: Prostate
   m_TagString: Untagged
@@ -151,8 +152,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 55ac90d3786a6304cb85013e2c76b7f2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ToolInteractable
-  InspectTarget: {fileID: 7592621141699502154}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -275,3 +274,23 @@ MonoBehaviour:
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
     ConfirmOneShotSharedKey: 
+--- !u!114 &5522355925012882550
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3209743595182577779}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  InspectTarget: {fileID: 7592621141699502154}
+  CustomUIPrefab: {fileID: 0}
+  OnZoomInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []

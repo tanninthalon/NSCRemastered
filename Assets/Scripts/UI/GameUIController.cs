@@ -179,7 +179,7 @@ namespace NSC.UI
             UpdateUI(GameStateManager.Instance.NavigationState, newState);
         }
 
-        private void HandleInspectionTargetChanged(Interactable target)
+        private void HandleInspectionTargetChanged(ZoomInteractable target)
         {
             if (target != null && target.CustomUIPrefab != null)
             {
@@ -258,7 +258,7 @@ namespace NSC.UI
             }
         }
 
-        private void ActivateCustomUIPanel(Interactable target)
+        private void ActivateCustomUIPanel(ZoomInteractable target)
         {
             DeactivateCustomUIPanel(); // Ensure previous is closed just in case
 

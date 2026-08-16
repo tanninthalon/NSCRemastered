@@ -183,6 +183,7 @@ GameObject:
   - component: {fileID: 6322834517298138813}
   - component: {fileID: 8385228620105467176}
   - component: {fileID: 7170267325493740879}
+  - component: {fileID: 4891402306852213196}
   m_Layer: 0
   m_Name: Tissue
   m_TagString: Untagged
@@ -322,8 +323,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 55ac90d3786a6304cb85013e2c76b7f2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ToolInteractable
-  InspectTarget: {fileID: 7385449169168647821}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -361,6 +360,26 @@ MonoBehaviour:
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
     ConfirmOneShotSharedKey: 
+--- !u!114 &4891402306852213196
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8881927673854615411}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  InspectTarget: {fileID: 7385449169168647821}
+  CustomUIPrefab: {fileID: 0}
+  OnZoomInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1001 &4182011126342200306
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -416,8 +435,36 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8995432879719622570, guid: 9e1aae2dcbeec9840a40f57704254270, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 145370172350331733}
   m_SourcePrefab: {fileID: 100100000, guid: 9e1aae2dcbeec9840a40f57704254270, type: 3}
+--- !u!1 &5106886801320381528 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8995432879719622570, guid: 9e1aae2dcbeec9840a40f57704254270, type: 3}
+  m_PrefabInstance: {fileID: 4182011126342200306}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &145370172350331733
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5106886801320381528}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  InspectTarget: {fileID: 0}
+  CustomUIPrefab: {fileID: 0}
+  OnZoomInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!4 &8625648065038507827 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5601644234885854401, guid: 9e1aae2dcbeec9840a40f57704254270, type: 3}

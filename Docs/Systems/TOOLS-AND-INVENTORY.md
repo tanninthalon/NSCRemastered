@@ -15,6 +15,9 @@
 
 ## Tool Interactions
 
+- `Interactable` is an action-only surface. `ZoomInteractable` owns inspection/camera behavior, while `ToolInteractable` owns tool/item behavior; a target may contain both components on one collider.
+- When both components are present, holding any tool/item selects `ToolInteractable`; empty hands select a bare-hand tool behavior when one exists, otherwise `ZoomInteractable`.
+
 - `ToolInteractable` evaluates every matching behavior entry, not only the first one.
 - Multiple entries for the same tool can run together; use this for a repeatable measurement plus a one-shot score adjustment.
 - A matching tool/item behavior executes without zooming.

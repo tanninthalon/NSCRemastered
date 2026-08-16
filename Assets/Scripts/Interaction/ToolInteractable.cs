@@ -14,7 +14,7 @@ namespace NSC.Interaction
     /// A tool-sensitive interactable. Holds a list of ToolBehaviorEntry items.
     /// When clicked:
     ///   - If a tool IS equipped: finds the matching behavior and executes it.
-    ///   - If NO tool is equipped: enters the normal inspection flow.
+    ///   - If NO tool is equipped: executes a matching bare-hand behavior, if authored.
     /// Behavior execution itself lives in <see cref="ToolBehaviorExecutor"/>.
     /// </summary>
     public class ToolInteractable : Interactable
@@ -28,6 +28,27 @@ namespace NSC.Interaction
         // Runtime-only: after this target accepts a compatible tool, wrong-tool
         // clicks should not keep repeating the requirement prompt.
         private bool _hasExecutedToolBehavior;
+
+        /// <summary>
+        /// Used by the click dispatcher to choose between this component and a
+        /// sibling ZoomInteractable when the player's hands are empty.
+        /// </summary>
+        public bool HasBareHandBehavior()
+        {
+            for (int i = 0; i < _behaviors.Count; i++)
+            {
+                ToolBehaviorEntry behavior = _behaviors[i];
+                if (behavior != null
+                    && behavior.RequiredTool == ToolType.None
+                    && behavior.RequiredItem == null
+                    && string.IsNullOrEmpty(behavior.RequiredItemID))
+                {
+                    return true;
+                }
+            }
+
+            return false;
+        }
 
         public override void OnInteract()
         {
@@ -46,7 +67,7 @@ namespace NSC.Interaction
 
             if (heldTool == ToolType.None && heldItem == null && matchingEntries.Count == 0)
             {
-                Debug.Log($"[ToolInteractable] No tool held on '{gameObject.name}' and no bare-hand behavior exists. Using normal inspection flow.");
+                Debug.Log($"[ToolInteractable] No tool held on '{gameObject.name}' and no bare-hand behavior exists. Invoking authored action.");
                 base.OnInteract();
                 return;
             }

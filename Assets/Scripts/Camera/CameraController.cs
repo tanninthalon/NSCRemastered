@@ -52,9 +52,9 @@ namespace NSC.Camera
 
         /// <summary>
         /// Tweens the camera to focus on a specific target.
-        /// The position uses target.GetInspectTarget(), but the zoom uses the target's RectTransform.
+        /// The position uses target.GetInspectTarget(), while the zoom uses the target's RectTransform.
         /// </summary>
-        public void FocusOn(NSC.Interaction.Interactable target)
+        public void FocusOn(NSC.Interaction.ZoomInteractable target)
         {
             if (_cam == null || target == null) return;
 

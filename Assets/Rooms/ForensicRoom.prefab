@@ -2826,10 +2826,10 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 160
+    Actions: 164
     StateVariant: {fileID: 0}
     ClueToCollect: {fileID: 0}
-    ItemToGive: {fileID: 0}
+    ItemToGive: {fileID: 11400000, guid: 0b49863b377d34c448da9b721744038c, type: 2}
     ItemIDToConsume: 
     QuestIDToComplete: pleural_fluid
     InvestigationPointCategory: 1
@@ -2845,7 +2845,7 @@ MonoBehaviour:
     ObjectsToEnable: []
     ObjectsToDisable: []
     OneShot: 1
-    OneShotSharedKey: quest_pleural_fluid
+    OneShotSharedKey: case_pleural_fluid
     ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
@@ -10817,10 +10817,10 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 160
+    Actions: 164
     StateVariant: {fileID: 0}
     ClueToCollect: {fileID: 0}
-    ItemToGive: {fileID: 0}
+    ItemToGive: {fileID: 11400000, guid: 86f34916f08fc28449df7f3742529501, type: 2}
     ItemIDToConsume: 
     QuestIDToComplete: precardial_fluid
     InvestigationPointCategory: 1
@@ -10836,7 +10836,7 @@ MonoBehaviour:
     ObjectsToEnable: []
     ObjectsToDisable: []
     OneShot: 1
-    OneShotSharedKey: quest_precardial_fluid
+    OneShotSharedKey: case_pericardial_fluid
     ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
@@ -13432,10 +13432,10 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 160
+    Actions: 164
     StateVariant: {fileID: 0}
     ClueToCollect: {fileID: 0}
-    ItemToGive: {fileID: 0}
+    ItemToGive: {fileID: 11400000, guid: 3599449b5d39fd04e8349933a17c8b62, type: 2}
     ItemIDToConsume: 
     QuestIDToComplete: peritoneal_fluid
     InvestigationPointCategory: 1
@@ -13451,7 +13451,7 @@ MonoBehaviour:
     ObjectsToEnable: []
     ObjectsToDisable: []
     OneShot: 1
-    OneShotSharedKey: quest_peritoneal_fluid
+    OneShotSharedKey: case_peritoneal_fluid
     ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}

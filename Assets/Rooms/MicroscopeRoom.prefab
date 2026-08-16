@@ -1153,3 +1153,119 @@ MonoBehaviour:
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
     ConfirmOneShotSharedKey: 
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 20000000000000000000000000000002, type: 2}
+    RequiredItemID: 
+    ConsumeRequiredItemOnUse: 1
+    Actions: 132
+    StateVariant: {fileID: 0}
+    ClueToCollect: {fileID: 0}
+    ItemToGive: {fileID: 11400000, guid: 30000000000000000000000000000002, type: 2}
+    ItemIDToConsume: 
+    QuestIDToComplete: 
+    InvestigationPointCategory: 1
+    InvestigationPointChange: 0
+    InvestigationPointChanges: []
+    DialogueText: 
+    TextPopupBody: Heart tissue prepared on a slide.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    UseExactPopupPosition: 0
+    ExactAnchoredPosition: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: 
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 20000000000000000000000000000004, type: 2}
+    RequiredItemID: 
+    ConsumeRequiredItemOnUse: 1
+    Actions: 132
+    StateVariant: {fileID: 0}
+    ClueToCollect: {fileID: 0}
+    ItemToGive: {fileID: 11400000, guid: 30000000000000000000000000000004, type: 2}
+    ItemIDToConsume: 
+    QuestIDToComplete: 
+    InvestigationPointCategory: 1
+    InvestigationPointChange: 0
+    InvestigationPointChanges: []
+    DialogueText: 
+    TextPopupBody: Liver tissue prepared on a slide.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    UseExactPopupPosition: 0
+    ExactAnchoredPosition: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: 
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 20000000000000000000000000000007, type: 2}
+    RequiredItemID: 
+    ConsumeRequiredItemOnUse: 1
+    Actions: 132
+    StateVariant: {fileID: 0}
+    ClueToCollect: {fileID: 0}
+    ItemToGive: {fileID: 11400000, guid: 30000000000000000000000000000007, type: 2}
+    ItemIDToConsume: 
+    QuestIDToComplete: 
+    InvestigationPointCategory: 1
+    InvestigationPointChange: 0
+    InvestigationPointChanges: []
+    DialogueText: 
+    TextPopupBody: Kidney tissue prepared on a slide.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    UseExactPopupPosition: 0
+    ExactAnchoredPosition: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: 
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 20000000000000000000000000000009, type: 2}
+    RequiredItemID: 
+    ConsumeRequiredItemOnUse: 1
+    Actions: 132
+    StateVariant: {fileID: 0}
+    ClueToCollect: {fileID: 0}
+    ItemToGive: {fileID: 11400000, guid: 30000000000000000000000000000009, type: 2}
+    ItemIDToConsume: 
+    QuestIDToComplete: 
+    InvestigationPointCategory: 1
+    InvestigationPointChange: 0
+    InvestigationPointChanges: []
+    DialogueText: 
+    TextPopupBody: Pancreas tissue prepared on a slide.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    UseExactPopupPosition: 0
+    ExactAnchoredPosition: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: 
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 

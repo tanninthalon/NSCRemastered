@@ -344,35 +344,6 @@ MonoBehaviour:
     ConfirmOneShot: 1
     ConfirmOneShotSharedKey: 
   - RequiredTool: 9
-    RequiredItem: {fileID: 11400000, guid: 40000000000000000000000000000005, type: 2}
-    RequiredItemID: 
-    ConsumeRequiredItemOnUse: 1
-    Actions: 130
-    StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 11400000, guid: 50000000000000000000000000000005, type: 2}
-    ItemToGive: {fileID: 0}
-    ItemIDToConsume: 
-    QuestIDToComplete: 
-    InvestigationPointCategory: 1
-    InvestigationPointChange: 0
-    InvestigationPointChanges: []
-    DialogueText: 
-    TextPopupBody: Specimen consumed; toxicology result added to the report.
-    TextPopupDuration: -1
-    PopupAnchorPlacement: 0
-    PopupAnchoredOffset: {x: 0, y: 0}
-    UseExactPopupPosition: 0
-    ExactAnchoredPosition: {x: 0, y: 0}
-    ObjectsToEnable: []
-    ObjectsToDisable: []
-    OneShot: 1
-    OneShotSharedKey: tox_analysis_gastric
-    ConfirmCueText: 
-    ConfirmCuePlacement: 0
-    ConfirmCueOffset: {x: -900, y: 390}
-    ConfirmOneShot: 1
-    ConfirmOneShotSharedKey: 
-  - RequiredTool: 9
     RequiredItem: {fileID: 11400000, guid: 40000000000000000000000000000003, type: 2}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 1
@@ -541,6 +512,35 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 1
     OneShotSharedKey: tox_analysis_vitreous
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 80f798b02e6a41c44bcf4e8043fe3133, type: 2}
+    RequiredItemID: 
+    ConsumeRequiredItemOnUse: 1
+    Actions: 130
+    StateVariant: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50000000000000000000000000000005, type: 2}
+    ItemToGive: {fileID: 0}
+    ItemIDToConsume: 
+    QuestIDToComplete: 
+    InvestigationPointCategory: 1
+    InvestigationPointChange: 0
+    InvestigationPointChanges: []
+    DialogueText: 
+    TextPopupBody: Gastric toxicology result recorded.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    UseExactPopupPosition: 0
+    ExactAnchoredPosition: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: 
     ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}

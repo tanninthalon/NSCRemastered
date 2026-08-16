@@ -78,10 +78,10 @@ This is the source catalog for tool-sensitive case content requested for the cur
 - `ClueID` and `ItemID` are globally unique. `ReportManager` ignores a clue with an ID already collected in the session.
 - A paired anatomical source needs a shared one-shot key only when collecting either side must block collection from the other; otherwise leave the key empty.
 
-## Remaining Content Decisions
+## Remaining Verification
 
-- Define laboratory result clues and report/quest mappings for pleural, pericardial, and peritoneal fluid. The collection interactions are implemented, but no analysis result is implied until this content exists.
-- Decide whether the existing negative X-ray findings must be part of the formal report. If yes, author two unique `ClueData` assets for the already-written head and neck imaging results, then add `UpdateReport` to their existing `Pen` entries. If no, their current popup-and-quest behavior is complete.
+- Pleural, pericardial, and peritoneal collection entries now record their observed volume and appearance in the relevant report page or abdominal findings; they do not claim an unimplemented laboratory analysis.
+- Head and neck imaging now collect distinct report clues alongside their existing popup and quest completion.
 - Perform a focused play-mode click test on the small collection hitboxes in `ForensicRoom`. Broad parent colliders can outrank a child source collider, so the intended target must win the raycast at its visible location.
 
 ## Verification Snapshot (2026-08-16)

@@ -972,9 +972,9 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 160
+    Actions: 162
     StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: a5e4f849b7b84e50c25cdb73d5fba044, type: 2}
     ItemToGive: {fileID: 0}
     ItemIDToConsume: 
     QuestIDToComplete: neck_imaging
@@ -3155,9 +3155,9 @@ MonoBehaviour:
     RequiredItem: {fileID: 0}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 0
-    Actions: 160
+    Actions: 162
     StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 94d3f738a6a74d4fb14bca62c4eaf933, type: 2}
     ItemToGive: {fileID: 0}
     ItemIDToConsume: 
     QuestIDToComplete: head_imaging

@@ -15,4 +15,5 @@ MonoBehaviour:
   ItemID: case_peritoneal_fluid
   DisplayName: Peritoneal Fluid Specimen
   Icon: {fileID: -3942202370570325497, guid: 0b27ce4dfaf2e3948a09a36fe4572faa, type: 3}
+  Icon: {fileID: -3942202370570325497, guid: 0b27ce4dfaf2e3948a09a36fe4572faa, type: 3}
   Description: Fluid specimen collected from the peritoneal cavity.

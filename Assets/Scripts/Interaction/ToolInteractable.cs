@@ -149,6 +149,11 @@ namespace NSC.Interaction
             if (matches.Count > 0)
                 return matches;
 
+            // A None entry represents an empty-hand interaction. A mismatched
+            // equipped tool or item must fall back to the base inspect flow.
+            if (heldTool != ToolType.None || heldItem != null)
+                return matches;
+
             for (int i = 0; i < _behaviors.Count; i++)
             {
                 ToolBehaviorEntry behavior = _behaviors[i];

@@ -5,6 +5,7 @@
 - No tool + normal interactable: normal zoom/event fires once.
 - Matching tool + tool interactable: all matching behaviors fire once each.
 - Mismatching tool + tool interactable: normal fallback fires; no tool behavior fires.
+- Mismatching tool/item + a `None` entry: normal fallback fires; the empty-hand entry does not fire.
 - Matching tool + overlapping normal interactable: only top resolved collider fires.
 - Click over UI: no world interactable fires.
 - Click outside inspected hierarchy: ignored.

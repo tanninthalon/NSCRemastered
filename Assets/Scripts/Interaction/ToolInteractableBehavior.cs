@@ -37,10 +37,10 @@ namespace NSC.Interaction
     public class ToolBehaviorEntry
     {
         [Header("Requirements")]
-        [Tooltip("The tool required for this behavior. Set to None if requiring an inventory item instead.")]
+        [Tooltip("The tool required for this behavior. Use CustomItem when requiring an inventory item, or None for empty-hand behavior.")]
         public ToolType RequiredTool;
 
-        [Tooltip("The item required for this behavior (if RequiredTool is None).")]
+        [Tooltip("The item required for this behavior when RequiredTool is CustomItem.")]
         public ItemSO RequiredItem;
 
         [Tooltip("Alternatively, require an item by its string ID (if RequiredItem asset is not set).")]

@@ -19,7 +19,9 @@
 - Multiple entries for the same tool can run together; use this for a repeatable measurement plus a one-shot score adjustment.
 - A matching tool/item behavior executes and suppresses the normal zoom interaction for that click.
 - A mismatched equipped tool does not execute tool behavior and falls back to base `Interactable` behavior.
-- No equipped tool also falls back to base `Interactable` behavior unless a `None` behavior is authored.
+- A `RequiredTool = None` entry represents an empty-hand behavior only. It is evaluated only when neither a tool nor an inventory item is equipped.
+- With no equipped tool or item, interaction falls back to base `Interactable` behavior unless a `None` behavior is authored.
+- A mismatched equipped tool or item always falls back to base `Interactable` behavior; it never runs a `None` entry.
 - Behavior flags are `SwitchState`, `UpdateReport`, `GiveItem`, `ConsumeItem`, `ToggleObjects`, `CompleteQuest`, `ShowDialogue`, `ShowTextPopup`, `ChangeInvestigationPoints`, and `ShowMeasuredData`.
 - `SwitchState` changes the active visual/state variant.
 - `UpdateReport` collects one `ClueData` through `ReportManager`.
@@ -31,3 +33,6 @@
 - `ShowMeasuredData` presents a confirmation popup and commits its clue only when the popup is clicked.
 - `OneShot` locks one behavior entry or every behavior sharing the same non-empty one-shot key.
 - A shared one-shot key locks that action group, not the whole hitbox and not unrelated behavior entries.
+- Keep effects with different repeatability in separate entries. For example, a repeatable `Ruler` measurement and one-shot `Scalpel` specimen collection can coexist on one hitbox.
+- Lab entries that transform an equipped specimen use `RequiredTool = CustomItem`, an `ItemSO` reference (preferred) or ID, and `ConsumeRequiredItemOnUse`. The item is removed and unequipped only after its matching entry executes.
+- `ShowMeasuredData` displays the value first. Its `ClueToCollect` is collected only when the player confirms the popup; use its separate confirmation one-shot fields for this commit.

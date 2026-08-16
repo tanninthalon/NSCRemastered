@@ -14,7 +14,8 @@
 
 - Add or reuse `ToolInteractable` on an object with `Collider2D`.
 - Add one `ToolBehaviorEntry` per independently repeatable or independently one-shot action.
-- Select required built-in tool or required `ItemSO`.
+- Select a required built-in tool, or select `CustomItem` plus a required `ItemSO`. Do not use `None` to require an item.
+- Use `RequiredTool = None` only for an empty-hand behavior. A held but mismatched tool/item must preserve normal inspect/zoom fallback.
 - Combine behavior flags only when those effects should always execute together.
 - Use multiple score entries for multi-category scoring.
 - Assign one-shot only to the action that must lock.
@@ -22,3 +23,5 @@
 - Leave repeatable measurement on a separate non-one-shot entry.
 - Use global auto-unequip in `ToolManager` rather than adding per-interactable unequip flags.
 - Test every matching entry fires and unrelated entries remain available.
+- For specimen processing, set `ConsumeRequiredItemOnUse` on the matching `CustomItem` entry instead of using a separate generic `ConsumeItem` action.
+- For a player-confirmed measurement, use `ShowMeasuredData`; do not also set `UpdateReport` on the same entry, or the clue would be collected before confirmation.

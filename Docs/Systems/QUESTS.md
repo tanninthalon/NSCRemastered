@@ -3,7 +3,7 @@
 - `QuestSO` stores `QuestID`, description, runtime state, subquests, and optional clue requirements.
 - `QuestManager` clones all quest templates and recursively clones subquests.
 - Runtime completion never modifies the source `.asset`.
-- Manual completion enters through `QuestManager.CompleteQuest` or the static request event.
+- Manual completion enters through `QuestManager.TryCompleteQuest` or `QuestManager.RequestQuestComplete`; the static request resolves the active manager directly.
 - Clue-driven completion subscribes to `ReportManager.OnReportUpdated`.
 - A clue-driven quest completes when every required clue ID has been collected.
 - A parent quest completes automatically when all direct subquests are done.

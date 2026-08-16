@@ -21,7 +21,7 @@ This is the source catalog for tool-sensitive case content requested for the cur
 - `PleuralFluid`, `PericardialFluid`, and `PeritonealFluid` now give the unique specimen items `case_pleural_fluid`, `case_pericardial_fluid`, and `case_peritoneal_fluid` through their existing `Syringe` behaviors.
 - `LungsIntact` also accepts `Syringe` and shares the `case_pleural_fluid` one-shot key with the forensic-room pleural-fluid target.
 - The gastric route is now enforced: `GastricContents` -> `GastricCentrifugeTube` -> `CentrifugedGastricSpecimen` -> `GastricContentsResult`. The direct `GastricContents` spectrometer behavior was removed.
-- The microscope slide station now prepares heart, liver, kidneys, and pancreas histology slides in addition to the existing lung route. Each entry consumes the equipped tissue item and gives its matching slide.
+- The microscope slide station prepares heart, lungs, liver, kidneys, and pancreas histology slides. Lung tissue collected from either lung examination state uses the same `LungsTissue` item; the station consumes it, gives `LungsHistologySlide`, and completes `lung_slide`.
 - The spectrometer already accepts `UrineSpecimen`, `BileSpecimen`, and `VitreousHumor`. Each entry consumes the equipped specimen, is one-shot, and collects `UrineResult`, `BileToxicologyResult`, or `VitreousChemistryResult` respectively.
 - X-ray head and neck targets are operational `Pen` interactions. They currently complete their existing imaging quests and show a one-shot result popup, but intentionally have no `ClueData` assigned yet.
 

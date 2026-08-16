@@ -446,7 +446,7 @@ MonoBehaviour:
     Actions: 132
     StateVariant: {fileID: 0}
     ClueToCollect: {fileID: 0}
-    ItemToGive: {fileID: 11400000, guid: f011ba8428df75c4ea1d7de2fdfc7c84, type: 2}
+    ItemToGive: {fileID: 11400000, guid: 20000000000000000000000000000003, type: 2}
     ItemIDToConsume: 
     QuestIDToComplete: 
     InvestigationPointCategory: 0
@@ -457,7 +457,7 @@ MonoBehaviour:
     - Category: 2
       ScoreChange: 9
     DialogueText: 
-    TextPopupBody: An item added in your inventory.
+    TextPopupBody: Lung tissue collected for histology.
     TextPopupDuration: 2
     PopupAnchorPlacement: 0
     PopupAnchoredOffset: {x: -900, y: 390}
@@ -466,7 +466,7 @@ MonoBehaviour:
     ObjectsToEnable: []
     ObjectsToDisable: []
     OneShot: 1
-    OneShotSharedKey: 
+    OneShotSharedKey: histology_tissue_lungs
     ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}

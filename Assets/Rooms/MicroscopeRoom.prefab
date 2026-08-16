@@ -62,7 +62,6 @@ GameObject:
   - component: {fileID: 6076367401875714947}
   - component: {fileID: 3086125405597877605}
   - component: {fileID: 6655339691452414099}
-  - component: {fileID: 5478710366195605976}
   m_Layer: 0
   m_Name: Microscope
   m_TagString: Untagged
@@ -409,26 +408,6 @@ MonoBehaviour:
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
     ConfirmOneShotSharedKey: 
---- !u!114 &5478710366195605976
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 934561029412800660}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
-  OnInteractEvent:
-    m_PersistentCalls:
-      m_Calls: []
-  InspectTarget: {fileID: 1170779839460074711}
-  CustomUIPrefab: {fileID: 0}
-  OnZoomInteractEvent:
-    m_PersistentCalls:
-      m_Calls: []
 --- !u!1 &1350979331286505684
 GameObject:
   m_ObjectHideFlags: 0
@@ -690,7 +669,6 @@ GameObject:
   - component: {fileID: 8521673670709761793}
   - component: {fileID: 1860008459399077850}
   - component: {fileID: 2526998884387730212}
-  - component: {fileID: 7906963204203370858}
   m_Layer: 0
   m_Name: CaseSlideReview
   m_TagString: Untagged
@@ -1125,26 +1103,6 @@ MonoBehaviour:
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
     ConfirmOneShotSharedKey: 
---- !u!114 &7906963204203370858
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4052011164016292623}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
-  OnInteractEvent:
-    m_PersistentCalls:
-      m_Calls: []
-  InspectTarget: {fileID: 0}
-  CustomUIPrefab: {fileID: 0}
-  OnZoomInteractEvent:
-    m_PersistentCalls:
-      m_Calls: []
 --- !u!1 &7432097306369554256
 GameObject:
   m_ObjectHideFlags: 0
@@ -1189,7 +1147,6 @@ GameObject:
   - component: {fileID: 6726364407564528030}
   - component: {fileID: 1868640085372798318}
   - component: {fileID: 5635843278471263195}
-  - component: {fileID: 4511432339429872511}
   m_Layer: 0
   m_Name: Slide
   m_TagString: Untagged
@@ -1334,20 +1291,20 @@ MonoBehaviour:
       m_Calls: []
   _behaviors:
   - RequiredTool: 9
-    RequiredItem: {fileID: 11400000, guid: f011ba8428df75c4ea1d7de2fdfc7c84, type: 2}
+    RequiredItem: {fileID: 11400000, guid: 20000000000000000000000000000003, type: 2}
     RequiredItemID: 
     ConsumeRequiredItemOnUse: 1
-    Actions: 4
+    Actions: 164
     StateVariant: {fileID: 0}
     ClueToCollect: {fileID: 0}
-    ItemToGive: {fileID: 11400000, guid: 183e7bac6658e4e41948b06628578322, type: 2}
+    ItemToGive: {fileID: 11400000, guid: 30000000000000000000000000000003, type: 2}
     ItemIDToConsume: 
-    QuestIDToComplete: 
+    QuestIDToComplete: lung_slide
     InvestigationPointCategory: 1
     InvestigationPointChange: 0
     InvestigationPointChanges: []
     DialogueText: 
-    TextPopupBody: 
+    TextPopupBody: Lung tissue prepared on a slide.
     TextPopupDuration: -1
     PopupAnchorPlacement: 0
     PopupAnchoredOffset: {x: 0, y: 0}
@@ -1356,7 +1313,7 @@ MonoBehaviour:
     ObjectsToEnable: []
     ObjectsToDisable: []
     OneShot: 1
-    OneShotSharedKey: 
+    OneShotSharedKey: histology_prepare_lungs
     ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
@@ -1478,23 +1435,3 @@ MonoBehaviour:
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
     ConfirmOneShotSharedKey: 
---- !u!114 &4511432339429872511
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7622195826721943440}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
-  OnInteractEvent:
-    m_PersistentCalls:
-      m_Calls: []
-  InspectTarget: {fileID: 7566283664008962347}
-  CustomUIPrefab: {fileID: 0}
-  OnZoomInteractEvent:
-    m_PersistentCalls:
-      m_Calls: []

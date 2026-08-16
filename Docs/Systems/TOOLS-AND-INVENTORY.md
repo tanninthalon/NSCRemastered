@@ -17,11 +17,11 @@
 
 - `ToolInteractable` evaluates every matching behavior entry, not only the first one.
 - Multiple entries for the same tool can run together; use this for a repeatable measurement plus a one-shot score adjustment.
-- A matching tool/item behavior executes and suppresses the normal zoom interaction for that click.
-- A mismatched equipped tool does not execute tool behavior and falls back to base `Interactable` behavior.
-- A `RequiredTool = None` entry represents an empty-hand behavior only. It is evaluated only when neither a tool nor an inventory item is equipped.
-- With no equipped tool or item, interaction falls back to base `Interactable` behavior unless a `None` behavior is authored.
-- A mismatched equipped tool or item always falls back to base `Interactable` behavior; it never runs a `None` entry.
+- A matching tool/item behavior executes without zooming.
+- A mismatched equipped tool does not execute tool behavior and invokes the target's authored interaction event without zooming.
+- A `RequiredTool = None` entry is retained for serialized backward compatibility; no-tool clicks now use normal inspection/zoom instead.
+- With no equipped tool or item, interaction always follows the normal `Interactable` inspection/zoom flow.
+- A mismatched equipped tool or item invokes its authored event and never runs a `None` entry.
 - Before a target accepts a compatible tool or item, a mismatched equipped tool or item shows a short yellow cursor popup naming the compatible requirement. After a compatible behavior executes on that target, later mismatched clicks do not show this requirement popup.
 - Behavior flags are `SwitchState`, `UpdateReport`, `GiveItem`, `ConsumeItem`, `ToggleObjects`, `CompleteQuest`, `ShowDialogue`, `ShowTextPopup`, `ChangeInvestigationPoints`, and `ShowMeasuredData`.
 - `SwitchState` changes the active visual/state variant.

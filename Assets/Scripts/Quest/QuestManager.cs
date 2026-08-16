@@ -52,6 +52,7 @@ namespace NSC.Quest
         private readonly Dictionary<string, QuestSO> _cache = new Dictionary<string, QuestSO>();
         private readonly Dictionary<QuestSO, QuestSO> _parentByQuest = new Dictionary<QuestSO, QuestSO>();
         private readonly List<QuestSO> _runtimeQuests = new List<QuestSO>();
+        private bool _isSubscribedToReportUpdates;
 
         private void Awake()
         {
@@ -69,19 +70,42 @@ namespace NSC.Quest
 
         private void OnEnable()
         {
-            if (ReportManager.Instance != null)
-                ReportManager.Instance.OnReportUpdated += HandleReportUpdated;
+            SubscribeToReportUpdates();
+        }
+
+        private void Start()
+        {
+            // Start runs after every enabled manager has completed Awake, so this
+            // covers bootstrap ordering where ReportManager was unavailable in OnEnable.
+            SubscribeToReportUpdates();
         }
 
         private void OnDisable()
         {
-            if (ReportManager.Instance != null)
-                ReportManager.Instance.OnReportUpdated -= HandleReportUpdated;
+            UnsubscribeFromReportUpdates();
         }
 
         private void OnDestroy()
         {
             ReleaseRuntimeQuestCopies();
+        }
+
+        private void SubscribeToReportUpdates()
+        {
+            if (_isSubscribedToReportUpdates || ReportManager.Instance == null)
+                return;
+
+            ReportManager.Instance.OnReportUpdated += HandleReportUpdated;
+            _isSubscribedToReportUpdates = true;
+        }
+
+        private void UnsubscribeFromReportUpdates()
+        {
+            if (!_isSubscribedToReportUpdates || ReportManager.Instance == null)
+                return;
+
+            ReportManager.Instance.OnReportUpdated -= HandleReportUpdated;
+            _isSubscribedToReportUpdates = false;
         }
 
         private void BuildCache()

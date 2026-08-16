@@ -29,6 +29,14 @@ namespace NSC.Interaction
         }
 
         private static readonly Collider2D[] _hitResults = new Collider2D[10];
+        private static readonly ContactFilter2D _allCollidersFilter = CreateAllCollidersFilter();
+
+        private static ContactFilter2D CreateAllCollidersFilter()
+        {
+            ContactFilter2D filter = new ContactFilter2D();
+            filter.NoFilter();
+            return filter;
+        }
 
         /// <summary>
         /// Performs a 2D raycast against registered interactables.
@@ -36,7 +44,7 @@ namespace NSC.Interaction
         /// </summary>
         public static Interactable GetAt(Vector2 worldPosition)
         {
-            int hitCount = Physics2D.OverlapPointNonAlloc(worldPosition, _hitResults);
+            int hitCount = Physics2D.OverlapPoint(worldPosition, _allCollidersFilter, _hitResults);
             
             Interactable foundInteractable = null;
             int foundSortingLayerValue = int.MinValue;

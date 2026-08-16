@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using NSC.Tools;
 using NSC.Inventory;
+using NSC.UI.Dialogue;
 using NSC.UI.Popup;
 #if UNITY_EDITOR
 using UnityEditor;
@@ -13,7 +14,7 @@ namespace NSC.Interaction
     /// A tool-sensitive interactable. Holds a list of ToolBehaviorEntry items.
     /// When clicked:
     ///   - If a tool IS equipped: finds the matching behavior and executes it.
-    ///   - If NO tool is equipped: finds a matching bare-hand behavior or falls back to the normal interactable flow.
+    ///   - If NO tool is equipped: enters the normal inspection flow.
     /// Behavior execution itself lives in <see cref="ToolBehaviorExecutor"/>.
     /// </summary>
     public class ToolInteractable : Interactable
@@ -41,23 +42,23 @@ namespace NSC.Interaction
             string heldItemName = heldItem != null ? heldItem.DisplayName : "None";
             Debug.Log($"[ToolInteractable] Clicked '{gameObject.name}'. Held Tool: {heldTool}, Held Item: {heldItemName}");
 
+            if (heldTool == ToolType.None && heldItem == null)
+            {
+                Debug.Log($"[ToolInteractable] No tool held on '{gameObject.name}'. Using normal inspection flow.");
+                base.OnInteract();
+                return;
+            }
+
             List<ToolBehaviorEntry> matchingEntries = FindMatchingEntries(heldTool, heldItem);
 
             if (matchingEntries.Count == 0)
             {
-                if (heldTool == ToolType.None && heldItem == null)
-                {
-                    Debug.Log($"[ToolInteractable] No bare-hand behavior on '{gameObject.name}'. Falling back to base Interactable.");
-                }
-                else
-                {
-                    string heldThing = heldTool != ToolType.None ? heldTool.ToString() : heldItem.DisplayName;
-                    Debug.Log($"[ToolInteractable] No behavior defined for '{heldThing}' on '{gameObject.name}'. Falling back to base Interactable.");
-                    if (!_hasExecutedToolBehavior)
-                        ShowRequirementFeedback(heldThing);
-                }
+                string heldThing = heldTool != ToolType.None ? heldTool.ToString() : heldItem.DisplayName;
+                Debug.Log($"[ToolInteractable] No behavior defined for '{heldThing}' on '{gameObject.name}'. Invoking interaction event.");
+                if (!_hasExecutedToolBehavior)
+                    ShowRequirementFeedback(heldThing);
 
-                base.OnInteract();
+                InvokeInteractionEvent();
                 return;
             }
 
@@ -155,29 +156,17 @@ namespace NSC.Interaction
                 }
             }
 
-            if (matches.Count > 0)
-                return matches;
-
-            // A None entry represents an empty-hand interaction. A mismatched
-            // equipped tool or item must fall back to the base inspect flow.
-            if (heldTool != ToolType.None || heldItem != null)
-                return matches;
-
-            for (int i = 0; i < _behaviors.Count; i++)
-            {
-                ToolBehaviorEntry behavior = _behaviors[i];
-                if (behavior == null)
-                    continue;
-
-                if (behavior.RequiredTool == ToolType.None
-                    && behavior.RequiredItem == null
-                    && string.IsNullOrEmpty(behavior.RequiredItemID))
-                {
-                    matches.Add(behavior);
-                }
-            }
-
             return matches;
+        }
+
+        /// <summary>
+        /// Runs authored interaction callbacks without entering inspection mode.
+        /// Tool-sensitive targets are action surfaces, not camera focus targets.
+        /// </summary>
+        private void InvokeInteractionEvent()
+        {
+            OnInteractEvent?.Invoke();
+            DialogueSequenceClickTarget.NotifyTargets(gameObject);
         }
 
         private void ShowRequirementFeedback(string heldThing)

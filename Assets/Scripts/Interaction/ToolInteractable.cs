@@ -18,9 +18,15 @@ namespace NSC.Interaction
     /// </summary>
     public class ToolInteractable : Interactable
     {
+        private const string RequirementFeedbackColor = "#FFD54A";
+
         [Header("Tool Behaviors")]
         [Tooltip("Add one entry per tool this object should respond to.")]
         [SerializeField] private List<ToolBehaviorEntry> _behaviors = new List<ToolBehaviorEntry>();
+
+        // Runtime-only: after this target accepts a compatible tool, wrong-tool
+        // clicks should not keep repeating the requirement prompt.
+        private bool _hasExecutedToolBehavior;
 
         public override void OnInteract()
         {
@@ -47,7 +53,8 @@ namespace NSC.Interaction
                 {
                     string heldThing = heldTool != ToolType.None ? heldTool.ToString() : heldItem.DisplayName;
                     Debug.Log($"[ToolInteractable] No behavior defined for '{heldThing}' on '{gameObject.name}'. Falling back to base Interactable.");
-                    ShowRequirementFeedback(heldThing);
+                    if (!_hasExecutedToolBehavior)
+                        ShowRequirementFeedback(heldThing);
                 }
 
                 base.OnInteract();
@@ -70,6 +77,7 @@ namespace NSC.Interaction
 
                 ToolBehaviorExecutor.ExecuteBehavior(gameObject, entry);
                 executedAnyBehavior = true;
+                _hasExecutedToolBehavior = true;
 
                 ApplyPostUseEquipmentPolicy(heldTool, heldItem, entry);
 
@@ -214,7 +222,7 @@ namespace NSC.Interaction
                 return;
 
             PopupManager.Instance.ShowTextPopupAtCursor(
-                message,
+                $"<color={RequirementFeedbackColor}>{message}</color>",
                 new Vector2(16f, -16f),
                 closeExistingInPlacement: true,
                 duration: 2f);

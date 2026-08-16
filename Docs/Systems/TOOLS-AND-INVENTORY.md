@@ -22,7 +22,7 @@
 - A `RequiredTool = None` entry represents an empty-hand behavior only. It is evaluated only when neither a tool nor an inventory item is equipped.
 - With no equipped tool or item, interaction falls back to base `Interactable` behavior unless a `None` behavior is authored.
 - A mismatched equipped tool or item always falls back to base `Interactable` behavior; it never runs a `None` entry.
-- A mismatched equipped tool or item now shows a short cursor popup naming the compatible tool or item requirement when the target has one.
+- Before a target accepts a compatible tool or item, a mismatched equipped tool or item shows a short yellow cursor popup naming the compatible requirement. After a compatible behavior executes on that target, later mismatched clicks do not show this requirement popup.
 - Behavior flags are `SwitchState`, `UpdateReport`, `GiveItem`, `ConsumeItem`, `ToggleObjects`, `CompleteQuest`, `ShowDialogue`, `ShowTextPopup`, `ChangeInvestigationPoints`, and `ShowMeasuredData`.
 - `SwitchState` changes the active visual/state variant.
 - `UpdateReport` collects one `ClueData` through `ReportManager`.

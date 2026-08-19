@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 1722820831692235857}
   - component: {fileID: 993484315782005330}
   - component: {fileID: 7395569547917000187}
+  - component: {fileID: 6759645976094468861}
   m_Layer: 0
   m_Name: AdrenalGlands
   m_TagString: Untagged
@@ -151,8 +152,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 55ac90d3786a6304cb85013e2c76b7f2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ToolInteractable
-  InspectTarget: {fileID: 5696165691681173755}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -278,3 +277,23 @@ MonoBehaviour:
     ConfirmCueOffset: {x: -900, y: 390}
     ConfirmOneShot: 1
     ConfirmOneShotSharedKey: 
+--- !u!114 &6759645976094468861
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1629030240289973554}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  InspectTarget: {fileID: 5696165691681173755}
+  CustomUIPrefab: {fileID: 0}
+  OnZoomInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []

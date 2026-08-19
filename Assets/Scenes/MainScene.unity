@@ -1895,6 +1895,10 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 714fb11670466024a87bd2fe8ab9ca58, type: 2}
   - {fileID: 11400000, guid: 9c5e76d8d4f558d46b50e22f6679e3de, type: 2}
   - {fileID: 11400000, guid: 5631814e63dbede44864f06a7b0a0cef, type: 2}
+  - {fileID: 11400000, guid: 0cbb3bc168d9a584ca09319e09f6b8fc, type: 2}
+  - {fileID: 11400000, guid: 895542d3899ae404d8985fce027ea16c, type: 2}
+  - {fileID: 11400000, guid: 8432c3f97c5605546b9ee92ccaf8e20c, type: 2}
+  - {fileID: 11400000, guid: ab36aae9a62e531498c9618c6e890f5f, type: 2}
   _autoLoadFirstRoomOnStart: 1
   _fadeDuration: 0.1
   _fadeColor: {r: 0, g: 0, b: 0, a: 1}
@@ -2220,6 +2224,13 @@ MonoBehaviour:
   - {fileID: 11400000, guid: c0000000000000000000000000000008, type: 2}
   - {fileID: 11400000, guid: 50000000000000000000000000000003, type: 2}
   - {fileID: 11400000, guid: 50000000000000000000000000000004, type: 2}
+  - {fileID: 11400000, guid: 72b1d516e4854b2d9f29a840a2c8e711, type: 2}
+  - {fileID: 11400000, guid: 94d3f738a6a74d4fb14bca62c4eaf933, type: 2}
+  - {fileID: 11400000, guid: 83c2e627f5964c3ea03ab951b3d9f822, type: 2}
+  - {fileID: 11400000, guid: a5e4f849b7b84e50c25cdb73d5fba044, type: 2}
+  - {fileID: 11400000, guid: c7a6ba6bd9da4062e47fed95f70dc266, type: 2}
+  - {fileID: 11400000, guid: d8b7cb7ceaeb4173f58afea6071ed377, type: 2}
+  - {fileID: 11400000, guid: b6f5a95ac8c94f61d36edc84e6fcb155, type: 2}
 --- !u!1 &1128838582
 GameObject:
   m_ObjectHideFlags: 0

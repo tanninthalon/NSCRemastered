@@ -30,11 +30,19 @@ namespace NSC.Quest
         [SerializeField] private float _questCompletionCueDuration = -1f;
         [SerializeField] private bool _closeExistingQuestCompletionCue = true;
 
-        public static event Action<string> OnQuestCompleteRequested;
-
-        public static void RequestQuestComplete(string questID)
+        /// <summary>
+        /// Requests completion for a quest in the active runtime tree.
+        /// Returns false only when no active manager or matching quest exists.
+        /// </summary>
+        public static bool RequestQuestComplete(string questID)
         {
-            OnQuestCompleteRequested?.Invoke(questID);
+            if (Instance == null)
+            {
+                Debug.LogWarning($"[QuestManager] Cannot complete '{questID}': no active QuestManager exists.");
+                return false;
+            }
+
+            return Instance.TryCompleteQuest(questID);
         }
 
         public event Action OnQuestsUpdated;
@@ -62,7 +70,6 @@ namespace NSC.Quest
 
         private void OnEnable()
         {
-            OnQuestCompleteRequested += HandleCompleteRequested;
             SubscribeToReportUpdates();
         }
 
@@ -75,7 +82,6 @@ namespace NSC.Quest
 
         private void OnDisable()
         {
-            OnQuestCompleteRequested -= HandleCompleteRequested;
             UnsubscribeFromReportUpdates();
         }
 
@@ -190,22 +196,23 @@ namespace NSC.Quest
                 RegisterRecursive(sub, quest);
         }
 
-        private void HandleCompleteRequested(string questID)
+        public bool TryCompleteQuest(string questID)
         {
             if (string.IsNullOrEmpty(questID))
-                return;
+                return false;
 
             if (!_cache.TryGetValue(questID, out QuestSO quest))
             {
                 Debug.LogWarning($"[QuestManager] No quest found with ID: '{questID}'");
-                return;
+                return false;
             }
 
             if (quest.State == QuestState.Done)
-                return;
+                return true;
 
             CompleteQuestAndParentsIfNeeded(quest);
             OnQuestsUpdated?.Invoke();
+            return true;
         }
 
         private void HandleReportUpdated()

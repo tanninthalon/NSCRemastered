@@ -3,8 +3,8 @@
 - `QuestSO` stores `QuestID`, description, runtime state, subquests, and optional clue requirements.
 - `QuestManager` clones all quest templates and recursively clones subquests.
 - Runtime completion never modifies the source `.asset`.
-- Manual completion enters through `QuestManager.CompleteQuest` or the static request event.
-- Clue-driven completion subscribes to `ReportManager.OnReportUpdated`. `QuestManager` retries this subscription in `Start` because Unity can enable it before `ReportManager` has assigned its singleton instance.
+- Manual completion enters through `QuestManager.TryCompleteQuest` or `QuestManager.RequestQuestComplete`; the static request resolves the active manager directly.
+- Clue-driven completion subscribes to `ReportManager.OnReportUpdated`. `QuestManager` retries this subscription in `Start` because Unity can enable it before `ReportManager` has assigned its singleton instance, then immediately checks clues collected before the listener bound.
 - Organ recordings, prepared/reviewed slides, trace analysis, and toxicology use the same path: interaction collects `ClueData`, then any quest whose required clue IDs are now present completes.
 - A clue-driven quest completes when every required clue ID has been collected.
 - A parent quest completes automatically when all direct subquests are done.

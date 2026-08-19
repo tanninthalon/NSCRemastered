@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using NSC.Tools;
 using NSC.Inventory;
+using NSC.UI.Dialogue;
 using NSC.UI.Popup;
 #if UNITY_EDITOR
 using UnityEditor;
@@ -13,14 +14,41 @@ namespace NSC.Interaction
     /// A tool-sensitive interactable. Holds a list of ToolBehaviorEntry items.
     /// When clicked:
     ///   - If a tool IS equipped: finds the matching behavior and executes it.
-    ///   - If NO tool is equipped: finds a matching bare-hand behavior or falls back to the normal interactable flow.
+    ///   - If NO tool is equipped: executes a matching bare-hand behavior, if authored.
     /// Behavior execution itself lives in <see cref="ToolBehaviorExecutor"/>.
     /// </summary>
     public class ToolInteractable : Interactable
     {
+        private const string RequirementFeedbackColor = "#FFD54A";
+
         [Header("Tool Behaviors")]
         [Tooltip("Add one entry per tool this object should respond to.")]
         [SerializeField] private List<ToolBehaviorEntry> _behaviors = new List<ToolBehaviorEntry>();
+
+        // Runtime-only: after this target accepts a compatible tool, wrong-tool
+        // clicks should not keep repeating the requirement prompt.
+        private bool _hasExecutedToolBehavior;
+
+        /// <summary>
+        /// Used by the click dispatcher to choose between this component and a
+        /// sibling ZoomInteractable when the player's hands are empty.
+        /// </summary>
+        public bool HasBareHandBehavior()
+        {
+            for (int i = 0; i < _behaviors.Count; i++)
+            {
+                ToolBehaviorEntry behavior = _behaviors[i];
+                if (behavior != null
+                    && behavior.RequiredTool == ToolType.None
+                    && behavior.RequiredItem == null
+                    && string.IsNullOrEmpty(behavior.RequiredItemID))
+                {
+                    return true;
+                }
+            }
+
+            return false;
+        }
 
         public override void OnInteract()
         {
@@ -37,19 +65,20 @@ namespace NSC.Interaction
 
             List<ToolBehaviorEntry> matchingEntries = FindMatchingEntries(heldTool, heldItem);
 
+            if (heldTool == ToolType.None && heldItem == null && matchingEntries.Count == 0)
+            {
+                Debug.Log($"[ToolInteractable] No tool held on '{gameObject.name}' and no bare-hand behavior exists. Invoking authored action.");
+                base.OnInteract();
+                return;
+            }
+
             if (matchingEntries.Count == 0)
             {
-                if (heldTool == ToolType.None && heldItem == null)
-                {
-                    Debug.Log($"[ToolInteractable] No bare-hand behavior on '{gameObject.name}'. Falling back to base Interactable.");
-                }
-                else
-                {
-                    string heldThing = heldTool != ToolType.None ? heldTool.ToString() : heldItem.DisplayName;
-                    Debug.Log($"[ToolInteractable] No behavior defined for '{heldThing}' on '{gameObject.name}'. Falling back to base Interactable.");
-                }
+                string heldThing = heldTool != ToolType.None ? heldTool.ToString() : heldItem.DisplayName;
+                Debug.Log($"[ToolInteractable] No behavior defined for '{heldThing}' on '{gameObject.name}'. Ignoring interaction.");
+                if (!_hasExecutedToolBehavior)
+                    ShowRequirementFeedback(heldThing);
 
-                base.OnInteract();
                 return;
             }
 
@@ -69,6 +98,7 @@ namespace NSC.Interaction
 
                 ToolBehaviorExecutor.ExecuteBehavior(gameObject, entry);
                 executedAnyBehavior = true;
+                _hasExecutedToolBehavior = true;
 
                 ApplyPostUseEquipmentPolicy(heldTool, heldItem, entry);
 
@@ -146,8 +176,41 @@ namespace NSC.Interaction
                 }
             }
 
-            if (matches.Count > 0)
-                return matches;
+            if (heldTool == ToolType.None && heldItem == null)
+            {
+                for (int i = 0; i < _behaviors.Count; i++)
+                {
+                    ToolBehaviorEntry behavior = _behaviors[i];
+                    if (behavior != null
+                        && behavior.RequiredTool == ToolType.None
+                        && behavior.RequiredItem == null
+                        && string.IsNullOrEmpty(behavior.RequiredItemID))
+                    {
+                        matches.Add(behavior);
+                    }
+                }
+            }
+
+            return matches;
+        }
+
+        /// <summary>
+        /// Runs authored interaction callbacks without entering inspection mode.
+        /// Tool-sensitive targets are action surfaces, not camera focus targets.
+        /// </summary>
+        private void InvokeInteractionEvent()
+        {
+            OnInteractEvent?.Invoke();
+            DialogueSequenceClickTarget.NotifyTargets(gameObject);
+        }
+
+        private void ShowRequirementFeedback(string heldThing)
+        {
+            if (_behaviors.Count == 0 || PopupManager.Instance == null)
+                return;
+
+            var requirements = new HashSet<string>();
+            bool supportsEmptyHand = false;
 
             for (int i = 0; i < _behaviors.Count; i++)
             {
@@ -155,15 +218,38 @@ namespace NSC.Interaction
                 if (behavior == null)
                     continue;
 
-                if (behavior.RequiredTool == ToolType.None
-                    && behavior.RequiredItem == null
-                    && string.IsNullOrEmpty(behavior.RequiredItemID))
+                if (behavior.RequiredTool == ToolType.None)
                 {
-                    matches.Add(behavior);
+                    supportsEmptyHand = true;
+                    continue;
                 }
+
+                if (behavior.RequiredTool == ToolType.CustomItem)
+                {
+                    string itemName = behavior.RequiredItem != null
+                        ? behavior.RequiredItem.DisplayName
+                        : behavior.RequiredItemID;
+
+                    requirements.Add(string.IsNullOrWhiteSpace(itemName) ? "a required item" : itemName);
+                    continue;
+                }
+
+                requirements.Add(behavior.RequiredTool.ToString());
             }
 
-            return matches;
+            string message;
+            if (requirements.Count > 0)
+                message = $"{heldThing} cannot be used here. Requires: {System.String.Join(" or ", requirements)}.";
+            else if (supportsEmptyHand)
+                message = $"Put away {heldThing} to interact here.";
+            else
+                return;
+
+            PopupManager.Instance.ShowTextPopupAtCursor(
+                $"<color={RequirementFeedbackColor}>{message}</color>",
+                new Vector2(16f, -16f),
+                closeExistingInPlacement: true,
+                duration: 2f);
         }
 
         protected override void OnDrawGizmosSelected()

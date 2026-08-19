@@ -201,8 +201,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 55ac90d3786a6304cb85013e2c76b7f2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ToolInteractable
-  InspectTarget: {fileID: 1170779839460074711}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -231,6 +229,180 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 1
     OneShotSharedKey: 
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 20000000000000000000000000000001, type: 2}
+    RequiredItemID: 
+    ConsumeRequiredItemOnUse: 1
+    Actions: 164
+    StateVariant: {fileID: 0}
+    ClueToCollect: {fileID: 0}
+    ItemToGive: {fileID: 11400000, guid: 30000000000000000000000000000001, type: 2}
+    ItemIDToConsume: 
+    QuestIDToComplete: brain_slide
+    InvestigationPointCategory: 1
+    InvestigationPointChange: 0
+    InvestigationPointChanges: []
+    DialogueText: 
+    TextPopupBody: Brain tissue prepared on a slide.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    UseExactPopupPosition: 0
+    ExactAnchoredPosition: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: histology_prepare_brain
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 20000000000000000000000000000003, type: 2}
+    RequiredItemID: 
+    ConsumeRequiredItemOnUse: 1
+    Actions: 164
+    StateVariant: {fileID: 0}
+    ClueToCollect: {fileID: 0}
+    ItemToGive: {fileID: 11400000, guid: 30000000000000000000000000000003, type: 2}
+    ItemIDToConsume: 
+    QuestIDToComplete: lung_slide
+    InvestigationPointCategory: 1
+    InvestigationPointChange: 0
+    InvestigationPointChanges: []
+    DialogueText: 
+    TextPopupBody: Lung tissue prepared on a slide.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    UseExactPopupPosition: 0
+    ExactAnchoredPosition: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: histology_prepare_lungs
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 2000000000000000000000000000000b, type: 2}
+    RequiredItemID: 
+    ConsumeRequiredItemOnUse: 1
+    Actions: 164
+    StateVariant: {fileID: 0}
+    ClueToCollect: {fileID: 0}
+    ItemToGive: {fileID: 11400000, guid: 3000000000000000000000000000000b, type: 2}
+    ItemIDToConsume: 
+    QuestIDToComplete: adrenal_slide
+    InvestigationPointCategory: 1
+    InvestigationPointChange: 0
+    InvestigationPointChanges: []
+    DialogueText: 
+    TextPopupBody: Adrenal tissue prepared on a slide.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    UseExactPopupPosition: 0
+    ExactAnchoredPosition: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: histology_prepare_adrenal
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 2000000000000000000000000000000a, type: 2}
+    RequiredItemID: 
+    ConsumeRequiredItemOnUse: 1
+    Actions: 164
+    StateVariant: {fileID: 0}
+    ClueToCollect: {fileID: 0}
+    ItemToGive: {fileID: 11400000, guid: 3000000000000000000000000000000a, type: 2}
+    ItemIDToConsume: 
+    QuestIDToComplete: thyroid_slide
+    InvestigationPointCategory: 1
+    InvestigationPointChange: 0
+    InvestigationPointChanges: []
+    DialogueText: 
+    TextPopupBody: Thyroid tissue prepared on a slide.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    UseExactPopupPosition: 0
+    ExactAnchoredPosition: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: histology_prepare_thyroid
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 80000000000000000000000000000001, type: 2}
+    RequiredItemID: 
+    ConsumeRequiredItemOnUse: 1
+    Actions: 164
+    StateVariant: {fileID: 0}
+    ClueToCollect: {fileID: 0}
+    ItemToGive: {fileID: 11400000, guid: 80000000000000000000000000000003, type: 2}
+    ItemIDToConsume: 
+    QuestIDToComplete: facial_wound_slide
+    InvestigationPointCategory: 1
+    InvestigationPointChange: 0
+    InvestigationPointChanges: []
+    DialogueText: 
+    TextPopupBody: Facial wound tissue prepared on a slide.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    UseExactPopupPosition: 0
+    ExactAnchoredPosition: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: histology_prepare_facial_wound
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 80000000000000000000000000000002, type: 2}
+    RequiredItemID: 
+    ConsumeRequiredItemOnUse: 1
+    Actions: 164
+    StateVariant: {fileID: 0}
+    ClueToCollect: {fileID: 0}
+    ItemToGive: {fileID: 11400000, guid: 80000000000000000000000000000004, type: 2}
+    ItemIDToConsume: 
+    QuestIDToComplete: forearm_contusion_slide
+    InvestigationPointCategory: 1
+    InvestigationPointChange: 0
+    InvestigationPointChanges: []
+    DialogueText: 
+    TextPopupBody: Forearm contusion tissue prepared on a slide.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    UseExactPopupPosition: 0
+    ExactAnchoredPosition: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: histology_prepare_forearm_wound
     ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
@@ -387,8 +559,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b935cb134b0f22040a17a35c33223b75, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.SubroomInteractable
-  InspectTarget: {fileID: 8971004877162845915}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -638,8 +808,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 55ac90d3786a6304cb85013e2c76b7f2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ToolInteractable
-  InspectTarget: {fileID: 0}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -1118,12 +1286,155 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 55ac90d3786a6304cb85013e2c76b7f2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ToolInteractable
-  InspectTarget: {fileID: 7566283664008962347}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
   _behaviors:
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 20000000000000000000000000000003, type: 2}
+    RequiredItemID: 
+    ConsumeRequiredItemOnUse: 1
+    Actions: 164
+    StateVariant: {fileID: 0}
+    ClueToCollect: {fileID: 0}
+    ItemToGive: {fileID: 11400000, guid: 30000000000000000000000000000003, type: 2}
+    ItemIDToConsume: 
+    QuestIDToComplete: lung_slide
+    InvestigationPointCategory: 1
+    InvestigationPointChange: 0
+    InvestigationPointChanges: []
+    DialogueText: 
+    TextPopupBody: Lung tissue prepared on a slide.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    UseExactPopupPosition: 0
+    ExactAnchoredPosition: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: histology_prepare_lungs
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 20000000000000000000000000000002, type: 2}
+    RequiredItemID: 
+    ConsumeRequiredItemOnUse: 1
+    Actions: 164
+    StateVariant: {fileID: 0}
+    ClueToCollect: {fileID: 0}
+    ItemToGive: {fileID: 11400000, guid: 30000000000000000000000000000002, type: 2}
+    ItemIDToConsume: 
+    QuestIDToComplete: heart_slide
+    InvestigationPointCategory: 1
+    InvestigationPointChange: 0
+    InvestigationPointChanges: []
+    DialogueText: 
+    TextPopupBody: Heart tissue prepared on a slide.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    UseExactPopupPosition: 0
+    ExactAnchoredPosition: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: 
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 20000000000000000000000000000004, type: 2}
+    RequiredItemID: 
+    ConsumeRequiredItemOnUse: 1
+    Actions: 164
+    StateVariant: {fileID: 0}
+    ClueToCollect: {fileID: 0}
+    ItemToGive: {fileID: 11400000, guid: 30000000000000000000000000000004, type: 2}
+    ItemIDToConsume: 
+    QuestIDToComplete: liver_slide
+    InvestigationPointCategory: 1
+    InvestigationPointChange: 0
+    InvestigationPointChanges: []
+    DialogueText: 
+    TextPopupBody: Liver tissue prepared on a slide.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    UseExactPopupPosition: 0
+    ExactAnchoredPosition: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: 
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 20000000000000000000000000000007, type: 2}
+    RequiredItemID: 
+    ConsumeRequiredItemOnUse: 1
+    Actions: 164
+    StateVariant: {fileID: 0}
+    ClueToCollect: {fileID: 0}
+    ItemToGive: {fileID: 11400000, guid: 30000000000000000000000000000007, type: 2}
+    ItemIDToConsume: 
+    QuestIDToComplete: kidney_slide
+    InvestigationPointCategory: 1
+    InvestigationPointChange: 0
+    InvestigationPointChanges: []
+    DialogueText: 
+    TextPopupBody: Kidney tissue prepared on a slide.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    UseExactPopupPosition: 0
+    ExactAnchoredPosition: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: 
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 20000000000000000000000000000009, type: 2}
+    RequiredItemID: 
+    ConsumeRequiredItemOnUse: 1
+    Actions: 164
+    StateVariant: {fileID: 0}
+    ClueToCollect: {fileID: 0}
+    ItemToGive: {fileID: 11400000, guid: 30000000000000000000000000000009, type: 2}
+    ItemIDToConsume: 
+    QuestIDToComplete: pancreas_slide
+    InvestigationPointCategory: 1
+    InvestigationPointChange: 0
+    InvestigationPointChanges: []
+    DialogueText: 
+    TextPopupBody: Pancreas tissue prepared on a slide.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    UseExactPopupPosition: 0
+    ExactAnchoredPosition: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: 
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
   - RequiredTool: 9
     RequiredItem: {fileID: 11400000, guid: 20000000000000000000000000000001, type: 2}
     ConsumeRequiredItemOnUse: 1

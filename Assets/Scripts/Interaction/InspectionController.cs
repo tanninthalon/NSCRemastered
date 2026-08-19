@@ -14,11 +14,11 @@ namespace NSC.Interaction
     {
         public static InspectionController Instance { get; private set; }
 
-        private Stack<Interactable> _inspectionStack = new Stack<Interactable>();
+        private Stack<ZoomInteractable> _inspectionStack = new Stack<ZoomInteractable>();
         
-        public Interactable CurrentTarget => _inspectionStack.Count > 0 ? _inspectionStack.Peek() : null;
+        public ZoomInteractable CurrentTarget => _inspectionStack.Count > 0 ? _inspectionStack.Peek() : null;
 
-        public event Action<Interactable> OnInspectionTargetChanged;
+        public event Action<ZoomInteractable> OnInspectionTargetChanged;
 
         private void Awake()
         {
@@ -32,10 +32,10 @@ namespace NSC.Interaction
         }
 
         /// <summary>
-        /// Called when an interactable is clicked.
+        /// Called when a ZoomInteractable is clicked.
         /// Changes state, focuses camera, and pushes to stack.
         /// </summary>
-        public void Inspect(Interactable target)
+        public void Inspect(ZoomInteractable target)
         {
             if (target == null) return;
 
@@ -86,7 +86,7 @@ namespace NSC.Interaction
         {
             while (_inspectionStack.Count > 0)
             {
-                Interactable exited = _inspectionStack.Pop();
+                ZoomInteractable exited = _inspectionStack.Pop();
                 if (exited != null)
                 {
                     exited.SetChildObjectsActive(false);
@@ -105,7 +105,7 @@ namespace NSC.Interaction
             if (GameStateManager.Instance.InteractionState != InteractionState.InspectingObject) return;
             if (_inspectionStack.Count == 0) return;
 
-            Interactable exited = _inspectionStack.Pop();
+            ZoomInteractable exited = _inspectionStack.Pop();
             exited.SetChildObjectsActive(false);
 
             // Re-enable the collider now that we've exited this layer
@@ -114,7 +114,7 @@ namespace NSC.Interaction
 
             if (_inspectionStack.Count > 0)
             {
-                Interactable previous = _inspectionStack.Peek();
+                ZoomInteractable previous = _inspectionStack.Peek();
                 
                 var camCtrl = NSC.Camera.CameraController.Instance;
                 if (camCtrl != null)

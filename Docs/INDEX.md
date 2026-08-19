@@ -39,9 +39,11 @@
 | Case identity and correct answers | [CaseContent/CASE-OVERVIEW.md](CaseContent/CASE-OVERVIEW.md) |
 | Authored room data inventory | [CaseContent/ROOM-CONTENT.md](CaseContent/ROOM-CONTENT.md) |
 | Quest tree for the current case | [CaseContent/QUEST-TREE.md](CaseContent/QUEST-TREE.md) |
+| Thai guide to the current case quests | [CaseContent/QUEST-GUIDE-TH.md](CaseContent/QUEST-GUIDE-TH.md) |
 | Organ definitions and clue pattern | [CaseContent/ORGANS.md](CaseContent/ORGANS.md) |
 | Specimens, items, lab results | [CaseContent/SPECIMENS-AND-LAB.md](CaseContent/SPECIMENS-AND-LAB.md) |
 | Case content integrity rules | [CaseContent/CONTENT-INTEGRITY.md](CaseContent/CONTENT-INTEGRITY.md) |
+| Current forensic tool interaction catalog | [CaseContent/TOOL-INTERACTION-CATALOG.md](CaseContent/TOOL-INTERACTION-CATALOG.md) |
 | Add any content type (router) | [ContentPipeline/INDEX.md](ContentPipeline/INDEX.md) |
 | Author rooms | [ContentPipeline/ROOMS.md](ContentPipeline/ROOMS.md) |
 | Author interactables and tool behaviors | [ContentPipeline/INTERACTABLES.md](ContentPipeline/INTERACTABLES.md) |

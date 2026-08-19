@@ -2,9 +2,9 @@
 
 ## Implemented Top-Level Quest Order
 
-- `BodyIdentify`: identify and establish the body record.
-- `ExternalExam`: document non-injury external findings and distinguishing features.
-- `PostmortemChanges`: establish postmortem indicators and time-related findings.
+- `BodyIdentify`: open the Case Report to identify and establish the body record.
+- `ExternalExam`: document non-injury external findings and distinguishing features with the Pen.
+- `PostmortemChanges`: establish postmortem indicators and time-related findings; confirm the temperature measurement popup to collect its clue.
 - `ExternalInjuries`: document and measure injuries.
 - `CollectEvidence`: collect and review trace/reference evidence.
 - `Imaging`: complete regional imaging.

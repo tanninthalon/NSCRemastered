@@ -10,3 +10,4 @@
 - Room transitions reset active inspection and snap the camera before changing content.
 - Dynamic content can be spawned into a room controller and cleared when that context exits.
 - `ResetActiveRoomFromPrefab` destroys only the current room instance, recreates it from the registered prefab, and keeps session-level state.
+- Room fades use unscaled time and clear the transition guard in a `finally` block, so pausing gameplay or an exception during content activation cannot permanently block later room changes.

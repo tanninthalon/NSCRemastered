@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 3917286239287717474}
   - component: {fileID: 1343202388901453777}
   - component: {fileID: 1340028590607021800}
+  - component: {fileID: 7617783144803623697}
   m_Layer: 0
   m_Name: Result
   m_TagString: Untagged
@@ -151,41 +152,30 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 55ac90d3786a6304cb85013e2c76b7f2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ToolInteractable
-  InspectTarget: {fileID: 9116008262140784295}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
-  _behaviors:
-  - RequiredTool: 0
-    RequiredItem: {fileID: 0}
-    RequiredItemID: 
-    ConsumeRequiredItemOnUse: 0
-    Actions: 2
-    StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
-    ItemToGive: {fileID: 0}
-    ItemIDToConsume: 
-    QuestIDToComplete: 
-    InvestigationPointCategory: 1
-    InvestigationPointChange: 0
-    InvestigationPointChanges: []
-    DialogueText: 
-    TextPopupBody: 
-    TextPopupDuration: -1
-    PopupAnchorPlacement: 0
-    PopupAnchoredOffset: {x: 0, y: 0}
-    UseExactPopupPosition: 0
-    ExactAnchoredPosition: {x: 0, y: 0}
-    ObjectsToEnable: []
-    ObjectsToDisable: []
-    OneShot: 1
-    OneShotSharedKey: 
-    ConfirmCueText: 
-    ConfirmCuePlacement: 0
-    ConfirmCueOffset: {x: -900, y: 390}
-    ConfirmOneShot: 1
-    ConfirmOneShotSharedKey: 
+  _behaviors: []
+--- !u!114 &7617783144803623697
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3757976081917175869}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  InspectTarget: {fileID: 9116008262140784295}
+  CustomUIPrefab: {fileID: 0}
+  OnZoomInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &4075740828357595009
 GameObject:
   m_ObjectHideFlags: 0
@@ -337,8 +327,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 55ac90d3786a6304cb85013e2c76b7f2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ToolInteractable
-  InspectTarget: {fileID: 0}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -367,35 +355,6 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 1
     OneShotSharedKey: tox_analysis_peripheral
-    ConfirmCueText: 
-    ConfirmCuePlacement: 0
-    ConfirmCueOffset: {x: -900, y: 390}
-    ConfirmOneShot: 1
-    ConfirmOneShotSharedKey: 
-  - RequiredTool: 9
-    RequiredItem: {fileID: 11400000, guid: 40000000000000000000000000000005, type: 2}
-    RequiredItemID: 
-    ConsumeRequiredItemOnUse: 1
-    Actions: 130
-    StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 11400000, guid: 50000000000000000000000000000005, type: 2}
-    ItemToGive: {fileID: 0}
-    ItemIDToConsume: 
-    QuestIDToComplete: 
-    InvestigationPointCategory: 1
-    InvestigationPointChange: 0
-    InvestigationPointChanges: []
-    DialogueText: 
-    TextPopupBody: Specimen consumed; toxicology result added to the report.
-    TextPopupDuration: -1
-    PopupAnchorPlacement: 0
-    PopupAnchoredOffset: {x: 0, y: 0}
-    UseExactPopupPosition: 0
-    ExactAnchoredPosition: {x: 0, y: 0}
-    ObjectsToEnable: []
-    ObjectsToDisable: []
-    OneShot: 1
-    OneShotSharedKey: tox_analysis_gastric
     ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
@@ -570,6 +529,35 @@ MonoBehaviour:
     ObjectsToDisable: []
     OneShot: 1
     OneShotSharedKey: tox_analysis_vitreous
+    ConfirmCueText: 
+    ConfirmCuePlacement: 0
+    ConfirmCueOffset: {x: -900, y: 390}
+    ConfirmOneShot: 1
+    ConfirmOneShotSharedKey: 
+  - RequiredTool: 9
+    RequiredItem: {fileID: 11400000, guid: 80f798b02e6a41c44bcf4e8043fe3133, type: 2}
+    RequiredItemID: 
+    ConsumeRequiredItemOnUse: 1
+    Actions: 130
+    StateVariant: {fileID: 0}
+    ClueToCollect: {fileID: 11400000, guid: 50000000000000000000000000000005, type: 2}
+    ItemToGive: {fileID: 0}
+    ItemIDToConsume: 
+    QuestIDToComplete: 
+    InvestigationPointCategory: 1
+    InvestigationPointChange: 0
+    InvestigationPointChanges: []
+    DialogueText: 
+    TextPopupBody: Gastric toxicology result recorded.
+    TextPopupDuration: -1
+    PopupAnchorPlacement: 0
+    PopupAnchoredOffset: {x: 0, y: 0}
+    UseExactPopupPosition: 0
+    ExactAnchoredPosition: {x: 0, y: 0}
+    ObjectsToEnable: []
+    ObjectsToDisable: []
+    OneShot: 1
+    OneShotSharedKey: 
     ConfirmCueText: 
     ConfirmCuePlacement: 0
     ConfirmCueOffset: {x: -900, y: 390}
@@ -761,6 +749,7 @@ GameObject:
   - component: {fileID: 5064271009377332179}
   - component: {fileID: 2996631990655782000}
   - component: {fileID: 6097773506534768065}
+  - component: {fileID: 3406883747785278075}
   m_Layer: 0
   m_Name: SpectrometerDone
   m_TagString: Untagged
@@ -900,45 +889,30 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 55ac90d3786a6304cb85013e2c76b7f2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ToolInteractable
-  InspectTarget: {fileID: 6914950542243543938}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
-  _behaviors:
-  - RequiredTool: 0
-    RequiredItem: {fileID: 0}
-    RequiredItemID: 
-    ConsumeRequiredItemOnUse: 0
-    Actions: 2
-    StateVariant: {fileID: 0}
-    ClueToCollect: {fileID: 0}
-    ItemToGive: {fileID: 0}
-    ItemIDToConsume: 
-    QuestIDToComplete: 
-    InvestigationPointCategory: 0
-    InvestigationPointChange: 0
-    InvestigationPointChanges:
-    - Category: 1
-      ScoreChange: 3
-    - Category: 2
-      ScoreChange: 5
-    DialogueText: 
-    TextPopupBody: 
-    TextPopupDuration: 0
-    PopupAnchorPlacement: 0
-    PopupAnchoredOffset: {x: 0, y: 0}
-    UseExactPopupPosition: 0
-    ExactAnchoredPosition: {x: 0, y: 0}
-    ObjectsToEnable: []
-    ObjectsToDisable: []
-    OneShot: 0
-    OneShotSharedKey: 
-    ConfirmCueText: 
-    ConfirmCuePlacement: 0
-    ConfirmCueOffset: {x: -900, y: 390}
-    ConfirmOneShot: 1
-    ConfirmOneShotSharedKey: 
+  _behaviors: []
+--- !u!114 &3406883747785278075
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7099423532868143878}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0aaacc9bae03c0448b46487ada6e3bc7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ZoomInteractable
+  OnInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  InspectTarget: {fileID: 6914950542243543938}
+  CustomUIPrefab: {fileID: 0}
+  OnZoomInteractEvent:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &8589361449093227983
 GameObject:
   m_ObjectHideFlags: 0
@@ -1090,8 +1064,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 55ac90d3786a6304cb85013e2c76b7f2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ToolInteractable
-  InspectTarget: {fileID: 3340936426946939697}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -1230,8 +1202,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 55ac90d3786a6304cb85013e2c76b7f2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.ToolInteractable
-  InspectTarget: {fileID: 2126421109783941695}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []

@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: LiverToxicologyTissue
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Inventory.ItemSO
   ItemID: case_liver_toxicology_tissue
-  DisplayName: "Liver Toxicology Tissue"
-  Icon: {fileID: 0}
-  Description: "A 100 g liver reserve specimen for toxicology."
+  DisplayName: Liver Toxicology Tissue
+  Icon: {fileID: 595564972833658009, guid: 084b366deb25cde498b1cfac2365ced6, type: 3}
+  Description: A 100 g liver reserve specimen for toxicology.

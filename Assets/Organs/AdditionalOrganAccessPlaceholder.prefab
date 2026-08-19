@@ -152,8 +152,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b935cb134b0f22040a17a35c33223b75, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.SubroomInteractable
-  InspectTarget: {fileID: 0}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -366,8 +364,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b935cb134b0f22040a17a35c33223b75, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.SubroomInteractable
-  InspectTarget: {fileID: 0}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -542,8 +538,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b935cb134b0f22040a17a35c33223b75, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.SubroomInteractable
-  InspectTarget: {fileID: 0}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -718,8 +712,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b935cb134b0f22040a17a35c33223b75, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.SubroomInteractable
-  InspectTarget: {fileID: 0}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -894,8 +886,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b935cb134b0f22040a17a35c33223b75, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.SubroomInteractable
-  InspectTarget: {fileID: 0}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -1070,8 +1060,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b935cb134b0f22040a17a35c33223b75, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.SubroomInteractable
-  InspectTarget: {fileID: 0}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -1246,8 +1234,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b935cb134b0f22040a17a35c33223b75, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.Interaction.SubroomInteractable
-  InspectTarget: {fileID: 0}
-  CustomUIPrefab: {fileID: 0}
   OnInteractEvent:
     m_PersistentCalls:
       m_Calls: []

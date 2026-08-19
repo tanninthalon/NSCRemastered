@@ -117,7 +117,11 @@ namespace NSC.Interaction
             if (!string.IsNullOrEmpty(entry.QuestIDToComplete))
             {
                 Debug.Log($"[ToolInteractable] Completing quest '{entry.QuestIDToComplete}'.");
-                QuestManager.RequestQuestComplete(entry.QuestIDToComplete);
+                if (!QuestManager.RequestQuestComplete(entry.QuestIDToComplete))
+                {
+                    Debug.LogWarning(
+                        $"[ToolInteractable] Could not complete quest '{entry.QuestIDToComplete}' on '{self.name}'.");
+                }
             }
             else
             {

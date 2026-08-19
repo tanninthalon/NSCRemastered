@@ -175,7 +175,7 @@ namespace NSC.UI.Report
 
             Canvas parentCanvas = GetComponentInParent<Canvas>();
             if (parentCanvas == null)
-                parentCanvas = FindFirstObjectByType<Canvas>();
+                parentCanvas = FindAnyObjectByType<Canvas>();
 
             if (parentCanvas == null)
             {

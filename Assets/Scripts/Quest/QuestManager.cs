@@ -215,6 +215,42 @@ namespace NSC.Quest
             return true;
         }
 
+        /// <summary>
+        /// Development helper that completes the whole runtime quest tree in one refresh.
+        /// Individual completion popups are intentionally skipped to avoid flooding the UI.
+        /// </summary>
+        public int CompleteAllQuests()
+        {
+            int completedCount = 0;
+
+            for (int i = 0; i < _runtimeQuests.Count; i++)
+                completedCount += MarkQuestTreeDone(_runtimeQuests[i]);
+
+            if (completedCount > 0)
+                OnQuestsUpdated?.Invoke();
+
+            Debug.Log($"[QuestManager] Developer shortcut completed {completedCount} remaining quests.");
+            return completedCount;
+        }
+
+        private static int MarkQuestTreeDone(QuestSO quest)
+        {
+            if (quest == null)
+                return 0;
+
+            int completedCount = 0;
+            for (int i = 0; i < quest.SubQuests.Count; i++)
+                completedCount += MarkQuestTreeDone(quest.SubQuests[i]);
+
+            if (quest.State != QuestState.Done)
+            {
+                quest.State = QuestState.Done;
+                completedCount++;
+            }
+
+            return completedCount;
+        }
+
         private void HandleReportUpdated()
         {
             bool anyQuestCompleted = false;

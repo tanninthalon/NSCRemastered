@@ -140,13 +140,26 @@ namespace NSC.UI.Report
             var tabGO = Instantiate(_tabPrefab, _tabBar);
             var tabBtn = tabGO.GetComponent<OrganTabButton>();
             if (tabBtn != null)
-                tabBtn.Initialize(organID, this);
+                tabBtn.Initialize(organID, ResolveOrganDisplayName(organID), this);
             else
                 Debug.LogWarning($"[ReportPaperController] Tab prefab is missing an OrganTabButton script! OrganID: {organID}");
 
             _organTabs[organID] = tabBtn;
 
             UpdateTabColors();
+        }
+
+        private static string ResolveOrganDisplayName(string organID)
+        {
+            if (ReportManager.Instance != null
+                && ReportManager.Instance.OrganReports.TryGetValue(organID, out OrganReportSO report)
+                && report != null
+                && !string.IsNullOrWhiteSpace(report.ExaminedOrgan))
+            {
+                return report.ExaminedOrgan;
+            }
+
+            return organID;
         }
 
         private void UpdateTabColors()

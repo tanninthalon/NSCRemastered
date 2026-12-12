@@ -15,5 +15,6 @@
 - A leaf quest retains the arrow area, shows its alternate leaf sprite, and cannot expand.
 - Quest text height and row hitbox use TMP preferred height plus layout sizing.
 - Completion can show the configured automatic popup; manual duplicate completion popups should not be authored.
+- The developer `F7` shortcut marks the entire runtime quest tree done, refreshes the quest UI once, and intentionally suppresses per-quest popup spam.
 - `MicroscopeRoom/Slide` is the active slide-preparation interaction. It consumes each tissue specimen, gives its matching slide item, and completes the matching preparation quest. The misplaced Histology-room processor and its older `Tissue` pen interaction are disabled.
-- The Spectrometer room's `CaseToxicologyAnalyzer` is the active toxicology interaction. The visible legacy Couvette and Spectrometer actions no longer request the removed `prep` and `tox_test` quest IDs.
+- The visible `Spectrometer` is the active toxicology interaction and accepts all current case specimen ItemSOs. The old `CaseToxicologyAnalyzer` placeholder is inactive, and the legacy Couvette path does not drive current toxicology quests.

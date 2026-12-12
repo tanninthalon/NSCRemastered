@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 4173696036792186546}
   - component: {fileID: 2803876269582308160}
   - component: {fileID: 5244936121523955613}
+  - component: {fileID: 8017644720042213791}
   m_Layer: 5
   m_Name: OrganTabPrefab
   m_TagString: Untagged
@@ -141,8 +142,29 @@ MonoBehaviour:
   _topPadding: 15
   _bottomPadding: 15
   _buttonRect: {fileID: 5480049138052036211}
+  _layoutElement: {fileID: 8017644720042213791}
   _minimumWidth: 0
   _minimumHeight: 0
+--- !u!114 &8017644720042213791
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1023722941817065589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 306cc8c2b49d7114eaa3623786fc2126, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.LayoutElement
+  m_IgnoreLayout: 0
+  m_MinWidth: 0
+  m_MinHeight: 0
+  m_PreferredWidth: 119.26
+  m_PreferredHeight: 162.91
+  m_FlexibleWidth: 0
+  m_FlexibleHeight: 0
+  m_LayoutPriority: 1
 --- !u!1 &6367715321467084731
 GameObject:
   m_ObjectHideFlags: 0
@@ -175,10 +197,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 5480049138052036211}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 90}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: -20, y: -30}
+  m_SizeDelta: {x: 132.91, y: 99.26}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &5553178430314445566
 CanvasRenderer:
@@ -276,7 +298,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -31.32239, y: 40.2536, z: -30.78229, w: 43.499805}
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0

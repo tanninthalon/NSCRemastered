@@ -187,14 +187,14 @@ GameObject:
   - component: {fileID: 7928048910381521737}
   - component: {fileID: 9114149506367806822}
   - component: {fileID: 3616869070727584413}
-  - component: {fileID: 2179686447956886026}
+  - component: {fileID: 922352999970826810}
   m_Layer: 0
   m_Name: CaseToxicologyAnalyzer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &7928048910381521737
 Transform:
   m_ObjectHideFlags: 0
@@ -321,7 +321,7 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4075740828357595009}
+  m_GameObject: {fileID: 8764977286405494959}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 55ac90d3786a6304cb85013e2c76b7f2, type: 3}
@@ -1107,7 +1107,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2126421109783941695}
   - component: {fileID: 5292305048948848263}
-  - component: {fileID: 922352999970826810}
+  - component: {fileID: 2179686447956886026}
   - component: {fileID: 1333814846038688056}
   m_Layer: 0
   m_Name: Spectrometer
@@ -1196,7 +1196,7 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8764977286405494959}
+  m_GameObject: {fileID: 4075740828357595009}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 55ac90d3786a6304cb85013e2c76b7f2, type: 3}

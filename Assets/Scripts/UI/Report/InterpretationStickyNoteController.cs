@@ -136,7 +136,10 @@ namespace NSC.UI.Report
             for (int i = 0; i < _spawnedButtons.Count; i++)
             {
                 if (_spawnedButtons[i] != null)
+                {
+                    _spawnedButtons[i].gameObject.SetActive(false);
                     Destroy(_spawnedButtons[i].gameObject);
+                }
             }
 
             _spawnedButtons.Clear();
@@ -148,6 +151,7 @@ namespace NSC.UI.Report
             {
                 InterpretationDefinitionSO interpretation = _availableInterpretations[i];
                 InterpretationOptionButton option = Instantiate(_optionButtonPrefab, _optionListParent);
+                option.gameObject.SetActive(false);
                 option.Bind(
                     interpretation,
                     interpretation == _selectedInterpretation,
@@ -155,11 +159,15 @@ namespace NSC.UI.Report
                     _selectedOptionColor,
                     _normalOptionColor);
                 option.SetDragHandle(_noteDragHandle);
+                option.gameObject.SetActive(true);
                 _spawnedButtons.Add(option);
             }
 
             if (_optionListParent is RectTransform optionListRect)
+            {
+                Canvas.ForceUpdateCanvases();
                 LayoutRebuilder.ForceRebuildLayoutImmediate(optionListRect);
+            }
 
             if (_scrollRect != null)
                 _scrollRect.verticalNormalizedPosition = 1f;
@@ -208,19 +216,12 @@ namespace NSC.UI.Report
             if (interpretation == null || ReportManager.Instance == null)
                 return;
 
-            if (ReportManager.Instance.SelectInterpretation(interpretation))
-            {
-                _selectedInterpretation = interpretation;
-                RebuildOptionButtons();
-                RefreshSelectionPanel();
-            }
+            ReportManager.Instance.SelectInterpretation(interpretation);
         }
 
         private void HandleInterpretationSelected(InterpretationDefinitionSO interpretation)
         {
             _selectedInterpretation = interpretation;
-
-            RebuildOptionButtons();
             RefreshSelectionPanel();
         }
 

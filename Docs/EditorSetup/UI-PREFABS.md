@@ -18,8 +18,15 @@
 - Assign `ReportPaperController` main page, organ page container, organ tab container, and prefabs.
 - Assign main `ReportPaperDisplay` TMP fields and ordered mark/wound container.
 - Assign `OrganReportDisplay` text fields, image field, and ordered finding container.
+- Keep short, fixed report fields on TMP Ellipsis overflow so a long value cannot overlap the next field.
+- Keep marks, cause, and comment fields on TMP Page overflow with `TMPPagedTextScroller`; hover the field and use the mouse wheel to read later pages.
+- `TMPPagedTextScroller` resets to page one whenever its TMP content changes and does not alter the authored text-box dimensions.
 - Give organ tab button a `LayoutElement` or content sizing that uses TMP preferred dimensions.
 - Configure horizontal and vertical padding relative to the preferred text size.
+- Organ tabs display `OrganReportSO.ExaminedOrgan`, not the internal `OrganID`; the ID remains the page lookup key only.
+- Rotated organ-tab labels swap TMP preferred width/height when calculating the visible tab size, then publish that size through `LayoutElement` for the tab bar.
+- A 90-degree organ-tab label uses centered fixed anchors: its local width follows the tab's visual height, and its local height follows the tab's visual width.
+- `ReportPanel`'s fixed-height tab bar uses `RectMask2D` plus `OrganTabWheelScroller`; hover any tab and use the mouse wheel when the combined tabs exceed the bar height.
 - Do not use a manager script to force a designer-authored tab width unless the component explicitly exposes that policy.
 - Keep all organ data in one tab per organ definition; side-specific details belong in ordered text entries.
 
@@ -41,6 +48,7 @@
 - Those fields receive the same fully resolved strings as the side title/rank/time/body fields immediately, without typewriter animation.
 - The paper grade is the raw letter only; its time is formatted as `MM.SS mins`; its body remains an exact copy of the side body text.
 - Assign title, rank, time label/value, and body TMP fields.
+- Both evaluation body fields use TMP Page overflow with `TMPPagedTextScroller`; hover either body and use the mouse wheel to read later pages.
 - Assign the main-menu button and keep it hidden initially.
 - Assign report-paper Animator or animation completion source used by the intro gate.
 - Set initial delay and per-field target durations.
@@ -58,6 +66,14 @@
 - Keep prefab `RectTransform` width in prefab mode and confirm no layout component overrides it.
 - If width resets to preferred text width, inspect `ContentSizeFitter`, parent layout group, and `LayoutElement` before changing manager code.
 - Cursor offsets are canvas-local; values that look too small may simply be small relative to canvas scale.
+- Long text-popup bodies use TMP Page overflow with `TMPPagedTextScroller`; never use negative TMP margins to fake a wider popup.
+
+## Text Overflow Policy
+
+- Fixed one-line labels and report values use Ellipsis.
+- Fixed multi-line reading areas use Page plus `TMPPagedTextScroller` when all content must remain readable.
+- Dialogue bubbles, quest rows, interpretation options, and organ tabs use normal Overflow because their layout scripts resize the owning container from TMP preferred dimensions.
+- Do not use TMP ScrollRect overflow on a text object whose parent row already grows with preferred height.
 
 ## Dialogue Bubble Sizing
 

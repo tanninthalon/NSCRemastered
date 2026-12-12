@@ -86,6 +86,6 @@ This is the source catalog for tool-sensitive case content requested for the cur
 
 ## Verification Snapshot (2026-08-16)
 
-- The live spectrometer target has matching, consuming entries for peripheral blood, urine, liver toxicology tissue, heart blood, kidney toxicology tissue, bile, vitreous humor, and centrifuged gastric specimen.
+- The visible `Spectrometer` target has matching, consuming entries for peripheral blood, urine, liver toxicology tissue, heart blood, kidney toxicology tissue, bile, vitreous humor, and centrifuged gastric specimen. The former invisible `CaseToxicologyAnalyzer` placeholder is inactive.
 - Every catalogued laboratory result that has an existing result asset is wired to its corresponding specimen. Fluid samples without a defined result asset remain collection-only by design.
 - No second interaction system, manager, or editor registration helper is required for this workflow.

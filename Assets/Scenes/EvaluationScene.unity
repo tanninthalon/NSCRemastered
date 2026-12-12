@@ -1418,6 +1418,7 @@ GameObject:
   - component: {fileID: 1541989924}
   - component: {fileID: 1541989926}
   - component: {fileID: 1541989925}
+  - component: {fileID: 910100000000000001}
   m_Layer: 5
   m_Name: Body
   m_TagString: Untagged
@@ -1510,7 +1511,7 @@ MonoBehaviour:
   m_charWidthMaxAdj: 0
   m_TextWrappingMode: 1
   m_wordWrappingRatios: 0.4
-  m_overflowMode: 0
+  m_overflowMode: 5
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
@@ -1634,6 +1635,7 @@ GameObject:
   - component: {fileID: 1860973301}
   - component: {fileID: 1860973303}
   - component: {fileID: 1860973302}
+  - component: {fileID: 910100000000000002}
   m_Layer: 5
   m_Name: Body
   m_TagString: Untagged
@@ -1726,7 +1728,7 @@ MonoBehaviour:
   m_charWidthMaxAdj: 0
   m_TextWrappingMode: 1
   m_wordWrappingRatios: 0.4
-  m_overflowMode: 4
+  m_overflowMode: 5
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
@@ -1897,6 +1899,30 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!114 &910100000000000001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1541989923}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46c3da2c4f4f4c31826ce9663d2035c1, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.UI.TMPPagedTextScroller
+--- !u!114 &910100000000000002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1860973300}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46c3da2c4f4f4c31826ce9663d2035c1, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.UI.TMPPagedTextScroller
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

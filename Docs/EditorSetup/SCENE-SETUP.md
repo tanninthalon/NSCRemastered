@@ -34,3 +34,9 @@
 - Add `PopupManager` and assign default parent, placement anchors, dialogue, text, and item-name prefabs.
 - Add `UIManager` if generic panel triggers are used.
 - Verify every singleton duplicate guard before entering play mode.
+
+## Pause Menu
+
+- Keep the scene-owned `PauseMenu` root in `MainScene`; it carries `UIDocument` and `PauseMenuController`.
+- Its document references `Assets/UIPrefab/PauseMenu/PauseMenu.uxml` and `PausePanelSettings.asset` directly. No runtime UI generation or Manager component is required.
+- Keep the panel sorting order above gameplay canvases so its full-screen overlay captures pointer input while paused.

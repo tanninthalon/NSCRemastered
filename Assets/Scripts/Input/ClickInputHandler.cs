@@ -56,7 +56,7 @@ namespace NSC.Input
         private void ProcessClick()
         {
             // Only process clicks if we are in the Idle or InspectingObject state
-            if (GameStateManager.Instance == null) return;
+            if (GameStateManager.Instance == null || GameStateManager.Instance.IsPaused) return;
             
             var state = GameStateManager.Instance.InteractionState;
             if (state != InteractionState.Idle && state != InteractionState.InspectingObject)

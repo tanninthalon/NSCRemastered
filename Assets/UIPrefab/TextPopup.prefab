@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 6870643699684517528}
   - component: {fileID: 1064227291529198187}
   - component: {fileID: 6044575775808685350}
+  - component: {fileID: 7834507142824139850}
   m_Layer: 5
   m_Name: AnimatedRoot
   m_TagString: Untagged
@@ -111,7 +112,7 @@ MonoBehaviour:
   m_charWidthMaxAdj: 0
   m_TextWrappingMode: 1
   m_wordWrappingRatios: 0.4
-  m_overflowMode: 0
+  m_overflowMode: 5
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
@@ -131,12 +132,24 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: -931.2229, w: 0}
+  m_margin: {x: 0, y: 0, z: -907.84546, w: -97.96216}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &7834507142824139850
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5960159751952354362}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46c3da2c4f4f4c31826ce9663d2035c1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NSC.UI.TMPPagedTextScroller
 --- !u!1 &8496269397442898785
 GameObject:
   m_ObjectHideFlags: 0

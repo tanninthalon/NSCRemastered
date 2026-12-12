@@ -20,6 +20,7 @@
 - Drag a sticky note from any part of its surface, including over option buttons after drag threshold is passed.
 - Use the mouse wheel to scroll interpretation options; left-drag does not scroll the list.
 - Press keyboard `0` or numpad `0` in development to rebuild the current room from its prefab.
+- Press `Esc` to pause. Press it again to resume; when Settings is open, the first `Esc` returns to the main pause view.
 
 ## Interaction Decision Order
 

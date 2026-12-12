@@ -8,3 +8,4 @@
 - Gameplay currently keeps score hidden; evaluation uses the total against `InvestigationPointsManager`'s configured maximum score (currently `100`).
 - The final evaluation score is `clamp(base score + correct-conclusion bonus, 0, maximum score)`.
 - A conclusion bonus is evaluation-only and never mutates the stored investigation category scores.
+- The developer `F8` shortcut sets the runtime total to the configured maximum and distributes it evenly across all score categories.

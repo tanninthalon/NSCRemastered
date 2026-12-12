@@ -60,7 +60,7 @@ namespace NSC.UI.Report
             if (_layoutElement == null || _label == null)
                 return;
 
-            _label.ForceMeshUpdate();
+            _label.ForceMeshUpdate(true);
             float height = Mathf.Max(_minimumHeight, _label.preferredHeight + _verticalPadding);
             _layoutElement.minHeight = height;
             _layoutElement.preferredHeight = height;

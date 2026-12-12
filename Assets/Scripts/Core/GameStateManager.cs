@@ -16,6 +16,7 @@ namespace NSC.Core
         // ── State ─────────────────────────────────────────────────────────────
         public NavigationState  NavigationState  { get; private set; } = NavigationState.RoomView;
         public InteractionState InteractionState { get; private set; } = InteractionState.Idle;
+        public bool IsPaused { get; private set; }
 
         // ── Events ────────────────────────────────────────────────────────────
         /// <summary>Fired whenever the navigation state changes. Args: previous, next.</summary>
@@ -23,6 +24,7 @@ namespace NSC.Core
 
         /// <summary>Fired whenever the interaction state changes. Args: previous, next.</summary>
         public event Action<InteractionState, InteractionState> OnInteractionStateChanged;
+        public event Action<bool> OnPauseStateChanged;
 
         // ── Unity Lifecycle ───────────────────────────────────────────────────
         private void Awake()
@@ -67,6 +69,15 @@ namespace NSC.Core
 
             Debug.Log($"[GameStateManager] InteractionState: {previous} → {next}");
             OnInteractionStateChanged?.Invoke(previous, next);
+        }
+
+        public void SetPaused(bool paused)
+        {
+            if (IsPaused == paused) return;
+
+            IsPaused = paused;
+            Debug.Log($"[GameStateManager] Paused: {paused}");
+            OnPauseStateChanged?.Invoke(paused);
         }
     }
 }

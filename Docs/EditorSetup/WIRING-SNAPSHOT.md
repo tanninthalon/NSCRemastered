@@ -10,4 +10,5 @@
 - Both automatic cues were observed at center placement with approximately `(-900, 390)` offset and `2` second duration.
 - `OrganInvestigationManager` hub ID was observed as `organs`; verify against `OrganHubContent` controller/data before editing.
 - `QuestBoxUI` and `DialogueSequencePlayer` exist in `MainScene` outside or alongside manager services.
+- A scene-root `PauseMenu` UI Toolkit document is wired to the authored pause UXML and panel settings at sorting order `1000`.
 - `EvaluationController` exists in `EvaluationScene`.

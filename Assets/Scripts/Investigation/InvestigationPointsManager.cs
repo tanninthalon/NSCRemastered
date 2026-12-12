@@ -75,6 +75,32 @@ namespace NSC.Investigation
             return Mathf.Max(1, _maximumScore);
         }
 
+        /// <summary>
+        /// Development helper that sets the total to the configured maximum while
+        /// keeping the evaluation's category breakdown evenly distributed.
+        /// </summary>
+        public void SetScoresToMaximumTotal()
+        {
+            EnsureCategoriesInitialized();
+
+            Array categories = Enum.GetValues(typeof(InvestigationPointCategory));
+            int maximumScore = GetMaximumScore();
+            int scorePerCategory = maximumScore / categories.Length;
+            int remainder = maximumScore % categories.Length;
+
+            for (int i = 0; i < categories.Length; i++)
+            {
+                InvestigationPointCategory category = (InvestigationPointCategory)categories.GetValue(i);
+                int targetScore = scorePerCategory + (i < remainder ? 1 : 0);
+                int scoreChange = targetScore - _scores[category];
+
+                if (scoreChange != 0)
+                    ChangeScore(category, scoreChange);
+            }
+
+            Debug.Log($"[InvestigationPointsManager] Developer shortcut set total score to {GetTotalScore()}/{maximumScore}.");
+        }
+
         public void ResetScores()
         {
             _scores.Clear();

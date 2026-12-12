@@ -181,7 +181,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NSC.UI.Report.InterpretationOptionButton
   _label: {fileID: 7327277648896643122}
+  _layoutElement: {fileID: 878467549989392961}
   _dragThreshold: 8
+  _minimumHeight: 30
+  _verticalPadding: 8
 --- !u!114 &878467549989392961
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -315,7 +318,7 @@ MonoBehaviour:
   m_charWidthMaxAdj: 0
   m_TextWrappingMode: 1
   m_wordWrappingRatios: 0.4
-  m_overflowMode: 2
+  m_overflowMode: 0
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0

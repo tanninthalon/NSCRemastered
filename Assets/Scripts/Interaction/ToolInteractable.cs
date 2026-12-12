@@ -74,7 +74,9 @@ namespace NSC.Interaction
 
             if (matchingEntries.Count == 0)
             {
-                string heldThing = heldTool != ToolType.None ? heldTool.ToString() : heldItem.DisplayName;
+                string heldThing = heldTool == ToolType.CustomItem && heldItem != null
+                    ? heldItem.DisplayName
+                    : heldTool.ToString();
                 Debug.Log($"[ToolInteractable] No behavior defined for '{heldThing}' on '{gameObject.name}'. Ignoring interaction.");
                 if (!_hasExecutedToolBehavior)
                     ShowRequirementFeedback(heldThing);

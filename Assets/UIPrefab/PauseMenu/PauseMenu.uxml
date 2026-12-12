@@ -1,0 +1,26 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <ui:Style src="PauseMenu.uss" />
+    <ui:VisualElement name="pause-overlay" class="pause-overlay">
+        <ui:VisualElement class="case-stripe" />
+        <ui:VisualElement class="pause-card">
+            <ui:Label text="CASE SUSPENDED" class="eyebrow" />
+            <ui:Label text="PAUSED" class="title" />
+            <ui:VisualElement class="divider" />
+            <ui:VisualElement name="pause-view" class="menu-view">
+                <ui:Button name="resume-button" text="RESUME EXAMINATION" class="menu-button primary" />
+                <ui:Button name="settings-button" text="SETTINGS" class="menu-button" />
+                <ui:Button name="quit-button" text="QUIT" class="menu-button danger" />
+            </ui:VisualElement>
+            <ui:VisualElement name="settings-view" class="menu-view settings-view">
+                <ui:Label text="AUDIO" class="section-label" />
+                <ui:VisualElement class="setting-row">
+                    <ui:Label text="MASTER VOLUME" class="setting-name" />
+                    <ui:Slider name="master-volume-slider" low-value="0" high-value="1" value="1" class="volume-slider" />
+                </ui:VisualElement>
+                <ui:Button name="settings-back-button" text="BACK" class="menu-button primary" />
+            </ui:VisualElement>
+            <ui:Label text="ESC  RESUME" class="hint" />
+        </ui:VisualElement>
+        <ui:Label text="NSC FORENSIC SERVICES / ACTIVE CASE" class="case-footer" />
+    </ui:VisualElement>
+</ui:UXML>
